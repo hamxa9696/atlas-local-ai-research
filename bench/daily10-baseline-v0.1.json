@@ -1,0 +1,851 @@
+{
+  "label": "baseline-v0.1",
+  "date": "2026-12-04 23:43",
+  "warm_up": {
+    "seconds": 47.3,
+    "reflex": "read + saved prefix in 1.1s",
+    "brain": "read + saved prefix in 30.2s"
+  },
+  "tasks_run": 15,
+  "checks_passed": 11,
+  "stats": {
+    "tasks_ok": 11,
+    "no_ai_share": 18.2,
+    "by_gate": {
+      "brain": {
+        "count": 9,
+        "avg_s": 118.72,
+        "energy_wh": 7.4201,
+        "ai_words": 2756
+      },
+      "crystal": {
+        "count": 2,
+        "avg_s": 0.15,
+        "energy_wh": 0.0007,
+        "ai_words": 0
+      }
+    }
+  },
+  "skills": 2,
+  "rows": [
+    {
+      "id": "T1a",
+      "category": "research",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 171.846,
+      "ai_read": 691,
+      "ai_wrote": 392,
+      "mWh_est": 1193.37,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "not saved as a skill: step value for 'content' contains text not from the request (v0 can't replay it safely)"
+      ],
+      "answer": "Saved 5 key points about large language models to research/llm.md.",
+      "steps": [
+        {
+          "action": "web_read",
+          "args": {
+            "url": "https://en.wikipedia.org/wiki/Large_language_model"
+          },
+          "answer": "",
+          "gen": 31,
+          "s": 12.79,
+          "result": "Large language model - Wikipedia Jump to content From Wikipedia, the free encyclopedia Type of machi"
+        },
+        {
+          "action": "fill_template",
+          "args": {
+            "template": "research/llm_template.md",
+            "output": "research/llm.md",
+            "values": "key_points=Large language models are a type of machine learn..."
+          },
+          "answer": "",
+          "gen": 129,
+          "s": 78.39,
+          "result": "ERROR: no such file: research/llm_template.md"
+        },
+        {
+          "action": "write_file",
+          "args": {
+            "path": "research/llm.md",
+            "content": "1. Large language models are a type of machine learning mode..."
+          },
+          "answer": "",
+          "gen": 129,
+          "s": 50.37,
+          "result": "wrote 487 characters to research/llm.md"
+        },
+        {
+          "action": "final",
+          "args": {},
+          "answer": "Saved 5 key points about large language models to research/llm.md.",
+          "gen": 32,
+          "s": 24.33
+        }
+      ]
+    },
+    {
+      "id": "T1b",
+      "category": "research",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 212.479,
+      "ai_read": 799,
+      "ai_wrote": 537,
+      "mWh_est": 1475.55,
+      "skill": null,
+      "notes": [
+        "reflex tool error: no such file: https://en.wikipedia.org/wiki/Edge_computing",
+        "not saved as a skill: step value for 'content' contains text not from the request (v0 can't replay it safely)"
+      ],
+      "answer": "The 5 key points about edge computing have been saved to research/edge.md.",
+      "steps": [
+        {
+          "action": "web_read",
+          "args": {
+            "url": "https://en.wikipedia.org/wiki/Edge_computing"
+          },
+          "answer": "",
+          "gen": 32,
+          "s": 10.41,
+          "result": "Edge computing - Wikipedia Jump to content From Wikipedia, the free encyclopedia Distributed computi"
+        },
+        {
+          "action": "fill_template",
+          "args": {
+            "template": "research/edge.md",
+            "output": "research/edge.md",
+            "values": "key_point_1=Edge computing is a distributed computing model ..."
+          },
+          "answer": "",
+          "gen": 188,
+          "s": 94.77,
+          "result": "ERROR: no such file: research/edge.md"
+        },
+        {
+          "action": "write_file",
+          "args": {
+            "path": "research/edge.md",
+            "content": "## 5 Key Points on Edge Computing\n\n1. Edge computing is a di..."
+          },
+          "answer": "",
+          "gen": 178,
+          "s": 69.0,
+          "result": "wrote 729 characters to research/edge.md"
+        },
+        {
+          "action": "final",
+          "args": {},
+          "answer": "The 5 key points about edge computing have been saved to research/edge.md.",
+          "gen": 33,
+          "s": 31.63
+        }
+      ]
+    },
+    {
+      "id": "T2a",
+      "category": "channel posts",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "seconds": 264.119,
+      "ai_read": 943,
+      "ai_wrote": 722,
+      "mWh_est": 1834.16,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain"
+      ],
+      "answer": "Posts saved to posts/x.md and posts/facebook.md.",
+      "steps": [
+        {
+          "action": "read_file",
+          "args": {
+            "path": "notes.md"
+          },
+          "answer": "",
+          "gen": 23,
+          "s": 9.33,
+          "result": "# Idea notes: local AI that gets faster the more you use it\n- Most AI assistants think from scratch "
+        },
+        {
+          "action": "fill_template",
+          "args": {
+            "template": "posts/template.md",
+            "output": "posts/x.md",
+            "values": "title=Local AI That Gets Faster, content=Most AI assistants ..."
+          },
+          "answer": "",
+          "gen": 150,
+          "s": 56.49,
+          "result": "ERROR: no such file: posts/template.md"
+        },
+        {
+          "action": "fill_template",
+          "args": {
+            "template": "posts/template.md",
+            "output": "posts/x.md",
+            "values": "title=Local AI That Gets Faster, content=Most AI assistants ..."
+          },
+          "answer": "",
+          "gen": 150,
+          "s": 51.93,
+          "result": "ERROR: you already tried exactly this and it failed. Do something different (for new text use write_"
+        },
+        {
+          "action": "write_file",
+          "args": {
+            "path": "posts/x.md",
+            "content": "# Local AI That Gets Faster\nMost AI assistants think from sc..."
+          },
+          "answer": "",
+          "gen": 145,
+          "s": 58.75,
+          "result": "wrote 466 characters to posts/x.md"
+        },
+        {
+          "action": "write_file",
+          "args": {
+            "path": "posts/facebook.md",
+            "content": "Local AI that gets faster the more you use it! Most AI assis..."
+          },
+          "answer": "",
+          "gen": 143,
+          "s": 58.19,
+          "result": "wrote 481 characters to posts/facebook.md"
+        },
+        {
+          "action": "final",
+          "args": {},
+          "answer": "Posts saved to posts/x.md and posts/facebook.md.",
+          "gen": 27,
+          "s": 25.22
+        }
+      ]
+    },
+    {
+      "id": "T2b",
+      "category": "channel posts",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "seconds": 224.888,
+      "ai_read": 794,
+      "ai_wrote": 614,
+      "mWh_est": 1561.72,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain"
+      ],
+      "answer": "Saved the LinkedIn and Note.com posts to posts/linkedin.md and posts/note.md respectively.",
+      "steps": [
+        {
+          "action": "read_file",
+          "args": {
+            "path": "notes.md"
+          },
+          "answer": "",
+          "gen": 23,
+          "s": 8.29,
+          "result": "# Idea notes: local AI that gets faster the more you use it\n- Most AI assistants think from scratch "
+        },
+        {
+          "action": "fill_template",
+          "args": {
+            "template": "posts/linkedin.md",
+            "output": "posts/linkedin.md",
+            "values": "title=Local AI That Gets Faster With Use, content=## Idea no..."
+          },
+          "answer": "",
+          "gen": 181,
+          "s": 62.7,
+          "result": "ERROR: no such file: posts/linkedin.md"
+        },
+        {
+          "action": "write_file",
+          "args": {
+            "path": "posts/linkedin.md",
+            "content": "## Idea notes: local AI that gets faster the more you use it..."
+          },
+          "answer": "",
+          "gen": 160,
+          "s": 57.82,
+          "result": "wrote 508 characters to posts/linkedin.md"
+        },
+        {
+          "action": "write_file",
+          "args": {
+            "path": "posts/note.md",
+            "content": "## Idea notes: local AI that gets faster the more you use it..."
+          },
+          "answer": "",
+          "gen": 160,
+          "s": 63.81,
+          "result": "wrote 508 characters to posts/note.md"
+        },
+        {
+          "action": "final",
+          "args": {},
+          "answer": "Saved the LinkedIn and Note.com posts to posts/linkedin.md and posts/note.md res",
+          "gen": 35,
+          "s": 29.49
+        }
+      ]
+    },
+    {
+      "id": "T3",
+      "category": "content pack",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "seconds": 964.182,
+      "ai_read": 2018,
+      "ai_wrote": 2147,
+      "mWh_est": 6695.71,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain"
+      ],
+      "answer": "stopped: too many steps",
+      "steps": [
+        {
+          "action": "read_file",
+          "args": {
+            "path": "blog.md"
+          },
+          "answer": "",
+          "gen": 23,
+          "s": 9.51,
+          "result": "# Why your AI assistant should get faster every day\n\nEvery time you ask an AI assistant to do someth"
+        },
+        {
+          "action": "fill_template",
+          "args": {
+            "template": "templates/x_thread.md",
+            "output": "pack/x_thread.md",
+            "values": "title=Why your AI assistant should get faster every day;cont..."
+          },
+          "answer": "",
+          "gen": 338,
+          "s": 121.28,
+          "result": "ERROR: no such file: templates/x_thread.md"
+        },
+        {
+          "action": "fill_template",
+          "args": {
+            "template": "templates/x_thread.md",
+            "output": "pack/x_thread.md",
+            "values": "title=Why your AI assistant should get faster every day;cont..."
+          },
+          "answer": "",
+          "gen": 338,
+          "s": 125.82,
+          "result": "ERROR: you already tried exactly this and it failed. Do something different (for new text use write_"
+        },
+        {
+          "action": "write_file",
+          "args": {
+            "path": "pack/x_thread.md",
+            "content": "### Post 1\n\nWhy your AI assistant should get faster every da..."
+          },
+          "answer": "",
+          "gen": 344,
+          "s": 156.15,
+          "result": "wrote 1335 characters to pack/x_thread.md"
+        },
+        {
+          "action": "fill_template",
+          "args": {
+            "template": "templates/youtube.md",
+            "output": "pack/youtube.md",
+            "values": "title=How Our AI Assistant Gets Faster Every Day;script=INT...."
+          },
+          "answer": "",
+          "gen": 466,
+          "s": 245.04,
+          "result": "ERROR: no such file: templates/youtube.md"
+        },
+        {
+          "action": "write_file",
+          "args": {
+            "path": "pack/youtube.md",
+            "content": "### YouTube Video Script Outline\n\n**Title:** How Our AI Assi..."
+          },
+          "answer": "",
+          "gen": 543,
+          "s": 301.63,
+          "result": "wrote 1992 characters to pack/youtube.md"
+        }
+      ]
+    },
+    {
+      "id": "T4a",
+      "category": "prepare post",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 72.87,
+      "ai_read": 247,
+      "ai_wrote": 212,
+      "mWh_est": 506.04,
+      "skill": "73fb9226",
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "new saved skill 73fb9226: 'prepare {p0} for posting on X: copy it to the clipboard and open {p1}'"
+      ],
+      "answer": "Posts/x.md has been copied to the clipboard, and the X compose page is open. You can now paste your post content into the X compose window.",
+      "steps": [
+        {
+          "action": "fill_template",
+          "args": {
+            "template": "posts/x.md",
+            "output": "posts/x.md",
+            "values": "title=Your Post Title;content=Your post content here."
+          },
+          "answer": "",
+          "gen": 50,
+          "s": 20.07,
+          "result": "created posts/x.md from posts/x.md"
+        },
+        {
+          "action": "copy_file_to_clipboard",
+          "args": {
+            "path": "posts/x.md"
+          },
+          "answer": "",
+          "gen": 27,
+          "s": 13.02,
+          "result": "copied 466 characters from posts/x.md to the clipboard"
+        },
+        {
+          "action": "open_url",
+          "args": {
+            "url": "https://x.com/compose/post"
+          },
+          "answer": "",
+          "gen": 28,
+          "s": 14.03,
+          "result": "opened https://x.com/compose/post (dry run)"
+        },
+        {
+          "action": "final",
+          "args": {},
+          "answer": "Posts/x.md has been copied to the clipboard, and the X compose page is open. You",
+          "gen": 47,
+          "s": 21.6
+        }
+      ]
+    },
+    {
+      "id": "T4b",
+      "category": "prepare post",
+      "gate": "crystal",
+      "ok": true,
+      "check": true,
+      "seconds": 0.293,
+      "ai_read": 0,
+      "ai_wrote": 0,
+      "mWh_est": 0.65,
+      "skill": "73fb9226",
+      "notes": [],
+      "answer": "Done (saved skill, no AI).\ncreated posts/facebook.md from posts/facebook.md\ncopied 481 characters from posts/facebook.md to the clipboard\nopened https://x.com/compose/post (dry run)",
+      "steps": []
+    },
+    {
+      "id": "T5a",
+      "category": "proposal",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 79.891,
+      "ai_read": 292,
+      "ai_wrote": 264,
+      "mWh_est": 554.8,
+      "skill": null,
+      "notes": [
+        "reflex result not accepted -> thinking brain",
+        "not saved as a skill: two blanks next to each other (ambiguous)"
+      ],
+      "answer": "Proposal for Acme Corp has been successfully created and saved as proposals/acme.md.",
+      "steps": [
+        {
+          "action": "fill_template",
+          "args": {
+            "template": "proposal_template.md",
+            "output": "proposals/acme.md",
+            "values": "company=Acme Corp;cost=4000;service=AI automation;descriptio..."
+          },
+          "answer": "",
+          "gen": 73,
+          "s": 25.0,
+          "result": "created proposals/acme.md from proposal_template.md; unfilled: client, date, price"
+        },
+        {
+          "action": "fill_template",
+          "args": {
+            "template": "proposal_template.md",
+            "output": "proposals/acme.md",
+            "values": "client=Acme Corp;date=2023-10-15;price=4000;service=AI autom..."
+          },
+          "answer": "",
+          "gen": 86,
+          "s": 33.32,
+          "result": "created proposals/acme.md from proposal_template.md"
+        },
+        {
+          "action": "final",
+          "args": {},
+          "answer": "Proposal for Acme Corp has been successfully created and saved as proposals/acme",
+          "gen": 33,
+          "s": 17.84
+        }
+      ]
+    },
+    {
+      "id": "T5b",
+      "category": "proposal",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 152.292,
+      "ai_read": 471,
+      "ai_wrote": 381,
+      "mWh_est": 1057.58,
+      "skill": null,
+      "notes": [
+        "reflex result not accepted -> thinking brain",
+        "not saved as a skill: two blanks next to each other (ambiguous)"
+      ],
+      "answer": "Proposal for Sakura Trading has been successfully created and saved as proposals/sakura.md.",
+      "steps": [
+        {
+          "action": "fill_template",
+          "args": {
+            "template": "proposal_template.md",
+            "output": "proposals/sakura.md",
+            "values": "company=Sakura Trading;service=content marketing;amount=$2,5..."
+          },
+          "answer": "",
+          "gen": 96,
+          "s": 43.77,
+          "result": "created proposals/sakura.md from proposal_template.md; unfilled: client, date, price"
+        },
+        {
+          "action": "fill_template",
+          "args": {
+            "template": "proposal_template.md",
+            "output": "proposals/sakura.md",
+            "values": "client=Sakura Trading;date=2023-08-15;price=$2,500"
+          },
+          "answer": "",
+          "gen": 67,
+          "s": 36.38,
+          "result": "created proposals/sakura.md from proposal_template.md; unfilled: service"
+        },
+        {
+          "action": "fill_template",
+          "args": {
+            "template": "proposal_template.md",
+            "output": "proposals/sakura.md",
+            "values": "service=content marketing"
+          },
+          "answer": "",
+          "gen": 45,
+          "s": 20.55,
+          "result": "created proposals/sakura.md from proposal_template.md; unfilled: client, date, price"
+        },
+        {
+          "action": "fill_template",
+          "args": {
+            "template": "proposal_template.md",
+            "output": "proposals/sakura.md",
+            "values": "client=Sakura Trading;date=2023-08-15;price=$2,500;service=c..."
+          },
+          "answer": "",
+          "gen": 72,
+          "s": 27.9,
+          "result": "created proposals/sakura.md from proposal_template.md"
+        },
+        {
+          "action": "final",
+          "args": {},
+          "answer": "Proposal for Sakura Trading has been successfully created and saved as proposals",
+          "gen": 33,
+          "s": 20.16
+        }
+      ]
+    },
+    {
+      "id": "T6",
+      "category": "document",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 110.535,
+      "ai_read": 469,
+      "ai_wrote": 285,
+      "mWh_est": 767.6,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "not saved as a skill: step value for 'content' contains text not from the request (v0 can't replay it safely)"
+      ],
+      "answer": "The meeting report has been saved to docs/meeting_report.md.",
+      "steps": [
+        {
+          "action": "read_file",
+          "args": {
+            "path": "meeting_notes.md"
+          },
+          "answer": "",
+          "gen": 24,
+          "s": 11.56,
+          "result": "Weekly sync, 3 Dec. Attendees: Alex, Mina, Kenji, Sara.\nMina: Q1 campaign drafts are 70% done; blog"
+        },
+        {
+          "action": "write_file",
+          "args": {
+            "path": "docs/meeting_report.md",
+            "content": "### Meeting Report\n\n**Date:** 3 Dec\n**Attendees:** Alex, Mi..."
+          },
+          "answer": "",
+          "gen": 167,
+          "s": 67.99,
+          "result": "wrote 445 characters to docs/meeting_report.md"
+        },
+        {
+          "action": "final",
+          "args": {},
+          "answer": "The meeting report has been saved to docs/meeting_report.md.",
+          "gen": 29,
+          "s": 27.78
+        }
+      ]
+    },
+    {
+      "id": "T8",
+      "category": "coding",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "seconds": 64.445,
+      "ai_read": 209,
+      "ai_wrote": 211,
+      "mWh_est": 447.53,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain"
+      ],
+      "answer": "I have written the `slugify` function to lowercase the text, remove punctuation, and join words with hyphens in `code/textutils.py`.",
+      "steps": [
+        {
+          "action": "write_file",
+          "args": {
+            "path": "code/textutils.py",
+            "content": "def slugify(text):\n    import re\n    text = text.lower()\n   ..."
+          },
+          "answer": "",
+          "gen": 111,
+          "s": 35.97,
+          "result": "wrote 195 characters to code/textutils.py"
+        },
+        {
+          "action": "final",
+          "args": {},
+          "answer": "I have written the `slugify` function to lowercase the text, remove punctuation,",
+          "gen": 48,
+          "s": 25.53
+        }
+      ]
+    },
+    {
+      "id": "T9a",
+      "category": "reply",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 142.356,
+      "ai_read": 416,
+      "ai_wrote": 318,
+      "mWh_est": 988.58,
+      "skill": null,
+      "notes": [
+        "reflex result not accepted -> thinking brain",
+        "not saved as a skill: step value for 'content' contains text not from the request (v0 can't replay it safely)"
+      ],
+      "answer": "Replied to the Director, Marketing with the status of the Q1 campaign and budget details, saved as replies/boss.md.",
+      "steps": [
+        {
+          "action": "read_file",
+          "args": {
+            "path": "msg_boss.txt"
+          },
+          "answer": "",
+          "gen": 25,
+          "s": 9.06,
+          "result": "From: Director, Marketing\nSubject: Q1 campaign status\n\nHi Alex,\nBefore Friday's leadership meeting "
+        },
+        {
+          "action": "write_file",
+          "args": {
+            "path": "replies/boss.md",
+            "content": "## Reply to Director, Marketing\n\nHi Director,\n\nThank you for..."
+          },
+          "answer": "",
+          "gen": 201,
+          "s": 95.51,
+          "result": "wrote 722 characters to replies/boss.md"
+        },
+        {
+          "action": "final",
+          "args": {},
+          "answer": "Replied to the Director, Marketing with the status of the Q1 campaign and budget",
+          "gen": 42,
+          "s": 35.19
+        }
+      ]
+    },
+    {
+      "id": "T9b",
+      "category": "reply",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 56.143,
+      "ai_read": 228,
+      "ai_wrote": 178,
+      "mWh_est": 389.88,
+      "skill": null,
+      "notes": [
+        "reflex result not accepted -> thinking brain",
+        "not saved as a skill: step value for 'content' contains text not from the request (v0 can't replay it safely)"
+      ],
+      "answer": "Drafted and saved a friendly reply to replies/friend.md. Let me know if you'd like to make any changes!",
+      "steps": [
+        {
+          "action": "read_file",
+          "args": {
+            "path": "msg_friend.txt"
+          },
+          "answer": "",
+          "gen": 24,
+          "s": 8.93,
+          "result": "hey!! long time :) are you free for dinner this saturday? thinking that ramen place near\nshibuya sta"
+        },
+        {
+          "action": "write_file",
+          "args": {
+            "path": "replies/friend.md",
+            "content": "hey!! long time :) are you free for dinner this saturday? th..."
+          },
+          "answer": "",
+          "gen": 68,
+          "s": 23.82,
+          "result": "wrote 163 characters to replies/friend.md"
+        },
+        {
+          "action": "final",
+          "args": {},
+          "answer": "Drafted and saved a friendly reply to replies/friend.md. Let me know if you'd li",
+          "gen": 41,
+          "s": 21.07
+        }
+      ]
+    },
+    {
+      "id": "T10a",
+      "category": "routine",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 70.082,
+      "ai_read": 256,
+      "ai_wrote": 189,
+      "mWh_est": 486.68,
+      "skill": "807be493",
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "new saved skill 807be493: 'open my morning tabs: Gmail, WhatsApp Web, LinkedIn and Slack'"
+      ],
+      "answer": "Opened all morning tabs: Gmail, WhatsApp Web, LinkedIn, and Slack.",
+      "steps": [
+        {
+          "action": "open_url",
+          "args": {
+            "url": "https://mail.google.com/"
+          },
+          "answer": "",
+          "gen": 27,
+          "s": 9.54,
+          "result": "opened https://mail.google.com/ (dry run)"
+        },
+        {
+          "action": "open_url",
+          "args": {
+            "url": "https://web.whatsapp.com/"
+          },
+          "answer": "",
+          "gen": 28,
+          "s": 13.29,
+          "result": "opened https://web.whatsapp.com/ (dry run)"
+        },
+        {
+          "action": "open_url",
+          "args": {
+            "url": "https://www.linkedin.com/"
+          },
+          "answer": "",
+          "gen": 27,
+          "s": 15.52,
+          "result": "opened https://www.linkedin.com/ (dry run)"
+        },
+        {
+          "action": "open_url",
+          "args": {
+            "url": "https://slack.com/"
+          },
+          "answer": "",
+          "gen": 26,
+          "s": 13.88,
+          "result": "opened https://slack.com/ (dry run)"
+        },
+        {
+          "action": "final",
+          "args": {},
+          "answer": "Opened all morning tabs: Gmail, WhatsApp Web, LinkedIn, and Slack.",
+          "gen": 31,
+          "s": 15.47
+        }
+      ]
+    },
+    {
+      "id": "T10b",
+      "category": "routine",
+      "gate": "crystal",
+      "ok": true,
+      "check": true,
+      "seconds": 0.002,
+      "ai_read": 0,
+      "ai_wrote": 0,
+      "mWh_est": 0.0,
+      "skill": "807be493",
+      "notes": [],
+      "answer": "Done (saved skill, no AI).\nopened https://mail.google.com/ (dry run)\nopened https://web.whatsapp.com/ (dry run)\nopened https://www.linkedin.com/ (dry run)\nopened https://slack.com/ (dry run)",
+      "steps": []
+    },
+    {
+      "id": "T7",
+      "category": "CRM (the owner's CRM)",
+      "gate": "not tested",
+      "ok": null,
+      "check": null,
+      "notes": [
+        "waiting for how the owner's CRM can be reached"
+      ]
+    }
+  ]
+}

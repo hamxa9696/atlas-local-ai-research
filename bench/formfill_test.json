@@ -1,0 +1,303 @@
+[
+ {
+  "case": 1,
+  "A": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 30.17,
+   "read_tok": 4,
+   "write_tok": 245
+  },
+  "B": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 0.121,
+   "read_tok": 0,
+   "write_tok": 0
+  },
+  "B2": {
+   "ok": false,
+   "wrong": [
+    "Deal value (USD)"
+   ],
+   "invented": [],
+   "seconds": 9.5,
+   "read_tok": 4,
+   "write_tok": 75
+  }
+ },
+ {
+  "case": 2,
+  "A": {
+   "ok": false,
+   "wrong": [
+    "Phone"
+   ],
+   "invented": [],
+   "seconds": 34.88,
+   "read_tok": 256,
+   "write_tok": 240
+  },
+  "B": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 0.064,
+   "read_tok": 0,
+   "write_tok": 0
+  },
+  "B2": {
+   "ok": false,
+   "wrong": [
+    "Phone"
+   ],
+   "invented": [
+    "Agreed to be contacted"
+   ],
+   "seconds": 14.97,
+   "read_tok": 156,
+   "write_tok": 90
+  }
+ },
+ {
+  "case": 3,
+  "A": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 34.73,
+   "read_tok": 247,
+   "write_tok": 239
+  },
+  "B": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 0.098,
+   "read_tok": 0,
+   "write_tok": 0
+  },
+  "B2": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 13.65,
+   "read_tok": 147,
+   "write_tok": 80
+  }
+ },
+ {
+  "case": 4,
+  "A": {
+   "ok": false,
+   "wrong": [
+    "Phone",
+    "Source"
+   ],
+   "invented": [],
+   "seconds": 33.82,
+   "read_tok": 248,
+   "write_tok": 232
+  },
+  "B": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 0.071,
+   "read_tok": 0,
+   "write_tok": 0
+  },
+  "B2": {
+   "ok": false,
+   "wrong": [
+    "Phone"
+   ],
+   "invented": [],
+   "seconds": 14.68,
+   "read_tok": 148,
+   "write_tok": 87
+  }
+ },
+ {
+  "case": 5,
+  "A": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 33.79,
+   "read_tok": 244,
+   "write_tok": 233
+  },
+  "B": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 0.063,
+   "read_tok": 0,
+   "write_tok": 0
+  },
+  "B2": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 13.42,
+   "read_tok": 144,
+   "write_tok": 78
+  }
+ },
+ {
+  "case": 6,
+  "A": {
+   "ok": false,
+   "wrong": [
+    "Agreed to be contacted"
+   ],
+   "invented": [],
+   "seconds": 34.86,
+   "read_tok": 245,
+   "write_tok": 242
+  },
+  "B": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 0.106,
+   "read_tok": 0,
+   "write_tok": 0
+  },
+  "B2": {
+   "ok": false,
+   "wrong": [
+    "Deal value (USD)"
+   ],
+   "invented": [],
+   "seconds": 13.6,
+   "read_tok": 145,
+   "write_tok": 79
+  }
+ },
+ {
+  "case": 7,
+  "A": {
+   "ok": false,
+   "wrong": [
+    "Phone"
+   ],
+   "invented": [],
+   "seconds": 33.97,
+   "read_tok": 256,
+   "write_tok": 233
+  },
+  "B": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 0.394,
+   "read_tok": 0,
+   "write_tok": 0
+  },
+  "B2": {
+   "ok": false,
+   "wrong": [
+    "Phone"
+   ],
+   "invented": [],
+   "seconds": 14.3,
+   "read_tok": 156,
+   "write_tok": 85
+  }
+ },
+ {
+  "case": 8,
+  "A": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 33.44,
+   "read_tok": 242,
+   "write_tok": 229
+  },
+  "B": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 0.123,
+   "read_tok": 0,
+   "write_tok": 0
+  },
+  "B2": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 13.92,
+   "read_tok": 142,
+   "write_tok": 82
+  }
+ },
+ {
+  "case": 9,
+  "A": {
+   "ok": false,
+   "wrong": [
+    "Phone"
+   ],
+   "invented": [],
+   "seconds": 35.15,
+   "read_tok": 249,
+   "write_tok": 243
+  },
+  "B": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 0.154,
+   "read_tok": 0,
+   "write_tok": 0
+  },
+  "B2": {
+   "ok": false,
+   "wrong": [
+    "Phone"
+   ],
+   "invented": [
+    "Agreed to be contacted"
+   ],
+   "seconds": 14.53,
+   "read_tok": 149,
+   "write_tok": 87
+  }
+ },
+ {
+  "case": 10,
+  "A": {
+   "ok": false,
+   "wrong": [
+    "Source"
+   ],
+   "invented": [],
+   "seconds": 37.9,
+   "read_tok": 245,
+   "write_tok": 245
+  },
+  "B": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 0.089,
+   "read_tok": 0,
+   "write_tok": 0
+  },
+  "B2": {
+   "ok": false,
+   "wrong": [
+    "Deal value (USD)"
+   ],
+   "invented": [],
+   "seconds": 15.1,
+   "read_tok": 145,
+   "write_tok": 79
+  }
+ }
+]

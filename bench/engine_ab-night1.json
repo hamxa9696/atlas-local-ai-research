@@ -1,0 +1,18 @@
+{
+ "label": "night1",
+ "started": "2026-12-05 23:24:09",
+ "build": "llama.cpp b12977",
+ "T0": {
+  "engines_running": [],
+  "leftover": [],
+  "listening": {
+   "8091": [],
+   "8092": [],
+   "8090": []
+  },
+  "stopped": [],
+  "blocked": false,
+  "say": "No engine is running; the processor and the card are free.",
+  "took_s": 0
+ }
+}

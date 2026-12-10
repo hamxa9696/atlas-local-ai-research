@@ -1,0 +1,19 @@
+{"k": 8, "task": "code", "rep": 0, "write_tps": 2.6, "read_tps": 1.74, "words": 66}
+{"k": 8, "task": "code", "rep": 1, "write_tps": 3.4, "read_tps": 2.73, "words": 66}
+{"k": 8, "task": "writing", "rep": 0, "write_tps": 3.15, "read_tps": 2.2, "words": 57}
+{"k": 8, "task": "writing", "rep": 1, "write_tps": 5.02, "read_tps": 4.12, "words": 50}
+{"k": 8, "task": "json", "rep": 0, "write_tps": 2.57, "read_tps": 3.31, "words": 51}
+{"k": 8, "task": "json", "rep": 1, "write_tps": 4.98, "read_tps": 4.21, "words": 51}
+{"k": 6, "task": "code", "rep": 0, "write_tps": 3.41, "read_tps": 2.69, "words": 64}
+{"k": 6, "task": "code", "rep": 1, "write_tps": 6.98, "read_tps": 4.74, "words": 64}
+{"k": 6, "task": "writing", "rep": 0, "write_tps": 4.34, "read_tps": 2.74, "words": 52}
+{"k": 6, "task": "writing", "rep": 1, "write_tps": 6.51, "read_tps": 6.5, "words": 49}
+{"k": 6, "task": "json", "rep": 0, "write_tps": 4.78, "read_tps": 4.3, "words": 51}
+{"k": 6, "task": "json", "rep": 1, "write_tps": 6.75, "read_tps": 6.17, "words": 51}
+{"k": 4, "task": "code", "rep": 0, "write_tps": 5.84, "read_tps": 3.27, "words": 94}
+{"k": 4, "task": "code", "rep": 1, "write_tps": 6.63, "read_tps": 5.18, "words": 142}
+{"k": 4, "task": "writing", "rep": 0, "write_tps": 6.16, "read_tps": 4.8, "words": 46}
+{"k": 4, "task": "writing", "rep": 1, "write_tps": 7.06, "read_tps": 7.8, "words": 220}
+{"k": 4, "task": "json", "rep": 0, "write_tps": 4.82, "read_tps": 6.1, "words": 51}
+{"k": 4, "task": "json", "rep": 1, "write_tps": 7.86, "read_tps": 6.13, "words": 51}
+DONE

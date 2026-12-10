@@ -1,0 +1,258 @@
+{
+  "label": "trial2-both",
+  "date": "2026-12-07 04:45",
+  "warm_up": {
+    "seconds": 14.8,
+    "reflex": "read + saved prefix in 3.0s",
+    "brain": "prefix read in 8.99s and saved to the cache"
+  },
+  "tasks_run": 2,
+  "checks_passed": 0,
+  "strict_passed": 0,
+  "tournament_k": 1,
+  "features": [
+    "agree",
+    "cache",
+    "codecheck",
+    "escalate",
+    "fast",
+    "figures",
+    "ledger",
+    "lessons",
+    "limits",
+    "merge",
+    "rows",
+    "select",
+    "types"
+  ],
+  "stats": {
+    "tasks_ok": 0,
+    "no_ai_share": 0.0,
+    "by_gate": {}
+  },
+  "skills": 0,
+  "rows": [
+    {
+      "id": "F1",
+      "category": "coding",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "verified": false,
+      "not_verified": [
+        "missing: durations_spec.md",
+        "code: 1 of its own tests fail"
+      ],
+      "seconds": 454.184,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 294,
+          "gen": 169,
+          "s": 28.92,
+          "hit_limit": false
+        },
+        {
+          "kind": "select",
+          "read": 35,
+          "gen": 194,
+          "s": 26.16,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 233,
+          "gen": 468,
+          "s": 67.49,
+          "hit_limit": false
+        },
+        {
+          "kind": "tester",
+          "read": 99,
+          "gen": 80,
+          "s": 13.18,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 703,
+          "gen": 301,
+          "s": 56.29,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 136,
+          "gen": 258,
+          "s": 38.67,
+          "hit_limit": false
+        },
+        {
+          "kind": "swap",
+          "read": 0,
+          "gen": 0,
+          "s": 210.78,
+          "hit_limit": false,
+          "swap_out_s": 0.89,
+          "load_s": 14.0,
+          "run_s": 188.24,
+          "swap_back_s": 7.65,
+          "ok": true,
+          "slot_restored": true
+        },
+        {
+          "kind": "escalate",
+          "read": 1034,
+          "gen": 381,
+          "s": 188.21,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 2568,
+      "ai_wrote": 1899,
+      "mWh_est": 3154.06,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "prefix read in 7.0s and saved to the cache",
+        "8B swap for 1 escalation(s): swap_out_s=0.89 load_s=14.0 run_s=188.24 swap_back_s=7.65"
+      ],
+      "answer": "Not verified: missing: durations_spec.md; code: 1 of its own tests fail. Wrote code/durations.py. Please check: code/durations.py: still failing: missing: durations_spec.md; code: 1 of its own tests f",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "durations_spec.md"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "code/durations.py",
+          "candidates": 2,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "fail",
+          "checks": {
+            "hard": 1,
+            "soft": 14,
+            "model": 6,
+            "repairs": 1,
+            "lost": [
+              "it failed assert not raises(ValueError, parse_duration, \"1h30m\")  (raised ValueError: ); assert not raises(ValueError, parse_duration, \"2h 5s\")  (raised ValueError: )"
+            ],
+            "hard_fail": 0,
+            "fail": 6,
+            "model_fail": 3
+          },
+          "ledger": {
+            "items": 2,
+            "counts": 0,
+            "missing": [
+              "missing: durations_spec.md"
+            ]
+          },
+          "escalate": {
+            "bad": 2,
+            "kept": "8b",
+            "deferred": true,
+            "4b": 4,
+            "8b": 2
+          },
+          "select": {
+            "checks": [
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                9
+              ]
+            ],
+            "agree": null,
+            "kept": 0
+          },
+          "lessons_new": 1,
+          "fails": [
+            "missing: durations_spec.md"
+          ],
+          "s": 231.6
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "code/durations.py: 2 hidden case(s) failed, e.g. [\"raised\", \"1h30m\", \"ValueError()\"]"
+      ]
+    },
+    {
+      "id": "F2",
+      "category": "coding",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "verified": false,
+      "not_verified": [
+        "code: own tests disagree (1)"
+      ],
+      "seconds": 99.591,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 162,
+          "gen": 354,
+          "s": 49.79,
+          "hit_limit": false
+        },
+        {
+          "kind": "tester",
+          "read": 104,
+          "gen": 226,
+          "s": 31.85,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 614,
+      "ai_wrote": 641,
+      "mWh_est": 691.6,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "prefix read in 10.03s and saved to the cache"
+      ],
+      "answer": "Not verified: code: own tests disagree (1). Wrote invoice_tools.py. Please check: invoice_tools.py: e\": \"Logo\", \"price\": 3000, \"qty\": 2, \"reduced\": False}]) == {\"subtotal\": 6000, \"tax\": 500, \"total\": ",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "invoice_tools.py"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "invoice_tools.py",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "fail",
+          "checks": {
+            "hard": 1,
+            "soft": 0,
+            "model": 7,
+            "repairs": 0,
+            "hard_fail": 0,
+            "fail": 1,
+            "model_fail": 1
+          },
+          "fails": [],
+          "s": 82.0
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "invoice_tools.py: 5 hidden case(s) failed, e.g. [\"reduced floor\", \"got\", {\"subtotal\": 119, \"tax\": 10, \"total\": 129}, \"want\", {\"subtotal\": 119, \"tax\": 9, \"total\": 128}]"
+      ]
+    }
+  ]
+}

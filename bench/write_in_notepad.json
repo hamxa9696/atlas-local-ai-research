@@ -1,0 +1,22 @@
+{
+ "essay": {
+  "seconds": 155.9,
+  "tokens": 1272,
+  "tok_per_s": 8.25,
+  "words": 1109,
+  "finish": "stop"
+ },
+ "hypothesis": {
+  "seconds": 95.8,
+  "tokens": 770,
+  "tok_per_s": 8.28,
+  "words": 635,
+  "finish": "stop"
+ },
+ "notepad": {
+  "open_s": 4.02,
+  "write_and_save_s": 6.08,
+  "saved_words": 0,
+  "saved_ok": false
+ }
+}

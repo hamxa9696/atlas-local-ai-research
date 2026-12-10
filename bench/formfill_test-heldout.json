@@ -1,0 +1,276 @@
+[
+ {
+  "case": 1,
+  "A": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 55.74,
+   "read_tok": 228,
+   "write_tok": 207
+  },
+  "B": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 0.287,
+   "read_tok": 0,
+   "write_tok": 0
+  },
+  "B2": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 23.23,
+   "read_tok": 227,
+   "write_tok": 72
+  }
+ },
+ {
+  "case": 2,
+  "A": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 39.09,
+   "read_tok": 227,
+   "write_tok": 153
+  },
+  "B": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 0.157,
+   "read_tok": 0,
+   "write_tok": 0
+  },
+  "B2": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 21.31,
+   "read_tok": 226,
+   "write_tok": 64
+  }
+ },
+ {
+  "case": 3,
+  "A": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 51.42,
+   "read_tok": 221,
+   "write_tok": 185
+  },
+  "B": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 0.151,
+   "read_tok": 0,
+   "write_tok": 0
+  },
+  "B2": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 21.01,
+   "read_tok": 220,
+   "write_tok": 63
+  }
+ },
+ {
+  "case": 4,
+  "A": {
+   "ok": false,
+   "wrong": [
+    "Source"
+   ],
+   "invented": [],
+   "seconds": 42.6,
+   "read_tok": 225,
+   "write_tok": 173
+  },
+  "B": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 0.154,
+   "read_tok": 0,
+   "write_tok": 0
+  },
+  "B2": {
+   "ok": false,
+   "wrong": [
+    "Source"
+   ],
+   "invented": [],
+   "seconds": 20.58,
+   "read_tok": 224,
+   "write_tok": 61
+  }
+ },
+ {
+  "case": 5,
+  "A": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 49.89,
+   "read_tok": 212,
+   "write_tok": 181
+  },
+  "B": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 0.145,
+   "read_tok": 0,
+   "write_tok": 0
+  },
+  "B2": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 22.52,
+   "read_tok": 211,
+   "write_tok": 71
+  }
+ },
+ {
+  "case": 6,
+  "A": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 52.23,
+   "read_tok": 221,
+   "write_tok": 190
+  },
+  "B": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 0.209,
+   "read_tok": 0,
+   "write_tok": 0
+  },
+  "B2": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 23.31,
+   "read_tok": 220,
+   "write_tok": 74
+  }
+ },
+ {
+  "case": 7,
+  "A": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 50.39,
+   "read_tok": 224,
+   "write_tok": 181
+  },
+  "B": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 0.139,
+   "read_tok": 0,
+   "write_tok": 0
+  },
+  "B2": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 21.52,
+   "read_tok": 223,
+   "write_tok": 65
+  }
+ },
+ {
+  "case": 8,
+  "A": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 51.62,
+   "read_tok": 219,
+   "write_tok": 189
+  },
+  "B": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 0.607,
+   "read_tok": 0,
+   "write_tok": 0
+  },
+  "B2": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 22.81,
+   "read_tok": 218,
+   "write_tok": 71
+  }
+ },
+ {
+  "case": 9,
+  "A": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 44.36,
+   "read_tok": 223,
+   "write_tok": 179
+  },
+  "B": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 0.237,
+   "read_tok": 0,
+   "write_tok": 0
+  },
+  "B2": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 20.21,
+   "read_tok": 222,
+   "write_tok": 59
+  }
+ },
+ {
+  "case": 10,
+  "A": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 48.06,
+   "read_tok": 219,
+   "write_tok": 198
+  },
+  "B": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 0.18,
+   "read_tok": 0,
+   "write_tok": 0
+  },
+  "B2": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 20.96,
+   "read_tok": 218,
+   "write_tok": 62
+  }
+ }
+]

@@ -1,0 +1,22 @@
+﻿models/
+*.gguf
+kvcache/
+__pycache__/
+.venv/
+*.bin
+engine/
+bench/kv/
+bench/server-*.log
+.venv/
+workspace/
+data/kv/
+data/logs/
+data/*.db
+data/demo/
+bench/wlab/data/
+data/cache/
+
+# test outputs and caches (regenerable, GBs): never committed
+data/
+# app run logs: contain what the owner said to the voice assistant, stay private
+bench/logs/

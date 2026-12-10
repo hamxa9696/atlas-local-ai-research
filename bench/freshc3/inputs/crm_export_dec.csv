@@ -1,0 +1,16 @@
+company,contact,email,country,stage,value,currency,last_contact,flag
+Harbor & Pine Cafe,Mia Torres,mia@harborpine.example,US,Quoted,4200,USD,20/11/2026,
+Lindqvist Tiles,Anders Lindqvist,anders@lindqvist-tiles.example,DE,quoted,7800,EUR,30/11/2026,
+Orchard Row Dental,Fiona Walsh,fiona@orchardrow.example,GB,Demo,3100,GBP,25/11/2026,
+Kuroda Machining,Shun Kuroda,shun@kuroda-machining.example,JP,quoted,650000,JPY,01/12/2026,vip
+Tamsin Fox Interiors,Tamsin Fox,tamsin@foxinteriors.example,GB,quoted,2900,GBP,01/12/2026,
+Northern Lights Outfitters,Jean-Luc Tremblay,jl@northernlights.example,CA,demo,5400,CAD,12/11/2026,snooze
+Gruber Orthopaedie,Katrin Gruber,katrin@gruber-ortho.example,DE,Quoted,9600,EUR,10/11/2026,
+Bluebird Print Co,Marcus Reid,marcus@bluebirdprint.example,US,new,1500,USD,01/11/2026,
+Aoki Seafood,Haru Aoki,haru@aoki-seafood.example,JP,demo,480000,JPY,27/11/2026,
+Pemberton Veterinary,Ruth Pemberton,ruth@pembertonvets.example,GB,won,6200,GBP,03/11/2026,
+Saint-Laurent Bikes,Chloe Gagnon,chloe@stlaurentbikes.example,CA,quoted,3800,CAD,15/11/2026,dnc
+Doyle & Sons Roofing,Aidan Doyle,aidan@doyleroofing.example,IE,quoted,5200,EUR,18/11/2026,vip
+Pixel Harvest,Zoe Park,zoe@pixelharvest.example,US,lost,2200,USD,02/10/2026,
+Wren Accounting,Oliver Wren,oliver@wrenaccounting.example,GB,Demo,2600,GBP,29/11/2026,
+Meadowbrook Pet Supply,Sandra Cho,sandra@meadowbrookpets.example,CA,demo,4100,CAD,08/11/2026,vip

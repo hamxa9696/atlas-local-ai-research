@@ -1,0 +1,215 @@
+{
+  "part1_server_start_s": 8.7,
+  "part1_cold_read": {
+    "prompt_n": 2095,
+    "prompt_ms": 108112.625,
+    "predicted_n": 23,
+    "predicted_ms": 10714.092,
+    "predicted_per_second": 2.053370458271219,
+    "draft_n": null,
+    "draft_n_accepted": null,
+    "wall_s": 118.8,
+    "text_head": "This file implements a JSON decoder that parses JSON strings into Python objects, handling both standard and Unicode esc"
+  },
+  "part1_save": {
+    "ms": 695,
+    "resp": {
+      "save_ms": 675.678
+    },
+    "file_MB": 312.2
+  },
+  "part1_server_restart_s": 8.7,
+  "part1_restore": {
+    "ms": 161,
+    "resp": {
+      "restore_ms": 146.811
+    }
+  },
+  "part1_after_restore": {
+    "prompt_n": 16,
+    "prompt_ms": 3622.948,
+    "predicted_n": 17,
+    "predicted_ms": 8247.167,
+    "predicted_per_second": 1.9400601442895482,
+    "draft_n": null,
+    "draft_n_accepted": null,
+    "wall_s": 11.9,
+    "text_head": "JSONDecodeError is used to indicate an error occurred while decoding a JSON string."
+  },
+  "part2_plain_newcode": {
+    "prompt_n": 50,
+    "prompt_ms": 5194.773,
+    "predicted_n": 200,
+    "predicted_ms": 72926.261,
+    "predicted_per_second": 2.7287838053290567,
+    "draft_n": null,
+    "draft_n_accepted": null,
+    "wall_s": 78.1,
+    "text_head": "Here's a Python function that parses a CSV file of orders and returns total revenue per customer, sorted in descending o"
+  },
+  "part2_plain_edit": {
+    "prompt_n": 695,
+    "prompt_ms": 34320.961,
+    "predicted_n": 200,
+    "predicted_ms": 80914.768,
+    "predicted_per_second": 2.45937799636279,
+    "draft_n": null,
+    "draft_n_accepted": null,
+    "wall_s": 115.3,
+    "text_head": "```python\n\"\"\"Implementation of JSONDecoder\n\"\"\"\nimport re\n\nfrom json import scanner\ntry:\n    from _json import scanstring"
+  },
+  "part2_draft_gpu_newcode": {
+    "prompt_n": 50,
+    "prompt_ms": 5708.862,
+    "predicted_n": 200,
+    "predicted_ms": 74811.091,
+    "predicted_per_second": 2.660033389968875,
+    "draft_n": null,
+    "draft_n_accepted": null,
+    "wall_s": 80.6,
+    "text_head": "Here's a Python function that parses a CSV file of orders and returns total revenue per customer, sorted in descending o"
+  },
+  "part2_draft_gpu_edit": {
+    "prompt_n": 695,
+    "prompt_ms": 34365.618,
+    "predicted_n": 200,
+    "predicted_ms": 81011.582,
+    "predicted_per_second": 2.456438883022924,
+    "draft_n": null,
+    "draft_n_accepted": null,
+    "wall_s": 115.4,
+    "text_head": "```python\n\"\"\"Implementation of JSONDecoder\n\"\"\"\nimport re\n\nfrom json import scanner\ntry:\n    from _json import scanstring"
+  },
+  "part2_copy_ngram_newcode": {
+    "prompt_n": 50,
+    "prompt_ms": 5238.843,
+    "predicted_n": 200,
+    "predicted_ms": 74813.009,
+    "predicted_per_second": 2.65996519402127,
+    "draft_n": null,
+    "draft_n_accepted": null,
+    "wall_s": 80.1,
+    "text_head": "Here's a Python function that parses a CSV file of orders and returns total revenue per customer, sorted in descending o"
+  },
+  "part2_copy_ngram_edit": {
+    "prompt_n": 695,
+    "prompt_ms": 34342.821,
+    "predicted_n": 200,
+    "predicted_ms": 62276.683,
+    "predicted_per_second": 3.195417456642641,
+    "draft_n": 209,
+    "draft_n_accepted": 122,
+    "wall_s": 96.7,
+    "text_head": "```python\n\"\"\"Implementation of JSONDecoder\n\"\"\"\nimport re\n\nfrom json import scanner\ntry:\n    from _json import scanstring"
+  },
+  "part2_draft_gpu_on_newcode": {
+    "prompt_n": 50,
+    "prompt_ms": 4889.269,
+    "predicted_n": 200,
+    "predicted_ms": 74440.595,
+    "predicted_per_second": 2.6732725604893406,
+    "draft_n": null,
+    "draft_n_accepted": null,
+    "wall_s": 79.3,
+    "text_head": "Here's a Python function that parses a CSV file of orders and returns total revenue per customer, sorted in descending o"
+  },
+  "part2_draft_gpu_on_edit": {
+    "prompt_n": 695,
+    "prompt_ms": 34407.415,
+    "predicted_n": 200,
+    "predicted_ms": 85834.963,
+    "predicted_per_second": 2.3184025838049234,
+    "draft_n": null,
+    "draft_n_accepted": null,
+    "wall_s": 120.3,
+    "text_head": "```python\n\"\"\"Implementation of JSONDecoder\n\"\"\"\nimport re\n\nfrom json import scanner\ntry:\n    from _json import scanstring"
+  },
+  "part2_q3_plain_nopo_newcode": {
+    "prompt_n": 50,
+    "prompt_ms": 5433.388,
+    "predicted_n": 200,
+    "predicted_ms": 55283.233,
+    "predicted_per_second": 3.599644760283828,
+    "draft_n": null,
+    "draft_n_accepted": null,
+    "wall_s": 60.7,
+    "text_head": "Here's a Python function that parses a CSV file of orders and returns total revenue per customer, sorted in descending o"
+  },
+  "part2_q3_plain_nopo_edit": {
+    "prompt_n": 695,
+    "prompt_ms": 56670.446,
+    "predicted_n": 200,
+    "predicted_ms": 58091.036,
+    "predicted_per_second": 3.4256576178121527,
+    "draft_n": null,
+    "draft_n_accepted": null,
+    "wall_s": 114.8,
+    "text_head": "```python\n\"\"\"Implementation of JSONDecoder\n\"\"\"\nimport re\n\nfrom json import scanner\ntry:\n    from _json import scanstring"
+  },
+  "part2_q3_draft_gpu_newcode": {
+    "prompt_n": 50,
+    "prompt_ms": 5765.549,
+    "predicted_n": 200,
+    "predicted_ms": 57884.577,
+    "predicted_per_second": 3.4378760338872305,
+    "draft_n": 192,
+    "draft_n_accepted": 135,
+    "wall_s": 63.7,
+    "text_head": "Here's a Python function that parses a CSV file of orders and returns total revenue per customer, sorted in descending o"
+  },
+  "part2_q3_draft_gpu_edit": {
+    "prompt_n": 695,
+    "prompt_ms": 53684.037,
+    "predicted_n": 200,
+    "predicted_ms": 48635.706,
+    "predicted_per_second": 4.091644110193445,
+    "draft_n": 150,
+    "draft_n_accepted": 149,
+    "wall_s": 102.4,
+    "text_head": "```python\n\"\"\"Implementation of JSONDecoder\n\"\"\"\nimport re\n\nfrom json import scanner\ntry:\n    from _json import scanstring"
+  },
+  "part2_q3_draft_cpu_newcode": {
+    "prompt_n": 50,
+    "prompt_ms": 4683.458,
+    "predicted_n": 200,
+    "predicted_ms": 50373.982,
+    "predicted_per_second": 3.9504520408968262,
+    "draft_n": 186,
+    "draft_n_accepted": 137,
+    "wall_s": 55.1,
+    "text_head": "Here's a Python function that parses a CSV file of orders and returns total revenue per customer, sorted in descending o"
+  },
+  "part2_q3_draft_cpu_edit": {
+    "prompt_n": 695,
+    "prompt_ms": 54231.599,
+    "predicted_n": 200,
+    "predicted_ms": 47817.432,
+    "predicted_per_second": 4.161662215570255,
+    "draft_n": 150,
+    "draft_n_accepted": 149,
+    "wall_s": 102.1,
+    "text_head": "```python\n\"\"\"Implementation of JSONDecoder\n\"\"\"\nimport re\n\nfrom json import scanner\ntry:\n    from _json import scanstring"
+  },
+  "part2_q3_draft_gpu_plus_copy_newcode": {
+    "prompt_n": 50,
+    "prompt_ms": 4111.413,
+    "predicted_n": 200,
+    "predicted_ms": 54961.123,
+    "predicted_per_second": 3.620741155525516,
+    "draft_n": 192,
+    "draft_n_accepted": 135,
+    "wall_s": 59.1,
+    "text_head": "Here's a Python function that parses a CSV file of orders and returns total revenue per customer, sorted in descending o"
+  },
+  "part2_q3_draft_gpu_plus_copy_edit": {
+    "prompt_n": 695,
+    "prompt_ms": 52800.473,
+    "predicted_n": 200,
+    "predicted_ms": 45154.615,
+    "predicted_per_second": 4.407079985069079,
+    "draft_n": 266,
+    "draft_n_accepted": 175,
+    "wall_s": 98.0,
+    "text_head": "```python\n\"\"\"Implementation of JSONDecoder\n\"\"\"\nimport re\n\nfrom json import scanner\ntry:\n    from _json import scanstring"
+  }
+}

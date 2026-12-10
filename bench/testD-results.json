@@ -1,0 +1,142 @@
+{
+  "warm_up": {
+    "seconds": 34.3,
+    "reflex": "read + saved prefix in 1.0s",
+    "brain": "read + saved prefix in 19.8s",
+    "reflex_load_s": 2.6,
+    "brain_load_s": 10.8
+  },
+  "tasks": [
+    {
+      "request": "create a file hello.txt containing Hello Atlas",
+      "gate": "reflex",
+      "ok": true,
+      "seconds": 2.047,
+      "ai_read": 20,
+      "ai_wrote": 41,
+      "mWh_est": 11.372,
+      "answer": "wrote 11 characters to hello.txt",
+      "notes": [
+        "new saved skill 4466cfb1: 'create a file {p0} containing {p1}'"
+      ]
+    },
+    {
+      "request": "create a file notes.txt containing Buy milk",
+      "gate": "crystal",
+      "ok": true,
+      "seconds": 0.002,
+      "ai_read": 0,
+      "ai_wrote": 0,
+      "mWh_est": 0.004,
+      "answer": "Done (saved skill, no AI).\nwrote 8 characters to notes.txt",
+      "notes": []
+    },
+    {
+      "request": "open github.com",
+      "gate": "brain",
+      "ok": true,
+      "seconds": 28.257,
+      "ai_read": 82,
+      "ai_wrote": 90,
+      "mWh_est": 196.229,
+      "answer": "GitHub page is open in the browser.",
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "new saved skill fd9acf48: 'open {p0}'"
+      ]
+    },
+    {
+      "request": "open python.org",
+      "gate": "crystal",
+      "ok": true,
+      "seconds": 0.002,
+      "ai_read": 0,
+      "ai_wrote": 0,
+      "mWh_est": 0.004,
+      "answer": "Done (saved skill, no AI).\nopened https://python.org (dry run)",
+      "notes": []
+    },
+    {
+      "request": "what is the capital of France?",
+      "gate": "brain",
+      "ok": true,
+      "seconds": 12.381,
+      "ai_read": 32,
+      "ai_wrote": 45,
+      "mWh_est": 85.979,
+      "answer": "The capital of France is Paris.",
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "answer remembered (seen-before)"
+      ]
+    },
+    {
+      "request": "What is the capital of France",
+      "gate": "seen-before",
+      "ok": true,
+      "seconds": 0.0,
+      "ai_read": 0,
+      "ai_wrote": 0,
+      "mWh_est": 0.0,
+      "answer": "The capital of France is Paris.",
+      "notes": []
+    },
+    {
+      "request": "list the files in the workspace",
+      "gate": "reflex",
+      "ok": true,
+      "seconds": 1.788,
+      "ai_read": 15,
+      "ai_wrote": 38,
+      "mWh_est": 9.933,
+      "answer": "hello.txt\nnotes.txt",
+      "notes": [
+        "new saved skill 28e5fc49: 'list the files in the workspace'"
+      ]
+    },
+    {
+      "request": "write a python function is_prime(n) with a docstring and save it to prime.py",
+      "gate": "brain",
+      "ok": true,
+      "seconds": 83.053,
+      "ai_read": 260,
+      "ai_wrote": 273,
+      "mWh_est": 576.757,
+      "answer": "The function is_prime(n) has been written and saved to prime.py.",
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "not saved as a skill: step value for 'content' contains text not from the request (v0 can't replay it safely)"
+      ]
+    }
+  ],
+  "stats": {
+    "tasks_ok": 8,
+    "no_ai_share": 37.5,
+    "by_gate": {
+      "brain": {
+        "count": 3,
+        "avg_s": 41.23,
+        "energy_wh": 0.859,
+        "ai_words": 408
+      },
+      "crystal": {
+        "count": 2,
+        "avg_s": 0.0,
+        "energy_wh": 0.0,
+        "ai_words": 0
+      },
+      "reflex": {
+        "count": 2,
+        "avg_s": 1.92,
+        "energy_wh": 0.0213,
+        "ai_words": 79
+      },
+      "seen-before": {
+        "count": 1,
+        "avg_s": 0.0,
+        "energy_wh": 0,
+        "ai_words": 0
+      }
+    }
+  }
+}

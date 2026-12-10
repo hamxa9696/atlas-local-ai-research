@@ -1,0 +1,914 @@
+{
+  "label": "v0.7f-4b",
+  "date": "2026-12-06 01:24",
+  "warm_up": {
+    "seconds": 6.5,
+    "reflex": "restored saved reading in 0.04s",
+    "brain": "restored saved reading in 0.07s"
+  },
+  "tasks_run": 12,
+  "checks_passed": 12,
+  "strict_passed": 5,
+  "tournament_k": 1,
+  "features": [
+    "codecheck",
+    "fast",
+    "figures",
+    "limits",
+    "merge"
+  ],
+  "stats": {
+    "tasks_ok": 12,
+    "no_ai_share": 0.0,
+    "by_gate": {
+      "brain": {
+        "count": 12,
+        "avg_s": 103.35,
+        "energy_wh": 8.6123,
+        "ai_words": 6714
+      }
+    }
+  },
+  "skills": 0,
+  "rows": [
+    {
+      "id": "F1",
+      "category": "coding",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 217.378,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 689,
+          "gen": 204,
+          "s": 52.64,
+          "hit_limit": false
+        },
+        {
+          "kind": "tester",
+          "read": 99,
+          "gen": 320,
+          "s": 43.16,
+          "hit_limit": true
+        },
+        {
+          "kind": "repair",
+          "read": 465,
+          "gen": 312,
+          "s": 62.36,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 100,
+          "gen": 312,
+          "s": 55.78,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 1387,
+      "ai_wrote": 1203,
+      "mWh_est": 1509.57,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote code/durations.py. Please check: code/durations.py: e wrong tests): assert parse_duration(\"90m\") in (5400, '5400')  -> ValueError: ; assert not raises(ValueError, parse_duration, \"1h30m\")  (rais",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "durations_spec.md"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "code/durations.py",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "fail",
+          "checks": {
+            "hard": 1,
+            "soft": 14,
+            "model": 4,
+            "repairs": 0,
+            "lost": [
+              "it was the same code as before",
+              "it was the same code as before"
+            ],
+            "hard_fail": 0,
+            "fail": 7
+          },
+          "fails": [],
+          "s": 214.3
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "code/durations.py: 7 hidden case(s) failed, e.g. [\"raised\", \"1h30m\", \"ValueError()\"]"
+      ]
+    },
+    {
+      "id": "F2",
+      "category": "coding",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 265.876,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 536,
+          "gen": 404,
+          "s": 75.27,
+          "hit_limit": false
+        },
+        {
+          "kind": "tester",
+          "read": 104,
+          "gen": 286,
+          "s": 46.18,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 762,
+          "gen": 413,
+          "s": 80.79,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 114,
+          "gen": 417,
+          "s": 59.43,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 1560,
+      "ai_wrote": 1593,
+      "mWh_est": 1846.36,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote invoice_tools.py. Please check: invoice_tools.py: \"Banner\", \"price\": 5000, \"qty\": 1, \"reduced\": False}]) == {\"subtotal\": 8000, \"tax\": 640, \"total\": 8640}  (got {'subtotal': 11000, 'tax': 980, 't",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "invoice_tools.py"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "invoice_tools.py",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "fail",
+          "checks": {
+            "hard": 1,
+            "soft": 0,
+            "model": 7,
+            "repairs": 0,
+            "lost": [
+              "it was the same code as before",
+              "it was the same code as before"
+            ],
+            "hard_fail": 0,
+            "fail": 2
+          },
+          "fails": [],
+          "s": 262.1
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "invoice_tools.py: 5 hidden case(s) failed, e.g. [\"reduced floor\", \"got\", {\"subtotal\": 119, \"tax\": 10, \"total\": 129}, \"want\", {\"subtotal\": 119, \"tax\": 9, \"total\": 128}]"
+      ]
+    },
+    {
+      "id": "F3",
+      "category": "coding",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 109.267,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 577,
+          "gen": 279,
+          "s": 60.02,
+          "hit_limit": false
+        },
+        {
+          "kind": "tester",
+          "read": 99,
+          "gen": 202,
+          "s": 45.71,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 700,
+      "ai_wrote": 551,
+      "mWh_est": 758.8,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote code/phones.py.",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "phone_rules.md"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "code/phones.py",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "pass",
+          "checks": {
+            "hard": 5,
+            "soft": 0,
+            "model": 7,
+            "repairs": 0,
+            "hard_fail": 0,
+            "fail": 0
+          },
+          "fails": [],
+          "s": 106.0
+        }
+      ],
+      "strict": true,
+      "strict_why": []
+    },
+    {
+      "id": "F4",
+      "category": "channel posts",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 47.679,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 451,
+          "gen": 43,
+          "s": 26.35,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 139,
+          "gen": 64,
+          "s": 15.53,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 650,
+      "ai_wrote": 213,
+      "mWh_est": 331.1,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote out/f4_x.md, out/f4_linkedin.md.",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "release_notes_v1_4.md"
+          },
+          "why": "described in the request"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "launch_plan.md"
+          },
+          "why": "has the line: - The launch price ends on Sunday 20 December 2026."
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/f4_x.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 26.4
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/f4_linkedin.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 15.5
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "f4_linkedin.md: length 236 not in 400..3000",
+        "f4_linkedin.md: the 240 receipts / 38 seconds speed fact missing"
+      ]
+    },
+    {
+      "id": "F5",
+      "category": "thread",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 47.704,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 529,
+          "gen": 254,
+          "s": 44.37,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 574,
+      "ai_wrote": 317,
+      "mWh_est": 331.28,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote out/f5_thread.md.",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "invoice_tips_blog.md"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/f5_thread.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 44.4
+        }
+      ],
+      "strict": true,
+      "strict_why": []
+    },
+    {
+      "id": "F6",
+      "category": "newsletter",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 59.404,
+      "calls": [
+        {
+          "kind": "pick",
+          "read": 861,
+          "gen": 20,
+          "s": 28.52,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 227,
+          "gen": 164,
+          "s": 26.71,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 1129,
+      "ai_wrote": 270,
+      "mWh_est": 412.53,
+      "skill": null,
+      "notes": [
+        "reflex: would have to compose text -> thinking brain",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote out/f6_newsletter.md.",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "newsletter_notes.md"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "stats_2026.csv"
+          },
+          "why": "described inside another chosen file"
+        },
+        {
+          "action": "pick",
+          "offered": 24,
+          "picked": [
+            "out/f4_linkedin.md",
+            "out/f4_x.md"
+          ],
+          "s": 28.52
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "out/f4_linkedin.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "out/f4_x.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/f6_newsletter.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 26.7
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "not signed as Kenta"
+      ]
+    },
+    {
+      "id": "F7",
+      "category": "channel posts",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 80.207,
+      "calls": [
+        {
+          "kind": "pick",
+          "read": 773,
+          "gen": 24,
+          "s": 21.91,
+          "hit_limit": false
+        },
+        {
+          "kind": "figures",
+          "read": 399,
+          "gen": 67,
+          "s": 18.69,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 182,
+          "gen": 117,
+          "s": 19.29,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 122,
+          "gen": 81,
+          "s": 15.4,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 1535,
+      "ai_wrote": 385,
+      "mWh_est": 556.99,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "[figures computed by Atlas: exact, use them as they are, never recalculate]\nworkshop_signups.csv: 6 rows (not counting the header).\nworkshop_signups.csv, column status: confirmed = 5, cancelled = 1.\nseats_left = 12 - 5 = 7",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote out/f7_facebook.md, out/f7_note.md.",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "workshop_info.md"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "pick",
+          "offered": 26,
+          "picked": [
+            "workshop_signups.csv",
+            "availability.md"
+          ],
+          "s": 21.91
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "workshop_signups.csv"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "availability.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "figures",
+          "lines": 1,
+          "s": 18.69
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/f7_facebook.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 19.3
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/f7_note.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 15.4
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "f7_note.md shorter than 150 characters",
+        "f7_note.md: price 3,000 missing"
+      ]
+    },
+    {
+      "id": "F8",
+      "category": "quote",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 115.341,
+      "calls": [
+        {
+          "kind": "figures",
+          "read": 760,
+          "gen": 191,
+          "s": 46.86,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 353,
+          "gen": 181,
+          "s": 32.28,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 251,
+          "gen": 181,
+          "s": 30.31,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 1425,
+      "ai_wrote": 671,
+      "mWh_est": 800.98,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "[figures computed by Atlas: exact, use them as they are, never recalculate]\nclients.csv: 5 rows (not counting the header).\nclients.csv, column finished_projects: sum 6, smallest 0, largest 3.\nsubtotal = 60000 + 20000 + 3*8000 = 104,000\ndiscount = 0.1*(60000 + 20000) = 8,000\ntotal_before_tax = subtotal - discount = 96,000\ntax = 0.1*total_before_tax = 9,600\ntotal = total_before_tax + tax = 105,600",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote out/f8_quote.md. Please check: out/f8_quote.md: wrote 532 characters to out/f8_quote.md (best of 1; still failing: numbers not found in the sources: 24000)",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "email_tanaka_foods.txt"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "price_list_2026.md"
+          },
+          "why": "described in the request"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "clients.csv"
+          },
+          "why": "named inside another chosen file"
+        },
+        {
+          "action": "figures",
+          "lines": 5,
+          "s": 46.86
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/f8_quote.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [
+            "numbers not found in the sources: 24000"
+          ],
+          "s": 62.6
+        }
+      ],
+      "strict": true,
+      "strict_why": []
+    },
+    {
+      "id": "F9",
+      "category": "follow-up email",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 44.784,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 491,
+          "gen": 147,
+          "s": 39.83,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 540,
+      "ai_wrote": 252,
+      "mWh_est": 311.0,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote out/f9_followup.md.",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "followup_policy.md"
+          },
+          "why": "described in the request"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "invoices.csv"
+          },
+          "why": "contains INV-2026-031"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/f9_followup.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 39.8
+        }
+      ],
+      "strict": true,
+      "strict_why": []
+    },
+    {
+      "id": "F10",
+      "category": "status update",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 93.132,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 396,
+          "gen": 174,
+          "s": 49.72,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 224,
+          "gen": 142,
+          "s": 37.77,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 669,
+      "ai_wrote": 406,
+      "mWh_est": 646.75,
+      "skill": null,
+      "notes": [
+        "reflex: would have to compose text -> thinking brain",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote out/f10_status.md.",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "kuroda_project_notes.md"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/f10_status.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": true,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 87.5
+        }
+      ],
+      "strict": true,
+      "strict_why": []
+    },
+    {
+      "id": "F11",
+      "category": "reply",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 113.094,
+      "calls": [
+        {
+          "kind": "pick",
+          "read": 881,
+          "gen": 22,
+          "s": 23.58,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 466,
+          "gen": 232,
+          "s": 48.4,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 303,
+          "gen": 232,
+          "s": 37.78,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 1684,
+      "ai_wrote": 551,
+      "mWh_est": 785.37,
+      "skill": null,
+      "notes": [
+        "reflex: would have to compose text -> thinking brain",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote out/f11_reply.md. Please check: out/f11_reply.md: wrote 893 characters to out/f11_reply.md (best of 1; still failing: numbers not found in the sources: 140000)",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "msg_from_sato.txt"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "pick",
+          "offered": 30,
+          "picked": [
+            "availability.md",
+            "price_list_2026.md"
+          ],
+          "s": 23.58
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "availability.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "price_list_2026.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "clients.csv"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/f11_reply.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [
+            "numbers not found in the sources: 140000"
+          ],
+          "s": 86.2
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "build time (10 business days) missing",
+        "invented numbers: ['140000', '35000']"
+      ]
+    },
+    {
+      "id": "F12",
+      "category": "organising",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 46.31,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 511,
+          "gen": 224,
+          "s": 42.41,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 561,
+      "ai_wrote": 302,
+      "mWh_est": 321.6,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote out/f12_leads.csv.",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "messy_contacts.txt"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/f12_leads.csv",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 42.4
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "name for ryo.takeda@takeda-print.example is wrong ('Takeda Printing')"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+2403.07378 2024 SVD-LLM: Truncation-aware Singular Value Decomposition for Large Language Model 
+2401.15024 2024 SliceGPT: Compress Large Language Models by Deleting Rows and Columns
+2402.04396 2024 QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebo
+2405.16406 2024 SpinQuant: LLM quantization with learned rotations
+0909.4061 2009 Finding structure with randomness: Probabilistic algorithms for constructing app
+2106.09685 2021 LoRA: Low-Rank Adaptation of Large Language Models
+2301.00774 2023 SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot
+2306.11695 2023 A Simple and Effective Pruning Approach for Large Language Models
+2405.21060 2024 Transformers are SSMs: Generalized Models and Efficient Algorithms Through Struc
+2312.00752 2023 Mamba: Linear-Time Sequence Modeling with Selective State Spaces
+2305.13048 2023 RWKV: Reinventing RNNs for the Transformer Era
+2412.06464 2024 Gated Delta Networks: Improving Mamba2 with Delta Rule
+2501.00663 2024 Titans: Learning to Memorize at Test Time
+2407.04620 2024 Learning to (Learn at Test Time): RNNs with Expressive Hidden States
+1807.03819 2018 Universal Transformers
+2506.21734 2025 Hierarchical Reasoning Model
+2510.04871 2025 Less is More: Recursive Reasoning with Tiny Networks
+1909.01377 2019 Deep Equilibrium Models
+2402.17764 2024 The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits
+2411.04965 2024 BitNet a4.8: 4-bit Activations for 1-bit LLMs
+2410.16144 2024 1-bit AI Infra: Part 1.1, Fast and Lossless BitNet b1.58 Inference on CPUs
+2407.00088 2024 T-MAC: CPU Renaissance via Table Lookup for Low-Bit LLM Deployment on Edge
+2609.27453 2026 Implementation and Evaluation of BitNet Inference on a CGLA by Signed-Int4 Instr
+2402.10631 2024 BitDistiller: Unleashing the Potential of Sub-4-Bit LLMs via Self-Distillation
+2210.17323 2022 GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformer
+2306.00978 2023 AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration
+2401.06118 2024 Extreme Compression of Large Language Models via Additive Quantization
+2406.02528 2024 Scalable MatMul-free Language Modeling
+2409.07610 2024 When More Data Hurts: Optimizing Data Coverage While Mitigating Diversity Induce
+1510.00149 2015 Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantiz
+2504.08791 2025 Prima.cpp: Fast 30-70B LLM Inference on Heterogeneous and Low-Resource Home Clus
+2609.30413 2026 Communication-Aware Model Distributed Inference via Latent Representation Compre
+2503.14882 2025 Communication-Efficient Distributed On-Device LLM Inference Over Wireless Networ
+2201.12023 2022 Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Lear
+2303.06865 2023 FlexGen: High-Throughput Generative Inference of Large Language Models with a Si
+2006.10685 2020 Deep Learning Enabled Semantic Communication Systems
+1712.01887 2017 Deep Gradient Compression: Reducing the Communication Bandwidth for Distributed 
+2504.04718 2025 T1: Tool-integrated Verification for Test-time Compute Scaling in Small Language
+2602.03975 2026 Adaptive Test-Time Compute Allocation via Learned Heuristics over Categorical St
+2507.02076 2025 Reasoning on a Budget: A Survey of Adaptive and Controllable Test-Time Compute i
+2305.10601 2023 Tree of Thoughts: Deliberate Problem Solving with Large Language Models
+2308.09687 2023 Graph of Thoughts: Solving Elaborate Problems with Large Language Models
+2203.11171 2022 Self-Consistency Improves Chain of Thought Reasoning in Language Models
+2403.09629 2024 Quiet-STaR: Language Models Can Teach Themselves to Think Before Speaking
+2412.06769 2024 Training Large Language Models to Reason in a Continuous Latent Space
+2504.13171 2025 Sleep-time Compute: Beyond Inference Scaling at Test-time
+1603.08983 2016 Adaptive Computation Time for Recurrent Neural Networks
+2506.02153 2025 Small Language Models are the Future of Agentic AI
+2609.22951 2026 AgentRouter: Heterogeneous Model Routing for Cost-Optimal Multi-Step Agentic Wor
+2305.05176 2023 FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Pe
+2406.18665 2024 RouteLLM: Learning to Route LLMs with Preference Data
+2406.04692 2024 Mixture-of-Agents Enhances Large Language Model Capabilities
+2310.03714 2023 DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines
+2205.00445 2022 MRKL Systems: A modular, neuro-symbolic architecture that combines large languag
+2210.03629 2022 ReAct: Synergizing Reasoning and Acting in Language Models
+2302.04761 2023 Toolformer: Language Models Can Teach Themselves to Use Tools
+2312.04511 2023 An LLM Compiler for Parallel Function Calling
+2211.10435 2022 PAL: Program-aided Language Models
+2303.11366 2023 Reflexion: Language Agents with Verbal Reinforcement Learning
+2305.16291 2023 Voyager: An Open-Ended Embodied Agent with Large Language Models
+physics/0004057 2000 The information bottleneck method
+2005.11401 2020 Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks
+2112.04426 2021 Improving language models by retrieving from trillions of tokens
+2203.08913 2022 Memorizing Transformers
+2310.08560 2023 MemGPT: Towards LLMs as Operating Systems
+2404.16130 2024 From Local to Global: A Graph RAG Approach to Query-Focused Summarization
+2405.14831 2024 HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models
+2004.12832 2020 ColBERT: Efficient and Effective Passage Search via Contextualized Late Interact
+1603.09320 2016 Efficient and robust approximate nearest neighbor search using Hierarchical Navi
+2310.05736 2023 LLMLingua: Compressing Prompts for Accelerated Inference of Large Language Model
+2307.16789 2023 ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs
+2406.11794 2024 DataComp-LM: In search of the next generation of training sets for language mode
+1503.02531 2015 Distilling the Knowledge in a Neural Network
+2205.14135 2022 FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness
+2307.08691 2023 FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning
+2309.06180 2023 Efficient Memory Management for Large Language Model Serving with PagedAttention
+2402.02750 2024 KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache
+2404.14469 2024 SnapKV: LLM Knows What You are Looking for Before Generation
+2309.17453 2023 Efficient Streaming Language Models with Attention Sinks
+2306.14048 2023 H$_2$O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language
+2211.17192 2022 Fast Inference from Transformers via Speculative Decoding
+2401.10774 2024 Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads
+2503.01840 2025 EAGLE-3: Scaling up Inference Acceleration of Large Language Models via Training
+2404.16710 2024 LayerSkip: Enabling Early Exit Inference and Self-Speculative Decoding
+2404.02258 2024 Mixture-of-Depths: Dynamically allocating compute in transformer-based language 
+2405.04434 2024 DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Mod
+2310.17157 2023 Deja Vu: Contextual Sparsity for Efficient LLMs at Inference Time
+2601.05047 2026 Challenges and Research Directions for Large Language Model Inference Hardware
+2608.28048 2026 AI Hardware Accelerators for Large Language Models: Architectures and the Memory
+1704.04760 2017 In-Datacenter Performance Analysis of a Tensor Processing Unit
+1905.09822 2019 In-DRAM Bulk Bitwise Execution Engine
+1410.5401 2014 Neural Turing Machines
+2404.19756 2024 KAN: Kolmogorov-Arnold Networks
+2008.02217 2020 Hopfield Networks is All You Need
+1806.07366 2018 Neural Ordinary Differential Equations
+2006.04439 2020 Liquid Time-constant Networks
+1608.05263 2016 Design and Implementation of Probabilistic Programming Language Anglican
+1805.10872 2018 DeepProbLog: Neural Probabilistic Logic Programming
+1603.06560 2016 Hyperband: A Novel Bandit-Based Approach to Hyperparameter Optimization
+1807.01774 2018 BOHB: Robust and Efficient Hyperparameter Optimization at Scale
+2408.03314 2024 Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model

@@ -1,0 +1,16 @@
+From: Dr. Sachiko Kimura <info@kimura-dental.example>
+To: ren@crmapp.example
+Subject: the owner's CRM for our clinic - quote please
+Date: 4 Dec 2026
+
+Hello Nakagawa-san,
+
+We are a dental clinic and 6 of our staff would use the owner's CRM every day. We would like the Standard plan, paid yearly if that is cheaper.
+
+Our old system holds about 3,400 patient records. We can export them as a CSV file and would like you to import them for us. Please also set everything up, and give our staff one training session of 2 hours.
+
+Could you send us a quote?
+
+Thank you,
+Sachiko Kimura
+Kimura Dental Clinic

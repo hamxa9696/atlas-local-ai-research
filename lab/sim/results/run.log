@@ -1,0 +1,27 @@
+tasks: 24 | searching...
+combinations: 319506 in 82 s
+part 2: 36 real tasks (4B) / 36 (30B MoE); 114 configs x 2000 draws ...
+# Atlas Lab: simulation results
+
+Made by `python lab/sim/atlas_lab.py` in 96 s, 319506 combinations tried, 2000 uncertainty draws. No AI and no Claude were used to run it.
+
+## In plain words
+
+- Today (4B, nothing new): **25% right** on the 24 logged unseen tasks, **75% wrong but reported OK**, 2.0 min per task.
+- Best combination found within a modest build effort is listed first below. Its likely range of right answers is 58% to 74% (middle 66%).
+- These are estimates built on our real failure logs plus ranges for each technique. The ranking is useful; the exact numbers need a real test on a NEW sealed exam.
+
+
+PART 2 top combinations, table A:
+ 1. 30B-MoE: layers on card, 8 experts/word, no pruning, no drafting | checks 57%/63%/68% | hours 2.3/2.6/3.1 | beats ref both 0%
+ 2. 30B-MoE: layers on card, 8 experts/word, 25% experts pruned, 0.6B drafting | checks 56%/62%/67% | hours 1.3/1.5/1.8 | beats ref both 0%
+ 3. 30B-MoE: layers on card, 6 experts/word, 25% experts pruned, 0.6B drafting | checks 54%/60%/65% | hours 1.1/1.3/1.5 | beats ref both 9%
+ 4. Qwen3-4B on the card | checks 53%/59%/64% | hours 1.0/1.2/1.3 | beats ref both 0%
+ 5. 30B-MoE: layers on card, 4 experts/word, 25% experts pruned, 0.6B drafting | checks 47%/54%/60% | hours 0.8/1.0/1.2 | beats ref both 8%
+PART 2 top combinations, table B:
+ 1. 30B-MoE: layers on card, 8 experts/word, no pruning, no drafting + checks+learn | checks 60%/69%/77% | hours 2.6/3.1/3.6 | beats ref both 0%
+ 2. Qwen3-8B (20 layers on card) + checks+learn | checks 58%/67%/76% | hours 2.3/2.6/3.0 | beats ref both 0%
+ 3. 30B-MoE: layers on card, 8 experts/word, 25% experts pruned, 0.6B drafting + checks+learn | checks 58%/67%/76% | hours 1.5/1.8/2.1 | beats ref both 0%
+ 4. 30B-MoE: layers on card, 6 experts/word, 25% experts pruned, 0.6B drafting + checks+learn | checks 56%/65%/74% | hours 1.3/1.5/1.7 | beats ref both 0%
+ 5. Qwen3-4B on the card + checks+learn | checks 55%/65%/74% | hours 1.2/1.3/1.6 | beats ref both 0%
+DONE in 103 s -> lab/sim/results/latest.md

@@ -1,0 +1,216 @@
+{
+  "sensitivity": {
+    "attn_q@early|q2_k": 0.034149,
+    "attn_q@early|q3_k": 0.013636,
+    "attn_q@early|q4_k": 0.004047,
+    "attn_q@middle|q2_k": 0.030427,
+    "attn_q@middle|q3_k": 0.011183,
+    "attn_q@middle|q4_k": 0.002875,
+    "attn_q@late|q2_k": 0.028017,
+    "attn_q@late|q3_k": 0.009157,
+    "attn_q@late|q4_k": 0.0026,
+    "attn_k@early|q2_k": 0.032599,
+    "attn_k@early|q3_k": 0.013537,
+    "attn_k@early|q4_k": 0.003813,
+    "attn_k@middle|q2_k": 0.025765,
+    "attn_k@middle|q3_k": 0.012169,
+    "attn_k@middle|q4_k": 0.002963,
+    "attn_k@late|q2_k": 0.0244,
+    "attn_k@late|q3_k": 0.01179,
+    "attn_k@late|q4_k": 0.002879,
+    "attn_v@early|q2_k": 0.071519,
+    "attn_v@early|q3_k": 0.027514,
+    "attn_v@early|q4_k": 0.007491,
+    "attn_v@middle|q2_k": 0.046601,
+    "attn_v@middle|q3_k": 0.020631,
+    "attn_v@middle|q4_k": 0.004835,
+    "attn_v@late|q2_k": 0.026567,
+    "attn_v@late|q3_k": 0.009993,
+    "attn_v@late|q4_k": 0.002971,
+    "attn_output@early|q2_k": 0.056681,
+    "attn_output@early|q3_k": 0.020424,
+    "attn_output@early|q4_k": 0.006402,
+    "attn_output@middle|q2_k": 0.054935,
+    "attn_output@middle|q3_k": 0.01836,
+    "attn_output@middle|q4_k": 0.005028,
+    "attn_output@late|q2_k": 0.018268,
+    "attn_output@late|q3_k": 0.006706,
+    "attn_output@late|q4_k": 0.001875,
+    "ffn_gate@early|q2_k": 0.069424,
+    "ffn_gate@early|q3_k": 0.02561,
+    "ffn_gate@early|q4_k": 0.007307,
+    "ffn_gate@middle|q2_k": 0.032356,
+    "ffn_gate@middle|q3_k": 0.01203,
+    "ffn_gate@middle|q4_k": 0.003208,
+    "ffn_gate@late|q2_k": 0.034052,
+    "ffn_gate@late|q3_k": 0.013473,
+    "ffn_gate@late|q4_k": 0.002913,
+    "ffn_up@early|q2_k": 0.074074,
+    "ffn_up@early|q3_k": 0.031868,
+    "ffn_up@early|q4_k": 0.009186,
+    "ffn_up@middle|q2_k": 0.054793,
+    "ffn_up@middle|q3_k": 0.023567,
+    "ffn_up@middle|q4_k": 0.005074,
+    "ffn_up@late|q2_k": 0.044745,
+    "ffn_up@late|q3_k": 0.017678,
+    "ffn_up@late|q4_k": 0.004478,
+    "ffn_down@early|q2_k": 0.091359,
+    "ffn_down@early|q3_k": 0.049128,
+    "ffn_down@early|q4_k": 0.00903,
+    "ffn_down@middle|q2_k": 0.050387,
+    "ffn_down@middle|q3_k": 0.017332,
+    "ffn_down@middle|q4_k": 0.004714,
+    "ffn_down@late|q2_k": 0.04349,
+    "ffn_down@late|q3_k": 0.017223,
+    "ffn_down@late|q4_k": 0.004199,
+    "token_embd|q2_k": 0.241488,
+    "token_embd|q3_k": 0.06355,
+    "token_embd|q4_k": 0.01595
+  },
+  "variants": {
+    "std_Q4_K_M": {
+      "size": 396704608,
+      "kl_same": [
+        0.061257,
+        90.417
+      ]
+    },
+    "auto_Q4_K_M": {
+      "size": 396676960,
+      "kl_same": [
+        0.045568,
+        91.912
+      ]
+    },
+    "ours_Q4_K_M": {
+      "size": 395898720,
+      "kl_same": [
+        0.037701,
+        91.887
+      ],
+      "predicted_kl": 0.044943135878690456,
+      "mix": {
+        "attn_q@early": "q5_k",
+        "attn_q@middle": "q5_k",
+        "attn_q@late": "q5_k",
+        "attn_k@early": "q6_k",
+        "attn_k@middle": "q6_k",
+        "attn_k@late": "q5_k",
+        "attn_v@early": "q6_k",
+        "attn_v@middle": "q6_k",
+        "attn_v@late": "q5_k",
+        "attn_output@early": "q5_k",
+        "attn_output@middle": "q5_k",
+        "attn_output@late": "q4_k",
+        "ffn_gate@early": "q5_k",
+        "ffn_gate@middle": "q5_k",
+        "ffn_gate@late": "q4_k",
+        "ffn_up@early": "q5_k",
+        "ffn_up@middle": "q5_k",
+        "ffn_up@late": "q5_k",
+        "ffn_down@early": "q5_k",
+        "ffn_down@middle": "q5_k",
+        "ffn_down@late": "q5_k",
+        "token_embd": "q4_k"
+      }
+    },
+    "std_Q3_K_M": {
+      "size": 347126624,
+      "kl_same": [
+        0.196978,
+        83.211
+      ]
+    },
+    "auto_Q3_K_M": {
+      "size": 347090784,
+      "kl_same": [
+        0.079417,
+        89.142
+      ]
+    },
+    "ours_Q3_K_M": {
+      "size": 346435424,
+      "kl_same": [
+        0.075761,
+        89.265
+      ],
+      "predicted_kl": 0.10063832284184279,
+      "mix": {
+        "attn_q@early": "q4_k",
+        "attn_q@middle": "q4_k",
+        "attn_q@late": "q4_k",
+        "attn_k@early": "q5_k",
+        "attn_k@middle": "q4_k",
+        "attn_k@late": "q4_k",
+        "attn_v@early": "q5_k",
+        "attn_v@middle": "q5_k",
+        "attn_v@late": "q5_k",
+        "attn_output@early": "q4_k",
+        "attn_output@middle": "q4_k",
+        "attn_output@late": "q4_k",
+        "ffn_gate@early": "q4_k",
+        "ffn_gate@middle": "q4_k",
+        "ffn_gate@late": "q4_k",
+        "ffn_up@early": "q4_k",
+        "ffn_up@middle": "q4_k",
+        "ffn_up@late": "q4_k",
+        "ffn_down@early": "q4_k",
+        "ffn_down@middle": "q4_k",
+        "ffn_down@late": "q4_k",
+        "token_embd": "q4_k"
+      }
+    },
+    "std_Q2_K": {
+      "size": 296237920,
+      "kl_same": [
+        0.68444,
+        67.819
+      ]
+    },
+    "auto_Q2_K": {
+      "size": 296218464,
+      "kl_same": [
+        0.198013,
+        82.426
+      ]
+    },
+    "ours_Q2_K": {
+      "size": 295781216,
+      "kl_same": [
+        0.196833,
+        82.647
+      ],
+      "predicted_kl": 0.23412787355491355,
+      "mix": {
+        "attn_q@early": "q4_k",
+        "attn_q@middle": "q3_k",
+        "attn_q@late": "q3_k",
+        "attn_k@early": "q4_k",
+        "attn_k@middle": "q4_k",
+        "attn_k@late": "q4_k",
+        "attn_v@early": "q5_k",
+        "attn_v@middle": "q4_k",
+        "attn_v@late": "q4_k",
+        "attn_output@early": "q4_k",
+        "attn_output@middle": "q4_k",
+        "attn_output@late": "q3_k",
+        "ffn_gate@early": "q4_k",
+        "ffn_gate@middle": "q3_k",
+        "ffn_gate@late": "q3_k",
+        "ffn_up@early": "q4_k",
+        "ffn_up@middle": "q4_k",
+        "ffn_up@late": "q3_k",
+        "ffn_down@early": "q4_k",
+        "ffn_down@middle": "q3_k",
+        "ffn_down@late": "q3_k",
+        "token_embd": "q3_k"
+      }
+    }
+  },
+  "speed": {
+    "std_Q4_K_M": "50.445540",
+    "ours_Q4_K_M": "47.391812",
+    "std_Q2_K": "53.164863",
+    "ours_Q2_K": "49.394397"
+  }
+}

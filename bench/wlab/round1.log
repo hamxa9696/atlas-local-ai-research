@@ -1,0 +1,82 @@
+23:52:00 reference logits
+23:53:39 code importance matrix
+00:01:55 sens attn_q@early|q2_k 0.034149
+00:03:34 sens attn_q@early|q3_k 0.013636
+00:05:13 sens attn_q@early|q4_k 0.004047
+00:06:50 sens attn_q@middle|q2_k 0.030427
+00:08:28 sens attn_q@middle|q3_k 0.011183
+00:10:02 sens attn_q@middle|q4_k 0.002875
+00:11:37 sens attn_q@late|q2_k 0.028017
+00:13:10 sens attn_q@late|q3_k 0.009157
+00:14:46 sens attn_q@late|q4_k 0.0026
+00:16:22 sens attn_k@early|q2_k 0.032599
+00:17:56 sens attn_k@early|q3_k 0.013537
+00:19:35 sens attn_k@early|q4_k 0.003813
+00:21:11 sens attn_k@middle|q2_k 0.025765
+00:22:43 sens attn_k@middle|q3_k 0.012169
+00:24:19 sens attn_k@middle|q4_k 0.002963
+00:26:04 sens attn_k@late|q2_k 0.0244
+00:27:49 sens attn_k@late|q3_k 0.01179
+00:29:33 sens attn_k@late|q4_k 0.002879
+00:31:20 sens attn_v@early|q2_k 0.071519
+00:33:08 sens attn_v@early|q3_k 0.027514
+00:34:56 sens attn_v@early|q4_k 0.007491
+00:36:39 sens attn_v@middle|q2_k 0.046601
+00:38:22 sens attn_v@middle|q3_k 0.020631
+00:40:03 sens attn_v@middle|q4_k 0.004835
+00:41:43 sens attn_v@late|q2_k 0.026567
+00:43:23 sens attn_v@late|q3_k 0.009993
+00:45:12 sens attn_v@late|q4_k 0.002971
+00:47:03 sens attn_output@early|q2_k 0.056681
+00:48:50 sens attn_output@early|q3_k 0.020424
+00:50:32 sens attn_output@early|q4_k 0.006402
+00:52:16 sens attn_output@middle|q2_k 0.054935
+00:54:01 sens attn_output@middle|q3_k 0.01836
+00:55:38 sens attn_output@middle|q4_k 0.005028
+00:57:21 sens attn_output@late|q2_k 0.018268
+00:58:54 sens attn_output@late|q3_k 0.006706
+01:00:32 sens attn_output@late|q4_k 0.001875
+01:02:08 sens ffn_gate@early|q2_k 0.069424
+01:03:44 sens ffn_gate@early|q3_k 0.02561
+01:05:21 sens ffn_gate@early|q4_k 0.007307
+01:06:54 sens ffn_gate@middle|q2_k 0.032356
+01:08:33 sens ffn_gate@middle|q3_k 0.01203
+01:10:06 sens ffn_gate@middle|q4_k 0.003208
+01:11:39 sens ffn_gate@late|q2_k 0.034052
+01:13:12 sens ffn_gate@late|q3_k 0.013473
+01:14:54 sens ffn_gate@late|q4_k 0.002913
+01:16:35 sens ffn_up@early|q2_k 0.074074
+01:18:07 sens ffn_up@early|q3_k 0.031868
+01:19:47 sens ffn_up@early|q4_k 0.009186
+01:21:22 sens ffn_up@middle|q2_k 0.054793
+01:22:54 sens ffn_up@middle|q3_k 0.023567
+01:24:30 sens ffn_up@middle|q4_k 0.005074
+01:26:08 sens ffn_up@late|q2_k 0.044745
+01:27:40 sens ffn_up@late|q3_k 0.017678
+01:29:14 sens ffn_up@late|q4_k 0.004478
+01:30:47 sens ffn_down@early|q2_k 0.091359
+01:32:22 sens ffn_down@early|q3_k 0.049128
+01:33:57 sens ffn_down@early|q4_k 0.00903
+01:35:32 sens ffn_down@middle|q2_k 0.050387
+01:37:05 sens ffn_down@middle|q3_k 0.017332
+01:38:42 sens ffn_down@middle|q4_k 0.004714
+01:40:22 sens ffn_down@late|q2_k 0.04349
+01:42:07 sens ffn_down@late|q3_k 0.017223
+01:43:53 sens ffn_down@late|q4_k 0.004199
+01:45:37 sens token_embd|q2_k 0.241488
+01:47:11 sens token_embd|q3_k 0.06355
+01:48:57 sens token_embd|q4_k 0.01595
+01:50:20 std_Q4_K_M {'size': 396704608, 'kl_same': (0.061257, 90.417)}
+01:57:08 auto_Q4_K_M {'size': 396676960, 'kl_same': (0.045568, 91.912)}
+01:58:36 ours_Q4_K_M {'size': 395898720, 'kl_same': (0.037701, 91.887), 'predicted_kl': 0.044943135878690456}
+01:59:52 std_Q3_K_M {'size': 347126624, 'kl_same': (0.196978, 83.211)}
+02:06:33 auto_Q3_K_M {'size': 347090784, 'kl_same': (0.079417, 89.142)}
+02:07:57 ours_Q3_K_M {'size': 346435424, 'kl_same': (0.075761, 89.265), 'predicted_kl': 0.10063832284184279}
+02:09:20 std_Q2_K {'size': 296237920, 'kl_same': (0.68444, 67.819)}
+02:16:02 auto_Q2_K {'size': 296218464, 'kl_same': (0.198013, 82.426)}
+02:17:16 ours_Q2_K {'size': 295781216, 'kl_same': (0.196833, 82.647), 'predicted_kl': 0.23412787355491355}
+02:17:19 speed std_Q4_K_M 50.445540
+02:17:22 speed ours_Q4_K_M 47.391812
+02:17:25 speed std_Q2_K 53.164863
+02:17:29 speed ours_Q2_K 49.394397
+02:17:29 DONE

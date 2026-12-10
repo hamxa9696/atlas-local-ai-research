@@ -1,0 +1,17 @@
+From: Emi Sato <emi@sato-bakery.example>
+To: Kenta Aoyama
+Date: 2026-12-04
+Subject: Website for the bakery
+
+Hello Aoyama-san,
+
+A friend recommended you. I run a small bakery and I would like a simple website with four pages (home, menu, about us and access).
+
+I have three questions:
+1. How long would it take to build?
+2. Do you offer monthly maintenance afterwards, and how much is it?
+3. Could you start this December?
+
+Thank you very much,
+Emi Sato
+Sato Bakery

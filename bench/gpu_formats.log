@@ -1,0 +1,10 @@
+== re-pack -> Q4_0
+== re-pack -> IQ4_NL
+== re-pack -> Q4_K_S
+== re-pack -> Q3_K_M
+== bench Qwen3-4B-Q4_K_M.gguf
+== bench Qwen3-4B-IQ4_NL.gguf
+== bench Qwen3-4B-Q3_K_M.gguf
+== bench Qwen3-4B-Q4_0.gguf
+== bench Qwen3-4B-Q4_K_S.gguf
+Done -> /c/Users/user/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/0523df51-fc0d-4fbb-9b0a-7118d41f1d53/127b5437-3f3f-4761-af2a-266532c617c9/scratch-2026-12-04-c4f364/bench/gpu_formats.md  (log the numbers in PROGRESS.md; kill rule: best tg128 < 1.15x Q4_K_M)

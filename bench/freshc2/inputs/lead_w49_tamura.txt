@@ -1,0 +1,6 @@
+From: Hiroshi Tamura <h.tamura@tamura-log.example>
+Date: Tue 1 Dec 2026
+Subject: Inquiry
+
+Dear Sir, we are Tamura Logistics KK in Osaka, Japan. Thirty people would use the system. We must connect it to our warehouse system through an API. Please quote in yen.
+Hiroshi Tamura

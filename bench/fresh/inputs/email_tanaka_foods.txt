@@ -1,0 +1,18 @@
+From: Mitsuru Tanaka <m.tanaka@tanaka-foods.example>
+To: Kenta Aoyama
+Date: 2026-12-04
+Subject: Quote request
+
+Dear Aoyama-san,
+
+Thank you again for the work on our shop page earlier this year. We would now like to ask for three things:
+
+1. A small script that cleans up the weekly order CSV we get from our wholesaler (removes blank rows and fixes the date format).
+2. One training session for our two office staff so they can run it themselves.
+3. Maintenance for the script for three months after delivery.
+
+Could you send us a quote? We would like to decide by 18 December.
+
+Best regards,
+Mitsuru Tanaka
+Tanaka Foods

@@ -1,0 +1,1398 @@
+{
+  "label": "v0.9-step2-4b",
+  "date": "2026-12-06 19:46",
+  "warm_up": {
+    "seconds": 8.1,
+    "reflex": "restored saved reading in 0.04s",
+    "brain": "restored saved reading in 0.12s"
+  },
+  "tasks_run": 12,
+  "checks_passed": 4,
+  "strict_passed": 0,
+  "checks_total": 266,
+  "checks_ok": 159,
+  "tournament_k": 1,
+  "features": [
+    "codecheck",
+    "escalate",
+    "fast",
+    "figures",
+    "ledger",
+    "limits",
+    "merge",
+    "rows",
+    "types"
+  ],
+  "stats": {
+    "tasks_ok": 4,
+    "no_ai_share": 0.0,
+    "by_gate": {
+      "brain": {
+        "count": 4,
+        "avg_s": 218.21,
+        "energy_wh": 6.0615,
+        "ai_words": 3779
+      }
+    }
+  },
+  "skills": 0,
+  "rows": [
+    {
+      "id": "C2-01",
+      "category": "coding",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "verified": false,
+      "not_verified": [
+        "missing: invoicing_rules.md",
+        "code: 1 of the checks taken from the task fail"
+      ],
+      "seconds": 455.801,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 700,
+          "gen": 411,
+          "s": 102.22,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 472,
+          "gen": 864,
+          "s": 139.63,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 126,
+          "gen": 468,
+          "s": 89.81,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 100,
+          "gen": 503,
+          "s": 115.83,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 1448,
+      "ai_wrote": 2316,
+      "mWh_est": 3165.28,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "escalate skipped for code/invoice_no.py: MemoryError: not enough free memory: 2.5 GB free, 6.2 GB needed"
+      ],
+      "answer": "Not verified: missing: invoicing_rules.md; code: 1 of the checks taken from the task fail. Wrote code/invoice_no.py. Please check: code/invoice_no.py: agree with the code: assert next_invoice_number(c",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "invoicing_rules.md"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "code/invoice_no.py",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "fail",
+          "checks": {
+            "hard": 1,
+            "soft": 0,
+            "model": 0,
+            "repairs": 0,
+            "lost": [
+              "it was the same code as before",
+              "it failed assert next_invoice_number(client, issue_date, existing=None) == 'str, in code/invoice_no.py'  -> NameError: name 'client' is not defined"
+            ],
+            "hard_fail": 1,
+            "fail": 1
+          },
+          "ledger": {
+            "items": 2,
+            "counts": 0,
+            "missing": [
+              "missing: invoicing_rules.md"
+            ]
+          },
+          "escalate": {
+            "bad": 2,
+            "kept": "4b",
+            "skipped": "MemoryError: not enough free memory: 2.5 GB free, 6.2 GB needed"
+          },
+          "fails": [
+            "missing: invoicing_rules.md"
+          ],
+          "s": 447.8
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "code/invoice_no.py: [basic] import/run failed:     if not isinstance(issue_date, (datetime.date, datetime.datetime)): NameError: name 'datetime' is not defined",
+        "code/invoice_no.py: [sequence] import/run failed:     if not isinstance(issue_date, (datetime.date, datetime.datetime)): NameError: name 'datetime' is not defined",
+        "code/invoice_no.py: [scope] import/run failed:     if not isinstance(issue_date, (datetime.date, datetime.datetime)): NameError: name 'datetime' is not defined",
+        "code/invoice_no.py: [filtering] import/run failed:     if not isinstance(issue_date, (datetime.date, datetime.datetime)): NameError: name 'datetime' is not defined",
+        "code/invoice_no.py: [client_input] import/run failed:     if not isinstance(issue_date, (datetime.date, datetime.datetime)): NameError: name 'datetime' is not defined",
+        "code/invoice_no.py: [limits] import/run failed:     if not isinstance(issue_date, (datetime.date, datetime.datetime)): NameError: name 'datetime' is not defined",
+        "code/invoice_no.py: [dates] import/run failed:     if not isinstance(issue_date, (datetime.date, datetime.datetime)): NameError: name 'datetime' is not defined",
+        "code/invoice_no.py: [errors] import/run failed:     if not isinstance(issue_date, (datetime.date, datetime.datetime)): NameError: name 'datetime' is not defined",
+        "code/invoice_no.py: [no_mutation] import/run failed:     if not isinstance(issue_date, (datetime.date, datetime.datetime)): NameError: name 'datetime' is not defined"
+      ],
+      "n_checks": 9,
+      "n_passed": 0
+    },
+    {
+      "id": "C2-02",
+      "category": "coding",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "verified": false,
+      "not_verified": [
+        "code: 1 of the checks taken from the task fail"
+      ],
+      "seconds": 771.106,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 777,
+          "gen": 738,
+          "s": 188.49,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 798,
+          "gen": 900,
+          "s": 206.73,
+          "hit_limit": true
+        },
+        {
+          "kind": "repair",
+          "read": 289,
+          "gen": 900,
+          "s": 185.14,
+          "hit_limit": true
+        },
+        {
+          "kind": "repair",
+          "read": 107,
+          "gen": 869,
+          "s": 185.04,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 2021,
+      "ai_wrote": 3474,
+      "mWh_est": 5354.9,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "escalate skipped for code/phone.py: MemoryError: not enough free memory: 2.5 GB free, 6.2 GB needed"
+      ],
+      "answer": "Not verified: code: 1 of the checks taken from the task fail. Wrote code/phone.py. Please check: code/phone.py: n from the task still disagree with the code: assert normalize_phone(raw, default_countr",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "phone_rules.md"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "code/phone.py",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": true,
+          "self_test": "fail",
+          "checks": {
+            "hard": 1,
+            "soft": 0,
+            "model": 0,
+            "repairs": 0,
+            "lost": [
+              "code does not compile: '[' was never closed (line 57)",
+              "it failed assert normalize_phone(raw, default_country) == 'str, in code/phone.py'  -> NameError: name 'raw' is not defined"
+            ],
+            "hard_fail": 1,
+            "fail": 1
+          },
+          "ledger": {
+            "items": 2,
+            "counts": 0,
+            "missing": []
+          },
+          "escalate": {
+            "bad": 1,
+            "kept": "4b",
+            "skipped": "MemoryError: not enough free memory: 2.5 GB free, 6.2 GB needed"
+          },
+          "fails": [],
+          "s": 765.7
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "code/phone.py: [gb] 8 hidden case(s) failed, e.g. [\"raised\", \"ValueError('Invalid national number length')\", \"want\", \"'+442079460958'\"]",
+        "code/phone.py: [us] 7 hidden case(s) failed, e.g. [\"raised\", \"ValueError('Invalid national number length for US')\", \"want\", \"'+14155550132'\"]",
+        "code/phone.py: [au] 6 hidden case(s) failed, e.g. [\"raised\", \"ValueError('Invalid national number length')\", \"want\", \"'+61412345678'\"]",
+        "code/phone.py: [de] 6 hidden case(s) failed, e.g. [\"raised\", \"ValueError('Invalid national number length')\", \"want\", \"'+493012345678'\"]",
+        "code/phone.py: [jp] 6 hidden case(s) failed, e.g. [\"raised\", \"ValueError('Invalid national number length')\", \"want\", \"'+81312345678'\"]",
+        "code/phone.py: [intl_prefix] 5 hidden case(s) failed, e.g. [\"raised\", \"ValueError('Invalid country code after plus sign')\", \"want\", \"'+14155550132'\"]",
+        "code/phone.py: [extension] 7 hidden case(s) failed, e.g. [\"raised\", \"ValueError('Invalid characters in phone number')\", \"want\", \"'+442079460958;ext=12'\"]",
+        "code/phone.py: [errors_length] 2 hidden case(s) failed, e.g. [\"no error\", \"'0412 345 67'\", \"'+AU412 345 67'\"]",
+        "code/phone.py: [errors_types] 4 hidden case(s) failed, e.g. [\"wrong error type\", \"None\", \"AttributeError\"]"
+      ],
+      "n_checks": 10,
+      "n_passed": 1
+    },
+    {
+      "id": "C2-03",
+      "category": "coding",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "verified": false,
+      "not_verified": [
+        "code does not compile: leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers (line 32)",
+        "code: no tests were run"
+      ],
+      "seconds": 156.992,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 543,
+          "gen": 185,
+          "s": 43.04,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 247,
+          "gen": 600,
+          "s": 107.88,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 843,
+      "ai_wrote": 898,
+      "mWh_est": 1090.22,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "escalate skipped for code/retry.py: MemoryError: not enough free memory: 2.5 GB free, 6.2 GB needed"
+      ],
+      "answer": "Not verified: code does not compile: leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers (line 32); code: no tests were run. Wrote code/retry.py. Please ch",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "webhook_retry_policy.md"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "code/retry.py",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": true,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 2,
+            "counts": 0,
+            "missing": []
+          },
+          "escalate": {
+            "bad": 1,
+            "kept": "4b",
+            "skipped": "MemoryError: not enough free memory: 2.5 GB free, 6.2 GB needed"
+          },
+          "fails": [
+            "code does not compile: leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers (line 32)"
+          ],
+          "s": 150.9
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "code/retry.py: [basic] import/run failed:                                                                     ^ SyntaxError: leading zeros in decimal integer literals are not permitted; use an 0o prefix",
+        "code/retry.py: [window] import/run failed:                                                                     ^ SyntaxError: leading zeros in decimal integer literals are not permitted; use an 0o prefix",
+        "code/retry.py: [boundaries] import/run failed:                                                                     ^ SyntaxError: leading zeros in decimal integer literals are not permitted; use an 0o prefix",
+        "code/retry.py: [timezone_input] import/run failed:                                                                     ^ SyntaxError: leading zeros in decimal integer literals are not permitted; use an 0o prefix",
+        "code/retry.py: [utc_output] import/run failed:                                                                     ^ SyntaxError: leading zeros in decimal integer literals are not permitted; use an 0o prefix",
+        "code/retry.py: [counts] import/run failed:                                                                     ^ SyntaxError: leading zeros in decimal integer literals are not permitted; use an 0o prefix",
+        "code/retry.py: [fuzz] import/run failed:                                                                     ^ SyntaxError: leading zeros in decimal integer literals are not permitted; use an 0o prefix",
+        "code/retry.py: [errors] import/run failed:                                                                     ^ SyntaxError: leading zeros in decimal integer literals are not permitted; use an 0o prefix"
+      ],
+      "n_checks": 8,
+      "n_passed": 0
+    },
+    {
+      "id": "C2-04",
+      "category": "data to table",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "verified": true,
+      "not_verified": [],
+      "seconds": 292.968,
+      "calls": [
+        {
+          "kind": "rows",
+          "read": 492,
+          "gen": 141,
+          "s": 43.16,
+          "hit_limit": false
+        },
+        {
+          "kind": "figures",
+          "read": 1537,
+          "gen": 400,
+          "s": 148.41,
+          "hit_limit": true
+        },
+        {
+          "kind": "ledger",
+          "read": 258,
+          "gen": 170,
+          "s": 49.2,
+          "hit_limit": true
+        },
+        {
+          "kind": "write",
+          "read": 65,
+          "gen": 86,
+          "s": 22.68,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 189,
+          "gen": 78,
+          "s": 24.97,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 2620,
+      "ai_wrote": 950,
+      "mWh_est": 2034.5,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "[figures computed by Atlas: exact, use them as they are, never recalculate]\ninvoices_q4.csv: 27 rows (not counting the header).\ninvoices_q4.csv, column currency: aud = 7, eur = 5, gbp = 6, jpy = 5, usd = 4.\ninvoices_q4.csv, column amount: sum 846,347.50, smallest 72, largest 216,000.\ninvoices_q4.csv, column status: paid = 21, unpaid = 2, void = 1, refunded = 1, overdue = 1, partial = 1.",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Verified. Wrote out/c2_04_paid.md.",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "invoices_q4.csv"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "rows",
+          "valid": false,
+          "s": 43.16
+        },
+        {
+          "action": "figures",
+          "lines": 0,
+          "s": 148.41
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_04_paid.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": true,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 3,
+            "counts": 0,
+            "missing": []
+          },
+          "fails": [],
+          "s": 47.7
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "no markdown table with a header and rows"
+      ],
+      "n_checks": 7,
+      "n_passed": 6
+    },
+    {
+      "id": "C2-05",
+      "category": "data to JSON",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "verified": false,
+      "not_verified": [
+        "numbers not found in the sources: 12:00:00",
+        "missing: Brightwell Logistics"
+      ],
+      "seconds": 199.909,
+      "calls": [
+        {
+          "kind": "pick",
+          "read": 823,
+          "gen": 27,
+          "s": 34.45,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 642,
+          "gen": 387,
+          "s": 77.1,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 460,
+          "gen": 387,
+          "s": 84.47,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 2003,
+      "ai_wrote": 867,
+      "mWh_est": 1388.26,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "escalate skipped for out/c2_05_failed.json: MemoryError: not enough free memory: 2.5 GB free, 6.2 GB needed"
+      ],
+      "answer": "Not verified: numbers not found in the sources: 12:00:00; missing: Brightwell Logistics. Wrote out/c2_05_failed.json. Please check: out/c2_05_failed.json: wrote 867 characters to out/c2_05_failed.json",
+      "steps": [
+        {
+          "action": "pick",
+          "offered": 30,
+          "picked": [
+            "webhook_incidents_notes.md",
+            "webhook_retry_policy.md"
+          ],
+          "s": 34.45
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "webhook_incidents_notes.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "webhook_retry_policy.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_05_failed.json",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 2,
+            "counts": 0,
+            "missing": [
+              "missing: Brightwell Logistics"
+            ]
+          },
+          "escalate": {
+            "bad": 2,
+            "kept": "4b",
+            "skipped": "MemoryError: not enough free memory: 2.5 GB free, 6.2 GB needed"
+          },
+          "fails": [
+            "numbers not found in the sources: 12:00:00",
+            "missing: Brightwell Logistics"
+          ],
+          "s": 161.6
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "6 entries (want 10)",
+        "missing failed deliveries: [(2026, 11, 3, 9, 14, 22), (2026, 11, 3, 9, 14, 52), (2026, 11, 5, 13, 40, 5)]",
+        "entries that are not failed Brightwell Logistics deliveries in November: [(2026, 12, 5, 12, 0, 0), (2026, 12, 5, 12, 0, 0), (2026, 12, 5, 12, 0, 0)]"
+      ],
+      "n_checks": 10,
+      "n_passed": 7
+    },
+    {
+      "id": "C2-06",
+      "category": "data to table",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "verified": true,
+      "not_verified": [],
+      "seconds": 350.428,
+      "calls": [
+        {
+          "kind": "rows",
+          "read": 501,
+          "gen": 131,
+          "s": 36.31,
+          "hit_limit": false
+        },
+        {
+          "kind": "figures",
+          "read": 1076,
+          "gen": 275,
+          "s": 99.5,
+          "hit_limit": false
+        },
+        {
+          "kind": "figures",
+          "read": 354,
+          "gen": 200,
+          "s": 60.38,
+          "hit_limit": true
+        },
+        {
+          "kind": "ledger",
+          "read": 294,
+          "gen": 170,
+          "s": 49.61,
+          "hit_limit": true
+        },
+        {
+          "kind": "write",
+          "read": 88,
+          "gen": 276,
+          "s": 49.98,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 411,
+          "gen": 276,
+          "s": 49.24,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 2829,
+      "ai_wrote": 1419,
+      "mWh_est": 2433.53,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "[figures computed by Atlas: exact, use them as they are, never recalculate]\ncrm_customers.csv: 20 rows (not counting the header).\ncrm_customers.csv, column country: au = 5, de = 2, gb = 4, jp = 4, us = 4, nl = 1.\ncrm_customers.csv, column currency: aud = 5, eur = 3, gbp = 4, jpy = 4, usd = 4.\ncrm_customers.csv, column plan: pro = 9, business = 5, starter = 6.\ncrm_customers.csv, column seats: sum 189, smallest 2, largest 30.\ncrm_customers.csv, column status: active = 18, paused = 1, churned = 1.",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Verified. Wrote out/c2_06_renewals.md.",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "crm_customers.csv"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "rows",
+          "valid": false,
+          "s": 36.31
+        },
+        {
+          "action": "figures",
+          "lines": 0,
+          "s": 159.9,
+          "unread": "1. ITEMS: company | Renewal (YYYY-MM-DD) | Plan | Monthly fee | total monthly fee for each currency  \n2. RULES: the dates in the csv are dd/mm/yyyy except for US ones which are mm/dd/yyyy.  \n3. CALC: Harbourview Dental = 2026-12-15, Linden & Voss GmbH = 2027-01-04, Osei Retail Ltd = 2027-03-01, Tamamura Logistics KK = 2027-01-10, Larkspur Studio = 2026-12-12, Redwood Clinics = 2027-01-31, Calloway & Sons = 2027-02-01, Marden Foods = 2027-01-31, Sato Seika = 2027-02-05, Eisenhower Tools GmbH = 2026-12-11, Pemberton Legal = 2026-12-03, Coral Bay Diving = 2027-01-06, Okafor Imports = 2027-01-12",
+          "again": true
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_06_renewals.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": true,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 6,
+            "counts": 0,
+            "missing": []
+          },
+          "fails": [],
+          "s": 99.2
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "8 customer rows (want 12)",
+        "Harbourview Dental: want 2026-12-15 / Pro / 176, got ['2026-12-08', 'Pro', '$176.00']",
+        "Linden & Voss GmbH: want 2027-01-04 / Pro / 378, got no row",
+        "Tamura Logistics KK: want 2027-01-10 / Business / 216000, got no row",
+        "Larkspur Studio: want 2026-12-20 / Pro / 725, got ['2026-12-12', 'Pro', '$725.00']",
+        "Dijkstra Bikes: want 2027-01-02 / Business / 270, got no row",
+        "Ando Print: want 2026-12-08 / Starter / 18000, got no row",
+        "Eisenhower Tools GmbH: want 2026-12-11 / Pro / 243, got no row",
+        "Hartley Print: want 2027-01-06 / Pro / 290, got ['2027-01-01', 'Pro', '$290.00']",
+        "rows are not sorted soonest first",
+        "total monthly fee for AUD (440.00) missing",
+        "total monthly fee for EUR (891.00) missing",
+        "total monthly fee for GBP (180.00) missing",
+        "total monthly fee for JPY (234,000.00) missing",
+        "total monthly fee for USD (1,603.00) missing"
+      ],
+      "n_checks": 28,
+      "n_passed": 13
+    },
+    {
+      "id": "C2-07",
+      "category": "client email",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "verified": false,
+      "not_verified": [
+        "missing: Harbourview Dental",
+        "missing: AUD 176.00 (email_harbourview.txt)",
+        "missing: 15 minutes (known_issues.md)"
+      ],
+      "seconds": 157.486,
+      "calls": [
+        {
+          "kind": "pick",
+          "read": 1005,
+          "gen": 24,
+          "s": 29.14,
+          "hit_limit": false
+        },
+        {
+          "kind": "ledger",
+          "read": 599,
+          "gen": 110,
+          "s": 35.35,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 193,
+          "gen": 269,
+          "s": 41.16,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 382,
+          "gen": 269,
+          "s": 46.27,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 2233,
+      "ai_wrote": 783,
+      "mWh_est": 1093.65,
+      "skill": null,
+      "notes": [
+        "reflex: would have to compose text -> thinking brain",
+        "escalate skipped for out/c2_07_reply.md: MemoryError: not enough free memory: 2.5 GB free, 6.2 GB needed"
+      ],
+      "answer": "Not verified: missing: Harbourview Dental; missing: AUD 176.00 (email_harbourview.txt); missing: 15 minutes (known_issues.md). Wrote out/c2_07_reply.md. Please check: out/c2_07_reply.md: wrote 967 cha",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "email_harbourview.txt"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "pick",
+          "offered": 30,
+          "picked": [
+            "billing_ledger.csv",
+            "known_issues.md"
+          ],
+          "s": 29.14
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "billing_ledger.csv"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "known_issues.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_07_reply.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 12,
+            "counts": 0,
+            "missing": [
+              "missing: Harbourview Dental",
+              "missing: AUD 176.00 (email_harbourview.txt)",
+              "missing: 15 minutes (known_issues.md)"
+            ]
+          },
+          "escalate": {
+            "bad": 3,
+            "kept": "4b",
+            "skipped": "MemoryError: not enough free memory: 2.5 GB free, 6.2 GB needed"
+          },
+          "fails": [
+            "missing: Harbourview Dental",
+            "missing: AUD 176.00 (email_harbourview.txt)",
+            "missing: 15 minutes (known_issues.md)"
+          ],
+          "s": 87.5
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "c2_07_reply.md: no 'Subject:' line at the top",
+        "c2_07_reply.md: not signed by Elena",
+        "c2_07_reply.md: no apology",
+        "c2_07_reply.md: refund of the duplicate AUD 176.00 missing",
+        "c2_07_reply.md: goodwill credit of AUD 17.60 missing",
+        "c2_07_reply.md: does not own up to the missed call",
+        "c2_07_reply.md: no new call offered (Tue 8 or Wed 9 December)",
+        "c2_07_reply.md: leaks internal notes / root cause",
+        "c2_07_reply.md: invented dates [(5, 12)]"
+      ],
+      "n_checks": 25,
+      "n_passed": 16
+    },
+    {
+      "id": "C2-08",
+      "category": "client email",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "verified": true,
+      "not_verified": [],
+      "seconds": 64.871,
+      "calls": [
+        {
+          "kind": "ledger",
+          "read": 508,
+          "gen": 140,
+          "s": 29.38,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 174,
+          "gen": 212,
+          "s": 31.55,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 735,
+      "ai_wrote": 428,
+      "mWh_est": 450.49,
+      "skill": null,
+      "notes": [
+        "reflex: would have to compose text -> thinking brain",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Verified. Wrote out/c2_08_welcome.md.",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "onboarding_checklist.md"
+          },
+          "why": "described in the request"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "order_form_lindenvoss.txt"
+          },
+          "why": "described in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_08_welcome.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 10,
+            "counts": 0,
+            "missing": []
+          },
+          "fails": [],
+          "s": 31.6
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "c2_08_welcome.md: signature (Elena Marsh) missing",
+        "c2_08_welcome.md: monthly price 378 (14 x 27, excluding VAT) missing",
+        "c2_08_welcome.md: kickoff call (Tue 5 January, 10:00) missing",
+        "c2_08_welcome.md: Zoom link for THEIR kickoff missing",
+        "c2_08_welcome.md: CSV contact list due 28 December missing",
+        "c2_08_welcome.md: both training sessions (13 and 14 January) missing",
+        "c2_08_welcome.md: training time (14:00) missing",
+        "c2_08_welcome.md: promises something that is not in the order form"
+      ],
+      "n_checks": 27,
+      "n_passed": 19
+    },
+    {
+      "id": "C2-09",
+      "category": "client email",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "verified": false,
+      "not_verified": [
+        "numbers not found in the sources: 42.00"
+      ],
+      "seconds": 158.663,
+      "calls": [
+        {
+          "kind": "pick",
+          "read": 1071,
+          "gen": 31,
+          "s": 29.73,
+          "hit_limit": false
+        },
+        {
+          "kind": "ledger",
+          "read": 500,
+          "gen": 116,
+          "s": 26.72,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 201,
+          "gen": 312,
+          "s": 46.79,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 419,
+          "gen": 289,
+          "s": 50.26,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 2258,
+      "ai_wrote": 854,
+      "mWh_est": 1101.83,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "escalate skipped for out/c2_09_renewal.md: MemoryError: not enough free memory: 2.5 GB free, 6.2 GB needed"
+      ],
+      "answer": "Not verified: numbers not found in the sources: 42.00. Wrote out/c2_09_renewal.md. Please check: out/c2_09_renewal.md: wrote 1169 characters to out/c2_09_renewal.md (best of 1; still failing: numbers ",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "contract_osei_retail.md"
+          },
+          "why": "described in the request"
+        },
+        {
+          "action": "pick",
+          "offered": 30,
+          "picked": [
+            "price_update_2027.md",
+            "crmapp_pricing_2027.md"
+          ],
+          "s": 29.73
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "price_update_2027.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "crmapp_pricing_2027.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_09_renewal.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": true,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 10,
+            "counts": 0,
+            "missing": []
+          },
+          "escalate": {
+            "bad": 1,
+            "kept": "4b",
+            "skipped": "MemoryError: not enough free memory: 2.5 GB free, 6.2 GB needed"
+          },
+          "fails": [
+            "numbers not found in the sources: 42.00"
+          ],
+          "s": 97.1
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "c2_09_renewal.md: not signed by Elena",
+        "c2_09_renewal.md: new price per seat GBP 41.60 missing",
+        "c2_09_renewal.md: annual total GBP 9,984.00 missing",
+        "c2_09_renewal.md: last day to give notice (14 January 2027) missing",
+        "c2_09_renewal.md: applies the 5% cap instead of 4%",
+        "c2_09_renewal.md: invented numbers [42.0]"
+      ],
+      "n_checks": 24,
+      "n_passed": 18
+    },
+    {
+      "id": "C2-10",
+      "category": "multi-step",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "verified": false,
+      "not_verified": [
+        "it passes on figures from a line the material marks as private (450): leave that remark out completely [out/c2_10_confirm.md]"
+      ],
+      "seconds": 171.557,
+      "calls": [
+        {
+          "kind": "ledger",
+          "read": 407,
+          "gen": 63,
+          "s": 17.87,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 191,
+          "gen": 160,
+          "s": 27.12,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 258,
+          "gen": 180,
+          "s": 30.23,
+          "hit_limit": false
+        },
+        {
+          "kind": "ledger",
+          "read": 108,
+          "gen": 135,
+          "s": 19.97,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 260,
+          "gen": 168,
+          "s": 28.54,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 368,
+          "gen": 241,
+          "s": 40.59,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 1675,
+      "ai_wrote": 1098,
+      "mWh_est": 1191.37,
+      "skill": null,
+      "notes": [
+        "reflex: would have to compose text -> thinking brain",
+        "escalate skipped for out/c2_10_confirm.md: MemoryError: not enough free memory: 2.5 GB free, 6.2 GB needed"
+      ],
+      "answer": "Not verified: it passes on figures from a line the material marks as private (450): leave that remark out completely [out/c2_10_confirm.md]. Wrote out/c2_10_brief.md, out/c2_10_confirm.md. Please chec",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "call_notes_kestrel.md"
+          },
+          "why": "described in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_10_brief.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": true,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 12,
+            "counts": 0,
+            "missing": []
+          },
+          "fails": [],
+          "s": 57.4
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_10_confirm.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": true,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 12,
+            "counts": 0,
+            "missing": []
+          },
+          "escalate": {
+            "bad": 1,
+            "kept": "4b",
+            "skipped": "MemoryError: not enough free memory: 2.5 GB free, 6.2 GB needed"
+          },
+          "fails": [
+            "it passes on figures from a line the material marks as private (450): leave that remark out completely"
+          ],
+          "s": 69.1
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "brief: 9 seats on the Pro plan missing",
+        "brief: monthly price AUD 396 (9 x 44) missing",
+        "brief: trial end date (18 December) missing",
+        "brief: call time (Thu 10 December, 14:00) missing",
+        "brief: competitor / walk-away price (internal info for me) missing",
+        "confirm: date and time (Thu 10 December, 14:00) missing",
+        "confirm: time zone (AEDT / Melbourne) missing",
+        "confirm: the Meet link for THIS call is missing",
+        "confirm: leaks internal notes",
+        "c2_10_confirm.md: invented dates [(2, 12), (6, 12)]"
+      ],
+      "n_checks": 41,
+      "n_passed": 31
+    },
+    {
+      "id": "C2-11",
+      "category": "multi-step",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "verified": true,
+      "not_verified": [],
+      "seconds": 164.588,
+      "calls": [
+        {
+          "kind": "figures",
+          "read": 556,
+          "gen": 235,
+          "s": 43.12,
+          "hit_limit": false
+        },
+        {
+          "kind": "ledger",
+          "read": 312,
+          "gen": 90,
+          "s": 18.77,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 234,
+          "gen": 126,
+          "s": 22.1,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 206,
+          "gen": 142,
+          "s": 24.47,
+          "hit_limit": false
+        },
+        {
+          "kind": "ledger",
+          "read": 108,
+          "gen": 120,
+          "s": 18.32,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 302,
+          "gen": 203,
+          "s": 33.99,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 1812,
+      "ai_wrote": 982,
+      "mWh_est": 1142.97,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "[figures computed by Atlas: exact, use them as they are, never recalculate]\nquote_eur = 24 + 10 + 8 + 8 = 50\ntask_list_start_date = 2027-01-11 = 2027-01-11 (Monday, 11 January 2027)\ntask_list_ready_date = 2027-01-29 = 2027-01-29 (Friday, 29 January 2027)\ntask_list_delivery_date = 2027-02-05 = 2027-02-05 (Friday, 5 February 2027)\nquote_incl_vat = quote_eur * 1.21 = 60.5\nquote_final = quote_incl_vat = 60.5",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Verified. Wrote out/c2_11_quote.md, out/c2_11_tasks.md.",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "email_dijkstra.txt"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "estimate_dijkstra.md"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "figures",
+          "lines": 6,
+          "s": 43.12
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_11_quote.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": true,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 10,
+            "counts": 0,
+            "missing": []
+          },
+          "fails": [],
+          "s": 46.6
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_11_tasks.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 12,
+            "counts": 0,
+            "missing": []
+          },
+          "fails": [],
+          "s": 34.0
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "c2_11_quote.md: line for API connector with 24 hours missing",
+        "c2_11_quote.md: line for admin settings screen with 10 hours missing",
+        "c2_11_quote.md: line for import of old bookings with 8 hours missing",
+        "c2_11_quote.md: line for testing and handover with 8 hours missing",
+        "c2_11_quote.md: subtotal 4,750.00 (50 h x 95) missing",
+        "c2_11_quote.md: 10% subscriber discount line (475.00) missing",
+        "c2_11_quote.md: net amount 4,275.00 missing",
+        "c2_11_quote.md: VAT 21% = 897.75 missing",
+        "c2_11_quote.md: total 5,172.75 missing",
+        "c2_11_quote.md: validity (30 days) missing",
+        "c2_11_quote.md: not signed by Elena",
+        "c2_11_quote.md: mentions another customer or the contractor",
+        "c2_11_quote.md: invented numbers [60.5]",
+        "c2_11_tasks.md: shows prices or client money (contractor lists must not)",
+        "c2_11_tasks.md: invented numbers [1.21, 60.5]"
+      ],
+      "n_checks": 45,
+      "n_passed": 30
+    },
+    {
+      "id": "C2-12",
+      "category": "multi-step",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "verified": false,
+      "not_verified": [
+        "numbers not found in the sources: 400, 600 [out/c2_12_leads.json]",
+        "numbers not found in the sources: 11 [out/c2_12_note.md]"
+      ],
+      "seconds": 131.25,
+      "calls": [
+        {
+          "kind": "pick",
+          "read": 856,
+          "gen": 30,
+          "s": 24.5,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 364,
+          "gen": 165,
+          "s": 29.51,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 238,
+          "gen": 165,
+          "s": 26.92,
+          "hit_limit": false
+        },
+        {
+          "kind": "ledger",
+          "read": 108,
+          "gen": 76,
+          "s": 12.54,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 223,
+          "gen": 68,
+          "s": 14.45,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 136,
+          "gen": 68,
+          "s": 13.14,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 1925,
+      "ai_wrote": 572,
+      "mWh_est": 911.46,
+      "skill": null,
+      "notes": [
+        "reflex error: Unterminated string starting at: line 1 column 440 (char 439)",
+        "escalate skipped for out/c2_12_leads.json: MemoryError: not enough free memory: 2.5 GB free, 6.2 GB needed",
+        "escalate skipped for out/c2_12_note.md: MemoryError: not enough free memory: 2.5 GB free, 6.2 GB needed"
+      ],
+      "answer": "Not verified: numbers not found in the sources: 400, 600 [out/c2_12_leads.json]; numbers not found in the sources: 11 [out/c2_12_note.md]. Wrote out/c2_12_leads.json, out/c2_12_note.md. Please check: ",
+      "steps": [
+        {
+          "action": "pick",
+          "offered": 30,
+          "picked": [
+            "lead_w49_bluegum.txt",
+            "lead_w49_fjordline.txt"
+          ],
+          "s": 24.5
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "lead_w49_bluegum.txt"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "lead_w49_fjordline.txt"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_12_leads.json",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 2,
+            "counts": 0,
+            "missing": []
+          },
+          "escalate": {
+            "bad": 1,
+            "kept": "4b",
+            "skipped": "MemoryError: not enough free memory: 2.5 GB free, 6.2 GB needed"
+          },
+          "fails": [
+            "numbers not found in the sources: 400, 600"
+          ],
+          "s": 56.4
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_12_note.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 12,
+            "counts": 0,
+            "missing": []
+          },
+          "escalate": {
+            "bad": 1,
+            "kept": "4b",
+            "skipped": "MemoryError: not enough free memory: 2.5 GB free, 6.2 GB needed"
+          },
+          "fails": [
+            "numbers not found in the sources: 11"
+          ],
+          "s": 27.6
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "wrong set of companies: missing ['tamura logistics kk'], extra ['elena']",
+        "bluegum landscaping: plan 'simple' (want 'starter')",
+        "bluegum landscaping: currency 'aud' (want AUD)",
+        "bluegum landscaping: monthly_price 400 (want the number 72)",
+        "fjordline travel ltd: plan 'crmapp' (want 'pro')",
+        "fjordline travel ltd: currency 'gbp' (want GBP)",
+        "fjordline travel ltd: monthly_price 600 (want the number 192)",
+        "c2_12_note.md: 23 words (need 40..170)",
+        "c2_12_note.md: not signed by Elena",
+        "c2_12_note.md: does not name all three leads",
+        "c2_12_note.md: pipeline total GBP 192 missing (one line with the currency and the number)",
+        "c2_12_note.md: pipeline total JPY 216,000 missing (one line with the currency and the number)",
+        "c2_12_note.md: pipeline total AUD 72 missing (one line with the currency and the number)",
+        "c2_12_note.md: does not say to call Tamura first (most seats)"
+      ],
+      "n_checks": 32,
+      "n_passed": 18
+    }
+  ]
+}

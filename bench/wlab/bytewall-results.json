@@ -1,0 +1,51 @@
+{
+  "staircase": {
+    "Q4_K_M": {
+      "file_gb": 5.225,
+      "write_tok_s": 3.817,
+      "gb_per_s": 19.94
+    },
+    "Q3_K_M": {
+      "file_gb": 4.124,
+      "write_tok_s": 4.187,
+      "gb_per_s": 17.27
+    },
+    "Q2_K": {
+      "file_gb": 3.282,
+      "write_tok_s": 5.314,
+      "gb_per_s": 17.44
+    },
+    "IQ3_XXS": {
+      "file_gb": 3.37,
+      "write_tok_s": 2.124,
+      "gb_per_s": 7.16
+    }
+  },
+  "batch": {
+    "1": {
+      "tok_s": 2.64,
+      "pass_seconds": 0.378,
+      "cost_vs_1": 1.0
+    },
+    "2": {
+      "tok_s": 4.48,
+      "pass_seconds": 0.447,
+      "cost_vs_1": 1.18
+    },
+    "4": {
+      "tok_s": 8.59,
+      "pass_seconds": 0.466,
+      "cost_vs_1": 1.23
+    },
+    "8": {
+      "tok_s": 8.86,
+      "pass_seconds": 0.903,
+      "cost_vs_1": 2.39
+    },
+    "16": {
+      "tok_s": 13.18,
+      "pass_seconds": 1.214,
+      "cost_vs_1": 3.21
+    }
+  }
+}

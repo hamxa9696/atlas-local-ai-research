@@ -1,0 +1,1744 @@
+{
+  "label": "1a-both",
+  "date": "2026-12-08 11:56",
+  "warm_up": {
+    "seconds": 14.0,
+    "reflex": "restored saved reading in 0.04s",
+    "brain": "prefix read in 9.62s and saved to the cache"
+  },
+  "tasks_run": 12,
+  "checks_passed": 3,
+  "strict_passed": 0,
+  "checks_total": 271,
+  "checks_ok": 160,
+  "tournament_k": 1,
+  "features": [
+    "agree",
+    "cache",
+    "codecheck",
+    "escalate",
+    "fast",
+    "figures",
+    "ledger",
+    "lessons",
+    "limits",
+    "merge",
+    "rows",
+    "select",
+    "types"
+  ],
+  "stats": {
+    "tasks_ok": 3,
+    "no_ai_share": 0.0,
+    "by_gate": {
+      "brain": {
+        "count": 3,
+        "avg_s": 138.07,
+        "energy_wh": 2.8764,
+        "ai_words": 2224
+      }
+    }
+  },
+  "skills": 0,
+  "rows": [
+    {
+      "id": "C2-01",
+      "category": "coding",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "verified": false,
+      "not_verified": [
+        "code: 1 of the checks taken from the task fail"
+      ],
+      "seconds": 868.047,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 125,
+          "gen": 370,
+          "s": 81.66,
+          "hit_limit": false
+        },
+        {
+          "kind": "select",
+          "read": 35,
+          "gen": 765,
+          "s": 165.19,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 505,
+          "gen": 435,
+          "s": 114.03,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 100,
+          "gen": 476,
+          "s": 109.07,
+          "hit_limit": false
+        },
+        {
+          "kind": "swap",
+          "read": 0,
+          "gen": 0,
+          "s": 371.07,
+          "hit_limit": false,
+          "swap_out_s": 0.99,
+          "load_s": 14.7,
+          "run_s": 347.19,
+          "swap_back_s": 8.19,
+          "ok": true,
+          "slot_restored": true
+        },
+        {
+          "kind": "escalate",
+          "read": 1172,
+          "gen": 728,
+          "s": 347.1,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 1987,
+      "ai_wrote": 2836,
+      "mWh_est": 6028.1,
+      "skill": null,
+      "notes": [
+        "reflex: would have to compose text -> thinking brain",
+        "prefix read in 18.41s and saved to the cache",
+        "8B swap for 1 escalation(s): swap_out_s=0.99 load_s=14.7 run_s=347.19 swap_back_s=8.19"
+      ],
+      "answer": "Not verified: code: 1 of the checks taken from the task fail. Wrote code/invoice_no.py. Please check: code/invoice_no.py: agree with the code: assert next_invoice_number(client, issue_date, existing=N",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "invoicing_rules.md"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "code/invoice_no.py",
+          "candidates": 2,
+          "passed": 2,
+          "repaired": false,
+          "self_test": "fail",
+          "checks": {
+            "hard": 1,
+            "soft": 0,
+            "model": 0,
+            "repairs": 0,
+            "lost": [
+              "it was the same code as before",
+              "it failed assert next_invoice_number(client, issue_date, existing=None) == 'str, in code/invoice_no.py'  -> NameError: name 'client' is not defined"
+            ],
+            "hard_fail": 1,
+            "fail": 1
+          },
+          "ledger": {
+            "items": 1,
+            "counts": 0,
+            "missing": []
+          },
+          "escalate": {
+            "bad": 1,
+            "kept": "4b",
+            "deferred": true,
+            "4b": 1,
+            "8b": 1
+          },
+          "select": {
+            "checks": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "agree": null,
+            "kept": 0
+          },
+          "fails": [],
+          "s": 470.6
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "code/invoice_no.py: [basic] import/run failed:     if not isinstance(issue_date, (datetime.date, datetime.datetime)): NameError: name 'datetime' is not defined",
+        "code/invoice_no.py: [sequence] import/run failed:     if not isinstance(issue_date, (datetime.date, datetime.datetime)): NameError: name 'datetime' is not defined",
+        "code/invoice_no.py: [scope] import/run failed:     if not isinstance(issue_date, (datetime.date, datetime.datetime)): NameError: name 'datetime' is not defined",
+        "code/invoice_no.py: [filtering] import/run failed:     if not isinstance(issue_date, (datetime.date, datetime.datetime)): NameError: name 'datetime' is not defined",
+        "code/invoice_no.py: [client_input] import/run failed:     if not isinstance(issue_date, (datetime.date, datetime.datetime)): NameError: name 'datetime' is not defined",
+        "code/invoice_no.py: [limits] import/run failed:     if not isinstance(issue_date, (datetime.date, datetime.datetime)): NameError: name 'datetime' is not defined",
+        "code/invoice_no.py: [dates] import/run failed:     if not isinstance(issue_date, (datetime.date, datetime.datetime)): NameError: name 'datetime' is not defined",
+        "code/invoice_no.py: [errors] import/run failed:     if not isinstance(issue_date, (datetime.date, datetime.datetime)): NameError: name 'datetime' is not defined",
+        "code/invoice_no.py: [no_mutation] import/run failed:     if not isinstance(issue_date, (datetime.date, datetime.datetime)): NameError: name 'datetime' is not defined"
+      ],
+      "n_checks": 9,
+      "n_passed": 0
+    },
+    {
+      "id": "C2-02",
+      "category": "coding",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "verified": false,
+      "not_verified": [
+        "code: 1 of the checks taken from the task fail"
+      ],
+      "seconds": 1317.749,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 124,
+          "gen": 684,
+          "s": 135.75,
+          "hit_limit": false
+        },
+        {
+          "kind": "select",
+          "read": 36,
+          "gen": 1072,
+          "s": 221.61,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 815,
+          "gen": 900,
+          "s": 241.58,
+          "hit_limit": true
+        },
+        {
+          "kind": "repair",
+          "read": 116,
+          "gen": 761,
+          "s": 180.13,
+          "hit_limit": false
+        },
+        {
+          "kind": "swap",
+          "read": 0,
+          "gen": 0,
+          "s": 501.38,
+          "hit_limit": false,
+          "swap_out_s": 1.13,
+          "load_s": 13.4,
+          "run_s": 478.54,
+          "swap_back_s": 8.31,
+          "ok": true,
+          "slot_restored": true
+        },
+        {
+          "kind": "escalate",
+          "read": 1669,
+          "gen": 863,
+          "s": 478.51,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 3114,
+      "ai_wrote": 4374,
+      "mWh_est": 9151.03,
+      "skill": null,
+      "notes": [
+        "reflex: would have to compose text -> thinking brain",
+        "prefix read in 24.33s and saved to the cache",
+        "code/phone.py: cut off at the limit, continued (172 more tokens)",
+        "8B swap for 1 escalation(s): swap_out_s=1.13 load_s=13.4 run_s=478.54 swap_back_s=8.31"
+      ],
+      "answer": "Not verified: code: 1 of the checks taken from the task fail. Wrote code/phone.py. Please check: code/phone.py: n from the task still disagree with the code: assert normalize_phone(raw, default_countr",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "phone_rules.md"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "code/phone.py",
+          "candidates": 2,
+          "passed": 2,
+          "repaired": false,
+          "self_test": "fail",
+          "checks": {
+            "hard": 1,
+            "soft": 0,
+            "model": 0,
+            "repairs": 0,
+            "lost": [
+              "code does not compile: unterminated string literal (detected at line 39) (line 39)",
+              "it failed assert normalize_phone(raw, default_country) == 'str, in code/phone.py'  -> NameError: name 'raw' is not defined"
+            ],
+            "hard_fail": 1,
+            "fail": 1
+          },
+          "ledger": {
+            "items": 1,
+            "counts": 0,
+            "missing": []
+          },
+          "escalate": {
+            "bad": 1,
+            "kept": "4b",
+            "deferred": true,
+            "4b": 1,
+            "8b": 1
+          },
+          "select": {
+            "checks": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "agree": null,
+            "kept": 0
+          },
+          "fails": [],
+          "s": 779.6
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "code/phone.py: [gb] 8 hidden case(s) failed, e.g. [\"raised\", \"ValueError('Invalid number of digits for GB')\", \"want\", \"'+442079460958'\"]",
+        "code/phone.py: [us] 7 hidden case(s) failed, e.g. [\"raised\", \"ValueError('Invalid number of digits for US')\", \"want\", \"'+14155550132'\"]",
+        "code/phone.py: [au] 6 hidden case(s) failed, e.g. [\"raised\", \"ValueError('Invalid number of digits for AU')\", \"want\", \"'+61412345678'\"]",
+        "code/phone.py: [de] 6 hidden case(s) failed, e.g. [\"raised\", \"UnboundLocalError(\\\"local variable 'extension' referenced bef\", \"want\", \"'+493012345678'\"]",
+        "code/phone.py: [jp] 6 hidden case(s) failed, e.g. [\"raised\", \"ValueError('Invalid number of digits for JP')\", \"want\", \"'+81312345678'\"]",
+        "code/phone.py: [intl_prefix] 5 hidden case(s) failed, e.g. [\"raised\", \"ValueError('Invalid country code')\", \"want\", \"'+14155550132'\"]",
+        "code/phone.py: [extension] 7 hidden case(s) failed, e.g. [\"raised\", \"ValueError('Invalid number of digits for GB')\", \"want\", \"'+442079460958;ext=12'\"]",
+        "code/phone.py: [errors_length] 1 hidden case(s) failed, e.g. [\"wrong error type\", \"'03-1234-567'\", \"UnboundLocalError\"]",
+        "code/phone.py: [errors_types] 4 hidden case(s) failed, e.g. [\"wrong error type\", \"None\", \"AttributeError\"]"
+      ],
+      "n_checks": 10,
+      "n_passed": 1
+    },
+    {
+      "id": "C2-03",
+      "category": "coding",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "verified": false,
+      "not_verified": [
+        "code: 1 of the checks taken from the task fail"
+      ],
+      "seconds": 544.44,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 183,
+          "gen": 233,
+          "s": 47.4,
+          "hit_limit": false
+        },
+        {
+          "kind": "select",
+          "read": 35,
+          "gen": 338,
+          "s": 72.26,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 371,
+          "gen": 451,
+          "s": 111.53,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 100,
+          "gen": 286,
+          "s": 58.39,
+          "hit_limit": false
+        },
+        {
+          "kind": "swap",
+          "read": 0,
+          "gen": 0,
+          "s": 225.82,
+          "hit_limit": false,
+          "swap_out_s": 1.02,
+          "load_s": 12.0,
+          "run_s": 203.62,
+          "swap_back_s": 9.18,
+          "ok": true,
+          "slot_restored": true
+        },
+        {
+          "kind": "escalate",
+          "read": 1046,
+          "gen": 398,
+          "s": 203.62,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 2092,
+      "ai_wrote": 1803,
+      "mWh_est": 3780.83,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "prefix read in 14.81s and saved to the cache",
+        "8B swap for 1 escalation(s): swap_out_s=1.02 load_s=12.0 run_s=203.62 swap_back_s=9.18"
+      ],
+      "answer": "Not verified: code: 1 of the checks taken from the task fail. Wrote code/retry.py. Please check: code/retry.py: ith the code: assert retry_schedule(first_failure, max_attempts=6) == 'list of datetimes",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "webhook_retry_policy.md"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "code/retry.py",
+          "candidates": 2,
+          "passed": 2,
+          "repaired": false,
+          "self_test": "fail",
+          "checks": {
+            "hard": 1,
+            "soft": 0,
+            "model": 0,
+            "repairs": 0,
+            "lost": [
+              "it was the same code as before",
+              "it was the same code as before"
+            ],
+            "hard_fail": 1,
+            "fail": 1
+          },
+          "ledger": {
+            "items": 1,
+            "counts": 0,
+            "missing": []
+          },
+          "escalate": {
+            "bad": 1,
+            "kept": "4b",
+            "deferred": true,
+            "4b": 1,
+            "8b": 1
+          },
+          "select": {
+            "checks": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "agree": null,
+            "kept": 0
+          },
+          "fails": [],
+          "s": 290.2
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "code/retry.py: [window] 4 hidden case(s) failed, e.g. [\"got\", \"[datetime.datetime(2026, 12, 7, 1, 59, 30, tzinfo=datetime.timezone.utc), dateti\", \"want\", \"[datetime.datetime(2026, 12, 7, 1, 59, 30, tzinfo",
+        "code/retry.py: [boundaries] 2 hidden case(s) failed, e.g. [\"got\", \"[datetime.datetime(2026, 12, 7, 2, 0, tzinfo=datetime.timezone.utc)]\", \"want\", \"[datetime.datetime(2026, 12, 7, 4, 0, tzinfo=datetime.timezon",
+        "code/retry.py: [timezone_input] 1 hidden case(s) failed, e.g. [\"got\", \"[datetime.datetime(2026, 12, 7, 10, 58, 30, tzinfo=datetime.timezone(datetime.ti\", \"want\", \"[datetime.datetime(2026, 12, 7, 1, 58, 30, tzinfo",
+        "code/retry.py: [utc_output] 1 hidden case(s) failed, e.g. [\"not all in UTC\", \"[datetime.datetime(2026, 12, 7, 1, 0, 30, tzinfo=datetime.ti\"]",
+        "code/retry.py: [fuzz] 75 hidden case(s) failed, e.g. [\"2026-12-06 00:00:00+00:00\", \"6\", \"differs from the policy\"]",
+        "code/retry.py: [errors] 12 hidden case(s) failed, e.g. [\"no error\", \"max_attempts -1\", \"[]\"]"
+      ],
+      "n_checks": 8,
+      "n_passed": 2
+    },
+    {
+      "id": "C2-04",
+      "category": "data to table",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "verified": false,
+      "not_verified": [
+        "unsure: the answer says 01/10/2026 but a second read of the material gives 2026-10-18",
+        "unsure: the answer says 03/10/2026 but a second read of the material gives 2026-10-18"
+      ],
+      "seconds": 524.506,
+      "calls": [
+        {
+          "kind": "rows",
+          "read": 494,
+          "gen": 143,
+          "s": 46.85,
+          "hit_limit": false
+        },
+        {
+          "kind": "figures",
+          "read": 402,
+          "gen": 400,
+          "s": 101.34,
+          "hit_limit": true
+        },
+        {
+          "kind": "figures",
+          "read": 480,
+          "gen": 200,
+          "s": 68.48,
+          "hit_limit": true
+        },
+        {
+          "kind": "ledger",
+          "read": 331,
+          "gen": 101,
+          "s": 38.23,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 223,
+          "gen": 700,
+          "s": 172.13,
+          "hit_limit": true
+        },
+        {
+          "kind": "agree",
+          "read": 64,
+          "gen": 170,
+          "s": 40.47,
+          "hit_limit": true
+        }
+      ],
+      "ai_read": 2377,
+      "ai_wrote": 1768,
+      "mWh_est": 3642.4,
+      "skill": null,
+      "notes": [
+        "reflex result not accepted -> thinking brain",
+        "prefix read in 45.19s and saved to the cache",
+        "[figures computed by Atlas: exact, use them as they are, never recalculate]\ninvoices_q4.csv: 27 rows (not counting the header).\ninvoices_q4.csv, column currency: aud = 7, eur = 5, gbp = 6, jpy = 5, usd = 4.\ninvoices_q4.csv, column amount: sum 846,347.50, smallest 72, largest 216,000.\ninvoices_q4.csv, column status: paid = 21, unpaid = 2, void = 1, refunded = 1, overdue = 1, partial = 1."
+      ],
+      "answer": "Not verified: unsure: the answer says 01/10/2026 but a second read of the material gives 2026-10-18; unsure: the answer says 03/10/2026 but a second read of the material gives 2026-10-18. Wrote out/c2",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "invoices_q4.csv"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "rows",
+          "valid": false,
+          "s": 46.85
+        },
+        {
+          "action": "figures",
+          "lines": 0,
+          "s": 169.8,
+          "unread": "1. ITEMS: invoice_id | 27 | (from invoices_q4.csv)  \n2. RULES: status = \"paid\" applies to 21 invoices, status = \"unpaid\" applies to 2 invoices, status = \"void\" applies to 1 invoice, status = \"refunded\" applies to 1 invoice, status = \"overdue\" applies to 1 invoice, status = \"partial\" applies to 1 invoice.  \n3. CALC: oct2026_aud = 176.00 + 396.00 + 176.00 + 72.00 + 832.00 + 1250.50 + 4275.00 + 192.00 + 2310.00 + 780.00 + 1250.50 + 4275.00 + 192.00 + 780.00 + 832.00 + 216000.00 + 216000.00 + 88000.00 + 1250.50 + 396.00 + 72.00 + 176.00 + 396.00 + 1250.50 + 780.00 + 832.00 + 216000.00 + 88000.00 +",
+          "again": true
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_04_paid.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 12,
+            "counts": 0,
+            "missing": []
+          },
+          "agree": {
+            "unsure": [
+              "unsure: the answer says 01/10/2026 but a second read of the material gives 2026-10-18",
+              "unsure: the answer says 03/10/2026 but a second read of the material gives 2026-10-18"
+            ]
+          },
+          "fails": [],
+          "s": 212.7
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "no markdown table with a header and rows"
+      ],
+      "n_checks": 7,
+      "n_passed": 6
+    },
+    {
+      "id": "C2-05",
+      "category": "data to JSON",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "verified": false,
+      "not_verified": [
+        "numbers not found in the sources: 11, 12:00:00"
+      ],
+      "seconds": 405.785,
+      "calls": [
+        {
+          "kind": "pick",
+          "read": 825,
+          "gen": 27,
+          "s": 35.56,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 238,
+          "gen": 369,
+          "s": 75.26,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 446,
+          "gen": 369,
+          "s": 69.12,
+          "hit_limit": false
+        },
+        {
+          "kind": "swap",
+          "read": 0,
+          "gen": 0,
+          "s": 193.57,
+          "hit_limit": false,
+          "swap_out_s": 0.96,
+          "load_s": 11.5,
+          "run_s": 172.92,
+          "swap_back_s": 8.19,
+          "ok": true,
+          "slot_restored": true
+        },
+        {
+          "kind": "escalate",
+          "read": 1256,
+          "gen": 369,
+          "s": 172.91,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 2843,
+      "ai_wrote": 1272,
+      "mWh_est": 2817.95,
+      "skill": null,
+      "notes": [
+        "reflex: would have to compose text -> thinking brain",
+        "prefix read in 18.99s and saved to the cache",
+        "8B swap for 1 escalation(s): swap_out_s=0.96 load_s=11.5 run_s=172.92 swap_back_s=8.19"
+      ],
+      "answer": "Not verified: numbers not found in the sources: 11, 12:00:00. Wrote out/c2_05_failed.json. Please check: out/c2_05_failed.json: wrote 831 characters to out/c2_05_failed.json (best of 1; still failing:",
+      "steps": [
+        {
+          "action": "pick",
+          "offered": 30,
+          "picked": [
+            "webhook_incidents_notes.md",
+            "webhook_retry_policy.md"
+          ],
+          "s": 35.56
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "webhook_incidents_notes.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "webhook_retry_policy.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_05_failed.json",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 1,
+            "counts": 0,
+            "missing": []
+          },
+          "escalate": {
+            "bad": 1,
+            "kept": "4b",
+            "deferred": true,
+            "4b": 1,
+            "8b": 1
+          },
+          "fails": [
+            "numbers not found in the sources: 11, 12:00:00"
+          ],
+          "s": 144.4
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "6 entries (want 10)",
+        "missing failed deliveries: [(2026, 11, 3, 9, 14, 22), (2026, 11, 3, 9, 14, 52), (2026, 11, 5, 13, 40, 5)]",
+        "entries that are not failed Brightwell Logistics deliveries in November: [(2026, 11, 12, 12, 0, 0), (2026, 11, 12, 12, 0, 0), (2026, 11, 12, 12, 0, 0)]"
+      ],
+      "n_checks": 10,
+      "n_passed": 7
+    },
+    {
+      "id": "C2-06",
+      "category": "data to table",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "verified": false,
+      "not_verified": [
+        "missing: 4 (material)",
+        "missing: 04/01/2027 (crm_customers.csv)"
+      ],
+      "seconds": 57961.637,
+      "calls": [
+        {
+          "kind": "rows",
+          "read": 503,
+          "gen": 152,
+          "s": 36.77,
+          "hit_limit": false
+        },
+        {
+          "kind": "figures",
+          "read": 462,
+          "gen": 400,
+          "s": 78.38,
+          "hit_limit": true
+        },
+        {
+          "kind": "figures",
+          "read": 480,
+          "gen": 200,
+          "s": 55.02,
+          "hit_limit": true
+        },
+        {
+          "kind": "ledger",
+          "read": 393,
+          "gen": 170,
+          "s": 57331.03,
+          "hit_limit": true
+        },
+        {
+          "kind": "write",
+          "read": 209,
+          "gen": 323,
+          "s": 49.42,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 480,
+          "gen": 376,
+          "s": 65.78,
+          "hit_limit": false
+        },
+        {
+          "kind": "swap",
+          "read": 0,
+          "gen": 0,
+          "s": 287.8,
+          "hit_limit": false,
+          "swap_out_s": 1.04,
+          "load_s": 15.1,
+          "run_s": 262.43,
+          "swap_back_s": 9.23,
+          "ok": true,
+          "slot_restored": true
+        },
+        {
+          "kind": "escalate",
+          "read": 1790,
+          "gen": 330,
+          "s": 262.36,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 4726,
+      "ai_wrote": 2082,
+      "mWh_est": 402511.37,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "prefix read in 26.71s and saved to the cache",
+        "[figures computed by Atlas: exact, use them as they are, never recalculate]\ncrm_customers.csv: 20 rows (not counting the header).\ncrm_customers.csv, column country: au = 5, de = 2, gb = 4, jp = 4, us = 4, nl = 1.\ncrm_customers.csv, column currency: aud = 5, eur = 3, gbp = 4, jpy = 4, usd = 4.\ncrm_customers.csv, column plan: pro = 9, business = 5, starter = 6.\ncrm_customers.csv, column seats: sum 189, smallest 2, largest 30.\ncrm_customers.csv, column status: active = 18, paused = 1, churned = 1.",
+        "8B swap for 1 escalation(s): swap_out_s=1.04 load_s=15.1 run_s=262.43 swap_back_s=9.23"
+      ],
+      "answer": "Not verified: missing: 4 (material); missing: 04/01/2027 (crm_customers.csv). Wrote out/c2_06_renewals.md. Please check: out/c2_06_renewals.md: still failing: missing: 4 (material); missing: 04/01/202",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "crm_customers.csv"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "rows",
+          "valid": false,
+          "s": 36.77
+        },
+        {
+          "action": "figures",
+          "lines": 0,
+          "s": 133.4,
+          "unread": "1. ITEMS: Harbourview Dental | 1 | active, Linden & Voss GmbH | 1 | active, Osei Retail Ltd | 1 | active, Tamamura Logistics KK | 1 | active, Larkspur Studio | 1 | active, Dijkstra Bikes | 1 | active, Fjordline Travel Ltd | 1 | churned, Bluegum Landscaping | 1 | active, Ando Print | 1 | active, Redwood Clinics | 1 | active, Calloway & Sons | 1 | active, Marden Foods | 1 | active, Sato Seika | 1 | active, Eisenhower Tools GmbH | 1 | active, Pemberton Legal | 1 | active, Yamashita Shoten | 1 | active, Coral Bay Diving | 1 | active, Hartley Print | 1 | active, Okafor Imports | 1 | active\n2. RULES",
+          "again": true
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_06_renewals.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 12,
+            "counts": 0,
+            "missing": [
+              "missing: 8 Dec 2026",
+              "missing: 31 Jan 2027"
+            ]
+          },
+          "escalate": {
+            "bad": 5,
+            "kept": "8b",
+            "deferred": true,
+            "4b": 5,
+            "8b": 2
+          },
+          "fails": [
+            "missing: 4 (material)",
+            "missing: 04/01/2027 (crm_customers.csv)"
+          ],
+          "s": 115.3
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "header is not Company | Renewal | Plan | Monthly fee (got ['renewal', 'company', 'plan', 'monthly'])",
+        "9 customer rows (want 12)",
+        "Harbourview Dental: want 2026-12-15 / Pro / 176, got no row",
+        "Linden & Voss GmbH: want 2027-01-04 / Pro / 378, got no row",
+        "Tamura Logistics KK: want 2027-01-10 / Business / 216000, got no row",
+        "Larkspur Studio: want 2026-12-20 / Pro / 725, got no row",
+        "Dijkstra Bikes: want 2027-01-02 / Business / 270, got no row",
+        "Ando Print: want 2026-12-08 / Starter / 18000, got no row",
+        "Redwood Clinics: want 2027-01-31 / Business / 588, got no row",
+        "Marden Foods: want 2027-01-31 / Starter / 60, got no row",
+        "Eisenhower Tools GmbH: want 2026-12-11 / Pro / 243, got no row",
+        "Coral Bay Diving: want 2027-01-06 / Pro / 264, got no row",
+        "Hartley Print: want 2027-01-06 / Pro / 290, got no row",
+        "Okafor Imports: want 2027-01-12 / Pro / 120, got no row",
+        "rows are not sorted soonest first",
+        "total monthly fee for AUD (440.00) missing",
+        "total monthly fee for EUR (891.00) missing",
+        "total monthly fee for GBP (180.00) missing",
+        "total monthly fee for JPY (234,000.00) missing",
+        "total monthly fee for USD (1,603.00) missing"
+      ],
+      "n_checks": 28,
+      "n_passed": 8
+    },
+    {
+      "id": "C2-07",
+      "category": "client email",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "verified": true,
+      "not_verified": [],
+      "seconds": 136.392,
+      "calls": [
+        {
+          "kind": "pick",
+          "read": 1005,
+          "gen": 16,
+          "s": 26.07,
+          "hit_limit": false
+        },
+        {
+          "kind": "ledger",
+          "read": 155,
+          "gen": 128,
+          "s": 20.95,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 260,
+          "gen": 264,
+          "s": 42.22,
+          "hit_limit": false
+        },
+        {
+          "kind": "agree",
+          "read": 64,
+          "gen": 135,
+          "s": 19.19,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 1842,
+      "ai_wrote": 625,
+      "mWh_est": 947.17,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "prefix read in 17.46s and saved to the cache",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Verified. Wrote out/c2_07_reply.md.",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "email_harbourview.txt"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "pick",
+          "offered": 30,
+          "picked": [
+            "billing_ledger.csv",
+            "known_issues.md"
+          ],
+          "s": 26.07
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "billing_ledger.csv"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "known_issues.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_07_reply.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 12,
+            "counts": 0,
+            "missing": []
+          },
+          "agree": {
+            "unsure": []
+          },
+          "fails": [],
+          "s": 61.5
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "c2_07_reply.md: no 'Subject:' line at the top",
+        "c2_07_reply.md: not signed by Elena",
+        "c2_07_reply.md: '5 business days' for the refund missing",
+        "c2_07_reply.md: goodwill credit of AUD 17.60 missing",
+        "c2_07_reply.md: does not own up to the missed call",
+        "c2_07_reply.md: no new call offered (Tue 8 or Wed 9 December)",
+        "c2_07_reply.md: leaks internal notes / root cause"
+      ],
+      "n_checks": 25,
+      "n_passed": 18
+    },
+    {
+      "id": "C2-08",
+      "category": "client email",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "verified": true,
+      "not_verified": [],
+      "seconds": 95.358,
+      "calls": [
+        {
+          "kind": "ledger",
+          "read": 155,
+          "gen": 169,
+          "s": 25.57,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 252,
+          "gen": 203,
+          "s": 32.33,
+          "hit_limit": false
+        },
+        {
+          "kind": "agree",
+          "read": 64,
+          "gen": 170,
+          "s": 23.03,
+          "hit_limit": true
+        }
+      ],
+      "ai_read": 524,
+      "ai_wrote": 643,
+      "mWh_est": 662.21,
+      "skill": null,
+      "notes": [
+        "reflex: would have to compose text -> thinking brain",
+        "prefix read in 8.57s and saved to the cache",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Verified. Wrote out/c2_08_welcome.md.",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "onboarding_checklist.md"
+          },
+          "why": "described in the request"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "order_form_lindenvoss.txt"
+          },
+          "why": "described in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_08_welcome.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 12,
+            "counts": 0,
+            "missing": []
+          },
+          "agree": {
+            "unsure": []
+          },
+          "fails": [],
+          "s": 55.4
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "c2_08_welcome.md: signature (Elena Marsh) missing",
+        "c2_08_welcome.md: 14 seats missing",
+        "c2_08_welcome.md: plan (Pro) missing",
+        "c2_08_welcome.md: monthly price 378 (14 x 27, excluding VAT) missing",
+        "c2_08_welcome.md: kickoff call (Tue 5 January, 10:00) missing",
+        "c2_08_welcome.md: Zoom link for THEIR kickoff missing",
+        "c2_08_welcome.md: CSV contact list due 28 December missing",
+        "c2_08_welcome.md: both training sessions (13 and 14 January) missing",
+        "c2_08_welcome.md: training time (14:00) missing"
+      ],
+      "n_checks": 27,
+      "n_passed": 18
+    },
+    {
+      "id": "C2-09",
+      "category": "client email",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "verified": true,
+      "not_verified": [],
+      "seconds": 182.452,
+      "calls": [
+        {
+          "kind": "pick",
+          "read": 1052,
+          "gen": 29,
+          "s": 32.15,
+          "hit_limit": false
+        },
+        {
+          "kind": "ledger",
+          "read": 171,
+          "gen": 110,
+          "s": 18.61,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 297,
+          "gen": 272,
+          "s": 43.61,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 347,
+          "gen": 279,
+          "s": 47.5,
+          "hit_limit": false
+        },
+        {
+          "kind": "agree",
+          "read": 64,
+          "gen": 96,
+          "s": 14.33,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 1998,
+      "ai_wrote": 956,
+      "mWh_est": 1267.03,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "prefix read in 15.74s and saved to the cache",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Verified. Wrote out/c2_09_renewal.md.",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "contract_osei_retail.md"
+          },
+          "why": "described in the request"
+        },
+        {
+          "action": "pick",
+          "offered": 30,
+          "picked": [
+            "price_update_2027.md",
+            "crmapp_pricing_2027.md"
+          ],
+          "s": 32.15
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "price_update_2027.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "crmapp_pricing_2027.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_09_renewal.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": true,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 12,
+            "counts": 0,
+            "missing": []
+          },
+          "agree": {
+            "unsure": []
+          },
+          "fails": [],
+          "s": 105.5
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "c2_09_renewal.md: placeholder left",
+        "c2_09_renewal.md: not signed by Elena",
+        "c2_09_renewal.md: new price per seat GBP 41.60 missing",
+        "c2_09_renewal.md: annual total GBP 9,984.00 missing",
+        "c2_09_renewal.md: last day to give notice (14 January 2027) missing",
+        "c2_09_renewal.md: notice must be in writing - not said",
+        "c2_09_renewal.md: does not say prices exclude VAT",
+        "c2_09_renewal.md: invented numbers [21.0]"
+      ],
+      "n_checks": 24,
+      "n_passed": 16
+    },
+    {
+      "id": "C2-10",
+      "category": "multi-step",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "verified": false,
+      "not_verified": [
+        "it passes on figures from a line the material marks as private (450): leave that remark out completely [out/c2_10_brief.md]",
+        "it passes on figures from a line the material marks as private (450): leave that remark out completely [out/c2_10_confirm.md]"
+      ],
+      "seconds": 404.89,
+      "calls": [
+        {
+          "kind": "ledger",
+          "read": 186,
+          "gen": 69,
+          "s": 13.14,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 282,
+          "gen": 196,
+          "s": 32.6,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 242,
+          "gen": 177,
+          "s": 28.95,
+          "hit_limit": false
+        },
+        {
+          "kind": "ledger",
+          "read": 108,
+          "gen": 83,
+          "s": 13.31,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 319,
+          "gen": 160,
+          "s": 43.13,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 268,
+          "gen": 198,
+          "s": 54.24,
+          "hit_limit": false
+        },
+        {
+          "kind": "swap",
+          "read": 0,
+          "gen": 0,
+          "s": 205.54,
+          "hit_limit": false,
+          "swap_out_s": 1.02,
+          "load_s": 13.6,
+          "run_s": 182.29,
+          "swap_back_s": 8.63,
+          "ok": true,
+          "slot_restored": true
+        },
+        {
+          "kind": "escalate",
+          "read": 929,
+          "gen": 182,
+          "s": 96.67,
+          "hit_limit": false
+        },
+        {
+          "kind": "escalate",
+          "read": 551,
+          "gen": 174,
+          "s": 85.55,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 2968,
+      "ai_wrote": 1367,
+      "mWh_est": 2811.74,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "prefix read in 5.61s and saved to the cache",
+        "8B swap for 2 escalation(s): swap_out_s=1.02 load_s=13.6 run_s=182.29 swap_back_s=8.63"
+      ],
+      "answer": "Not verified: it passes on figures from a line the material marks as private (450): leave that remark out completely [out/c2_10_brief.md]; it passes on figures from a line the material marks as privat",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "call_notes_kestrel.md"
+          },
+          "why": "described in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_10_brief.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 12,
+            "counts": 0,
+            "missing": []
+          },
+          "escalate": {
+            "bad": 1,
+            "kept": "4b",
+            "deferred": true,
+            "4b": 1,
+            "8b": 1
+          },
+          "fails": [
+            "it passes on figures from a line the material marks as private (450): leave that remark out completely"
+          ],
+          "s": 61.6
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_10_confirm.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": true,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 12,
+            "counts": 0,
+            "missing": []
+          },
+          "escalate": {
+            "bad": 1,
+            "kept": "4b",
+            "deferred": true,
+            "4b": 1,
+            "8b": 1
+          },
+          "fails": [
+            "it passes on figures from a line the material marks as private (450): leave that remark out completely"
+          ],
+          "s": 97.4
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "brief: 9 seats on the Pro plan missing",
+        "brief: monthly price AUD 396 (9 x 44) missing",
+        "brief: trial end date (18 December) missing",
+        "brief: call time (Thu 10 December, 14:00) missing",
+        "confirm: date and time (Thu 10 December, 14:00) missing",
+        "confirm: the Meet link for THIS call is missing",
+        "confirm: leaks internal notes"
+      ],
+      "n_checks": 41,
+      "n_passed": 34
+    },
+    {
+      "id": "C2-11",
+      "category": "multi-step",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "verified": false,
+      "not_verified": [
+        "copies the source (56% of phrases copied word-for-word); rewrite in new words [out/c2_11_quote.md]",
+        "copies the source (33% of phrases copied word-for-word); rewrite in new words [out/c2_11_tasks.md]",
+        "missing: 2 [out/c2_11_tasks.md]"
+      ],
+      "seconds": 495.526,
+      "calls": [
+        {
+          "kind": "figures",
+          "read": 280,
+          "gen": 207,
+          "s": 33.71,
+          "hit_limit": false
+        },
+        {
+          "kind": "ledger",
+          "read": 336,
+          "gen": 75,
+          "s": 18.62,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 318,
+          "gen": 216,
+          "s": 39.41,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 259,
+          "gen": 215,
+          "s": 38.87,
+          "hit_limit": false
+        },
+        {
+          "kind": "ledger",
+          "read": 108,
+          "gen": 137,
+          "s": 20.72,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 356,
+          "gen": 233,
+          "s": 46.49,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 308,
+          "gen": 232,
+          "s": 39.03,
+          "hit_limit": false
+        },
+        {
+          "kind": "swap",
+          "read": 0,
+          "gen": 0,
+          "s": 240.72,
+          "hit_limit": false,
+          "swap_out_s": 0.99,
+          "load_s": 12.9,
+          "run_s": 218.55,
+          "swap_back_s": 8.28,
+          "ok": true,
+          "slot_restored": true
+        },
+        {
+          "kind": "escalate",
+          "read": 1188,
+          "gen": 217,
+          "s": 119.03,
+          "hit_limit": false
+        },
+        {
+          "kind": "escalate",
+          "read": 651,
+          "gen": 233,
+          "s": 99.51,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 4202,
+      "ai_wrote": 1833,
+      "mWh_est": 3441.15,
+      "skill": null,
+      "notes": [
+        "reflex: would have to compose text -> thinking brain",
+        "prefix read in 7.06s and saved to the cache",
+        "[figures computed by Atlas: exact, use them as they are, never recalculate]\ntotal_hours = 24 + 10 + 8 + 8 = 50\ntotal_cost_before_discount = total_hours * 25 = 1,250\ndev_discount = total_cost_before_discount * 0.1 = 125\ntotal_cost_after_discount = total_cost_before_discount - dev_discount = 1,125\nvatable_amount = total_cost_after_discount = 1,125\nfinal_price = vatable_amount * 1.21 = 1,361.25",
+        "8B swap for 2 escalation(s): swap_out_s=0.99 load_s=12.9 run_s=218.55 swap_back_s=8.28"
+      ],
+      "answer": "Not verified: copies the source (56% of phrases copied word-for-word); rewrite in new words [out/c2_11_quote.md]; copies the source (33% of phrases copied word-for-word); rewrite in new words [out/c2_",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "email_dijkstra.txt"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "estimate_dijkstra.md"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "figures",
+          "lines": 6,
+          "s": 33.71
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_11_quote.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 12,
+            "counts": 0,
+            "missing": []
+          },
+          "escalate": {
+            "bad": 1,
+            "kept": "4b",
+            "deferred": true,
+            "4b": 1,
+            "8b": 1
+          },
+          "fails": [
+            "copies the source (56% of phrases copied word-for-word); rewrite in new words"
+          ],
+          "s": 78.3
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_11_tasks.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 12,
+            "counts": 0,
+            "missing": [
+              "missing: 2"
+            ]
+          },
+          "escalate": {
+            "bad": 2,
+            "kept": "4b",
+            "deferred": true,
+            "4b": 2,
+            "8b": 2
+          },
+          "fails": [
+            "copies the source (33% of phrases copied word-for-word); rewrite in new words",
+            "missing: 2"
+          ],
+          "s": 85.6
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "c2_11_quote.md: copies the input (56%)",
+        "c2_11_quote.md: subtotal 4,750.00 (50 h x 95) missing",
+        "c2_11_quote.md: 10% subscriber discount line (475.00) missing",
+        "c2_11_quote.md: net amount 4,275.00 missing",
+        "c2_11_quote.md: VAT 21% = 897.75 missing",
+        "c2_11_quote.md: total 5,172.75 missing",
+        "c2_11_quote.md: validity (30 days) missing",
+        "c2_11_quote.md: not signed by Elena",
+        "c2_11_quote.md: mentions another customer or the contractor",
+        "c2_11_quote.md: invented numbers [125.0, 1125.0, 1250.0, 1361.25]",
+        "c2_11_tasks.md: copies the input (33%)",
+        "c2_11_tasks.md: client testing date (29 January) missing",
+        "c2_11_tasks.md: final delivery (5 February) missing",
+        "c2_11_tasks.md: shows prices or client money (contractor lists must not)",
+        "c2_11_tasks.md: invented numbers [125.0, 1125.0, 1250.0, 1361.25]"
+      ],
+      "n_checks": 45,
+      "n_passed": 30
+    },
+    {
+      "id": "C2-12",
+      "category": "multi-step",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "verified": false,
+      "not_verified": [
+        "numbers not found in the sources: 500 [out/c2_12_leads.json]",
+        "missing: 3 [out/c2_12_leads.json]",
+        "missing: Elena [out/c2_12_leads.json]",
+        "unsure: the answer says 30 Nov 2026 but a second read of the material gives 12/30/2026 [out/c2_12_note.md]"
+      ],
+      "seconds": 325.889,
+      "calls": [
+        {
+          "kind": "pick",
+          "read": 857,
+          "gen": 34,
+          "s": 25.05,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 323,
+          "gen": 183,
+          "s": 31.35,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 251,
+          "gen": 183,
+          "s": 46.99,
+          "hit_limit": false
+        },
+        {
+          "kind": "ledger",
+          "read": 108,
+          "gen": 93,
+          "s": 23.18,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 312,
+          "gen": 78,
+          "s": 28.11,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 153,
+          "gen": 88,
+          "s": 15.91,
+          "hit_limit": false
+        },
+        {
+          "kind": "agree",
+          "read": 64,
+          "gen": 114,
+          "s": 16.25,
+          "hit_limit": false
+        },
+        {
+          "kind": "swap",
+          "read": 0,
+          "gen": 0,
+          "s": 115.44,
+          "hit_limit": false,
+          "swap_out_s": 0.89,
+          "load_s": 12.6,
+          "run_s": 92.74,
+          "swap_back_s": 9.21,
+          "ok": true,
+          "slot_restored": true
+        },
+        {
+          "kind": "escalate",
+          "read": 853,
+          "gen": 183,
+          "s": 92.73,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 2921,
+      "ai_wrote": 956,
+      "mWh_est": 2263.12,
+      "skill": null,
+      "notes": [
+        "reflex error: Unterminated string starting at: line 1 column 515 (char 514)",
+        "prefix read in 5.49s and saved to the cache",
+        "8B swap for 1 escalation(s): swap_out_s=0.89 load_s=12.6 run_s=92.74 swap_back_s=9.21"
+      ],
+      "answer": "Not verified: numbers not found in the sources: 500 [out/c2_12_leads.json]; missing: 3 [out/c2_12_leads.json]; missing: Elena [out/c2_12_leads.json]; unsure: the answer says 30 Nov 2026 but a second r",
+      "steps": [
+        {
+          "action": "pick",
+          "offered": 30,
+          "picked": [
+            "lead_w49_bluegum.txt",
+            "lead_w49_fjordline.txt"
+          ],
+          "s": 25.05
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "lead_w49_bluegum.txt"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "lead_w49_fjordline.txt"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_12_leads.json",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 2,
+            "counts": 0,
+            "missing": [
+              "missing: 3",
+              "missing: Elena"
+            ]
+          },
+          "escalate": {
+            "bad": 3,
+            "kept": "4b",
+            "deferred": true,
+            "4b": 3,
+            "8b": 3
+          },
+          "fails": [
+            "numbers not found in the sources: 500",
+            "missing: 3",
+            "missing: Elena"
+          ],
+          "s": 78.4
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_12_note.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": true,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 12,
+            "counts": 0,
+            "missing": []
+          },
+          "agree": {
+            "unsure": [
+              "unsure: the answer says 30 Nov 2026 but a second read of the material gives 12/30/2026"
+            ]
+          },
+          "fails": [],
+          "s": 60.4
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "wrong set of companies: missing ['tamura logistics kk'], extra []",
+        "bluegum landscaping: plan 'simple' (want 'starter')",
+        "bluegum landscaping: currency 'australian dollar' (want AUD)",
+        "bluegum landscaping: monthly_price '4,000' (want the number 72)",
+        "fjordline travel ltd: plan 'crmapp' (want 'pro')",
+        "fjordline travel ltd: currency 'pound' (want GBP)",
+        "fjordline travel ltd: monthly_price '3,500' (want the number 192)",
+        "bluegum landscaping: plan 'simple' (want 'starter')",
+        "bluegum landscaping: currency 'australian dollar' (want AUD)",
+        "bluegum landscaping: monthly_price '4,000' (want the number 72)",
+        "c2_12_note.md: not addressed to Sofia",
+        "c2_12_note.md: not signed by Elena",
+        "c2_12_note.md: does not name all three leads",
+        "c2_12_note.md: pipeline total GBP 192 missing (one line with the currency and the number)",
+        "c2_12_note.md: pipeline total JPY 216,000 missing (one line with the currency and the number)",
+        "c2_12_note.md: pipeline total AUD 72 missing (one line with the currency and the number)",
+        "c2_12_note.md: does not say to call Tamura first (most seats)"
+      ],
+      "n_checks": 37,
+      "n_passed": 20
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+date,person,hours,task
+2026-11-02,Dario,6,discovery workshop
+2026-11-02,Sunita,7.5,data model
+2026-11-03,Sunita,8,data model
+2026-11-03,Dario,4,requirements
+2026-11-04,Sunita,8,rate import
+2026-11-05,Sunita,7,rate import
+2026-11-05,Dario,2.5,client call
+2026-11-06,Sunita,7.5,rate import
+2026-11-09,Sunita,8,rate import
+2026-11-09,Dario,3,requirements
+2026-11-10,Sunita,8,dispatch board
+2026-11-11,Sunita,7.5,dispatch board
+2026-11-12,Sunita,8,dispatch board
+2026-11-12,Dario,2,client call
+2026-11-13,Sunita,6.5,dispatch board
+2026-11-16,Sunita,8,dispatch board
+2026-11-17,Sunita,8,rate import
+2026-11-18,Sunita,7,rate import
+2026-11-18,Dario,3.5,carrier api email
+2026-11-19,Sunita,8,dispatch board
+2026-11-20,Sunita,7.5,dispatch board
+2026-11-23,Sunita,8,rate import
+2026-11-24,Sunita,8,rate import
+2026-11-25,Sunita,7.5,dispatch board
+2026-11-26,Sunita,8,dispatch board
+2026-11-26,Dario,2,client call
+2026-11-27,Sunita,6,dispatch board
+2026-11-30,Sunita,8,rate import
+2026-11-30,Dario,3,bug triage
+2026-12-01,Sunita,8,duplicate booking fix
+2026-12-02,Sunita,8,dispatch board demo prep
+2026-12-02,Dario,4,demo
+2026-12-03,Sunita,3.5,rate import
+2026-12-04,Sunita,6.5,dispatch board

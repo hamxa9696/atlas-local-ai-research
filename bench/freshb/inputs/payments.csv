@@ -1,0 +1,31 @@
+date,customer,plan,amount_yen,status
+2026-08-29,Hayashi Tools,team,16200,paid
+2026-08-31,Endo Books,standard,6600,paid
+2026-09-01,Endo Books,standard,6600,paid
+2026-09-03,Hayashi Tools,team,16200,paid
+2026-09-05,Suzuki Dental,standard,8800,paid
+2026-09-12,Ueda Yoga Studio,light,980,failed
+2026-09-14,Ueda Yoga Studio,light,980,paid
+2026-09-20,Abe Dental,standard,4400,refunded
+2026-09-28,Ishikawa Ceramics,light,1960,paid
+2026-10-01,Endo Books,standard,6600,paid
+2026-10-03,Hayashi Tools,team,16200,paid
+2026-10-05,Suzuki Dental,standard,8800,paid
+2026-10-07,Ueda Yoga Studio,light,980,paid
+2026-10-11,Abe Dental,standard,4400,paid
+2026-10-19,Takeda Printing,standard,13200,failed
+2026-10-21,Takeda Printing,standard,13200,paid
+2026-10-28,Ishikawa Ceramics,light,1960,paid
+2026-10-31,Blue Fern Cafe,team,16200,paid
+2026-11-01,Endo Books,standard,6600,paid
+2026-11-02,Hayashi Tools,team,16200,paid
+2026-11-05,Suzuki Dental,standard,8800,Paid
+2026-11-07,Ueda Yoga Studio,light,980,paid
+2026-11-11,Abe Dental,standard,4400,paid
+2026-11-13,Takeda Printing,standard,13200,paid
+2026-11-16,Blue Fern Cafe,team,16200,paid
+2026-11-20,Ishikawa Ceramics,light,1960,failed
+2026-11-22,Sugiyama Tea,light,980,paid
+2026-11-30,Ishikawa Ceramics,light,1960,paid
+2026-12-01,Endo Books,standard,6600,paid
+2026-12-02,Hayashi Tools,team,16200,paid

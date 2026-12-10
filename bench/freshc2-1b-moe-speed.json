@@ -1,0 +1,988 @@
+{
+  "label": "1b-moe-speed",
+  "date": "2026-12-08 19:04",
+  "warm_up": {
+    "seconds": 48.9,
+    "reflex": "restored saved reading in 0.06s",
+    "brain": "prefix read in 44.5s and saved to the cache"
+  },
+  "tasks_run": 12,
+  "checks_passed": 12,
+  "strict_passed": 0,
+  "checks_total": 273,
+  "checks_ok": 178,
+  "tournament_k": 1,
+  "features": [
+    "cache",
+    "fast",
+    "merge"
+  ],
+  "stats": {
+    "tasks_ok": 12,
+    "no_ai_share": 0.0,
+    "by_gate": {
+      "brain": {
+        "count": 12,
+        "avg_s": 295.21,
+        "energy_wh": 24.6011,
+        "ai_words": 7152
+      }
+    }
+  },
+  "skills": 0,
+  "rows": [
+    {
+      "id": "C2-01",
+      "category": "coding",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "verified": null,
+      "not_verified": [],
+      "seconds": 298.606,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 66,
+          "gen": 383,
+          "s": 129.04,
+          "hit_limit": false
+        },
+        {
+          "kind": "tester",
+          "read": 542,
+          "gen": 300,
+          "s": 119.95,
+          "hit_limit": true
+        }
+      ],
+      "ai_read": 658,
+      "ai_wrote": 745,
+      "mWh_est": 2073.65,
+      "skill": null,
+      "notes": [
+        "reflex: would have to compose text -> thinking brain",
+        "prefix read in 43.2s and saved to the cache",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote code/invoice_no.py. Please check: code/invoice_no.py: name 'date' is not defined; assert next_invoice_number(\"XYZ\", date(2024, 1, 15), [\"XYZ-2401-005\"]) == \"XYZ-2401-006\"  -> NameError: name 'da",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "invoicing_rules.md"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "code/invoice_no.py",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "fail",
+          "fails": [],
+          "s": 249.4
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "code/invoice_no.py: [errors] 1 hidden case(s) failed, e.g. [\"no error\", \"'Käst'\", \"'KÄST-2612-001'\"]"
+      ],
+      "n_checks": 9,
+      "n_passed": 8
+    },
+    {
+      "id": "C2-02",
+      "category": "coding",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "verified": null,
+      "not_verified": [],
+      "seconds": 380.832,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 68,
+          "gen": 538,
+          "s": 161.99,
+          "hit_limit": false
+        },
+        {
+          "kind": "tester",
+          "read": 700,
+          "gen": 254,
+          "s": 130.97,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 818,
+      "ai_wrote": 881,
+      "mWh_est": 2644.67,
+      "skill": null,
+      "notes": [
+        "reflex: would have to compose text -> thinking brain",
+        "prefix read in 78.63s and saved to the cache",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote code/phone.py. Please check: code/phone.py: == \"+11234567890\"  -> ValueError: Invalid US phone number; assert normalize_phone(\"+11234567890\", \"US\") == \"+11234567890\"  -> ValueError: Invalid coun",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "phone_rules.md"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "code/phone.py",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "fail",
+          "fails": [],
+          "s": 293.4
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "code/phone.py: [gb] 7 hidden case(s) failed, e.g. [\"raised\", \"ValueError('Invalid GB phone number')\", \"want\", \"'+442079460958'\"]",
+        "code/phone.py: [us] 6 hidden case(s) failed, e.g. [\"raised\", \"ValueError('Invalid US phone number')\", \"want\", \"'+14155550132'\"]",
+        "code/phone.py: [au] 6 hidden case(s) failed, e.g. [\"raised\", \"ValueError('Invalid AU phone number')\", \"want\", \"'+61412345678'\"]",
+        "code/phone.py: [de] 6 hidden case(s) failed, e.g. [\"got\", \"'+4930 12345678'\", \"want\", \"'+493012345678'\"]",
+        "code/phone.py: [jp] 6 hidden case(s) failed, e.g. [\"raised\", \"ValueError('Invalid JP phone number')\", \"want\", \"'+81312345678'\"]",
+        "code/phone.py: [intl_prefix] 5 hidden case(s) failed, e.g. [\"raised\", \"ValueError('Invalid JP phone number')\", \"want\", \"'+14155550132'\"]",
+        "code/phone.py: [extension] 7 hidden case(s) failed, e.g. [\"raised\", \"ValueError('Invalid GB phone number')\", \"want\", \"'+442079460958;ext=12'\"]",
+        "code/phone.py: [errors_chars] 3 hidden case(s) failed, e.g. [\"wrong error type\", \"'415 555 0132 x'\", \"IndexError\"]",
+        "code/phone.py: [errors_length] 1 hidden case(s) failed, e.g. [\"no error\", \"'03-1234-567'\", \"'+813-1234-567'\"]"
+      ],
+      "n_checks": 10,
+      "n_passed": 1
+    },
+    {
+      "id": "C2-03",
+      "category": "coding",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "verified": null,
+      "not_verified": [],
+      "seconds": 247.451,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 71,
+          "gen": 286,
+          "s": 91.26,
+          "hit_limit": false
+        },
+        {
+          "kind": "tester",
+          "read": 451,
+          "gen": 300,
+          "s": 99.49,
+          "hit_limit": true
+        }
+      ],
+      "ai_read": 575,
+      "ai_wrote": 647,
+      "mWh_est": 1718.41,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "prefix read in 49.13s and saved to the cache",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote code/retry.py. Please check: code/retry.py: [datetime(2023, 1, 1, 4, 0, 0), datetime(2023, 1, 1, 4, 0, 0) + timedelta(seconds=90), datetime(2023,  -> SyntaxError: '(' was never closed (<string>,",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "webhook_retry_policy.md"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "code/retry.py",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "fail",
+          "fails": [],
+          "s": 191.3
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "code/retry.py: [timezone_input] 1 hidden case(s) failed, e.g. [\"got\", \"[datetime.datetime(2026, 12, 7, 10, 58, 30, tzinfo=datetime.timezone(datetime.ti\", \"want\", \"[datetime.datetime(2026, 12, 7, 1, 58, 30, tzinfo",
+        "code/retry.py: [utc_output] 1 hidden case(s) failed, e.g. [\"not all in UTC\", \"[datetime.datetime(2026, 12, 7, 1, 0, 30, tzinfo=datetime.ti\"]",
+        "code/retry.py: [errors] 2 hidden case(s) failed, e.g. [\"no error\", \"max_attempts True\", \"[datetime.datetime(2026, 12, 7, 10, 0, 30, tzinfo=datetime.timezone.utc)]\"]"
+      ],
+      "n_checks": 8,
+      "n_passed": 5
+    },
+    {
+      "id": "C2-04",
+      "category": "data to table",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "verified": null,
+      "not_verified": [],
+      "seconds": 423.863,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 122,
+          "gen": 334,
+          "s": 114.93,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 441,
+          "gen": 380,
+          "s": 166.45,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 642,
+      "ai_wrote": 779,
+      "mWh_est": 2943.49,
+      "skill": null,
+      "notes": [
+        "reflex tool error: could not read https://www.cashflow.com/invoice_q4.csv: HTTP Error 404: Not Found",
+        "prefix read in 132.45s and saved to the cache",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote out/c2_04_paid.md. Please check: out/c2_04_paid.md: wrote 624 characters to out/c2_04_paid.md (best of 1; still failing: numbers not found in the sources: 1560.00, 1664.00, 2501.00, 3090.00, 432",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "invoices_q4.csv"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_04_paid.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [
+            "numbers not found in the sources: 1560.00, 1664.00, 2501.00, 3090.00, 432000"
+          ],
+          "s": 281.7
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "2026-10 AUD: got (3.0, 548.0) want (invoices, total) = (1, 176.00)",
+        "2026-10 EUR: got (2.0, 2501.0) want (invoices, total) = (1, 1250.50)",
+        "2026-10 GBP: got (2.0, 1664.0) want (invoices, total) = (1, 832.00)",
+        "2026-10 JPY: got (2.0, 432000.0) want (invoices, total) = (2, 304000.00)",
+        "2026-10 USD: got None want (invoices, total) = (1, 780.00)",
+        "2026-11 AUD: got (4.0, 548.0) want (invoices, total) = (2, 572.00)",
+        "2026-11 EUR: got (2.0, 2501.0) want (invoices, total) = (1, 1250.50)",
+        "2026-11 GBP: got (2.0, 1664.0) want (invoices, total) = (1, 192.00)",
+        "2026-11 JPY: got (2.0, 432000.0) want (invoices, total) = (2, 304000.00)",
+        "2026-11 USD: got (2.0, 3090.0) want (invoices, total) = (1, 2310.00)",
+        "2026-12 AUD: got (1.0, 396.0) want (invoices, total) = (2, 468.00)",
+        "2026-12 USD: got (2.0, 1560.0) want (invoices, total) = (1, 780.00)"
+      ],
+      "n_checks": 26,
+      "n_passed": 14
+    },
+    {
+      "id": "C2-05",
+      "category": "data to JSON",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "verified": null,
+      "not_verified": [],
+      "seconds": 221.584,
+      "calls": [
+        {
+          "kind": "pick",
+          "read": 825,
+          "gen": 20,
+          "s": 88.86,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 196,
+          "gen": 41,
+          "s": 45.79,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 119,
+          "gen": 41,
+          "s": 29.64,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 1218,
+      "ai_wrote": 278,
+      "mWh_est": 1538.78,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "prefix read in 43.32s and saved to the cache",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote out/c2_05_failed.json. Please check: out/c2_05_failed.json: wrote 86 characters to out/c2_05_failed.json (best of 1; still failing: numbers not found in the sources: 00:00:00, 11)",
+      "steps": [
+        {
+          "action": "pick",
+          "offered": 30,
+          "picked": [
+            "webhook_incidents_notes.md",
+            "webhook_retry_policy.md"
+          ],
+          "s": 88.86
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "webhook_incidents_notes.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "webhook_retry_policy.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_05_failed.json",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [
+            "numbers not found in the sources: 00:00:00, 11"
+          ],
+          "s": 75.6
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "out/c2_05_failed.json: not valid JSON (Expecting value: line 1 column 1 (char 0))",
+        "no usable JSON list",
+        "no usable JSON list",
+        "no usable JSON list",
+        "no usable JSON list",
+        "no usable JSON list",
+        "no usable JSON list"
+      ],
+      "n_checks": 8,
+      "n_passed": 1
+    },
+    {
+      "id": "C2-06",
+      "category": "data to table",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "verified": null,
+      "not_verified": [],
+      "seconds": 544.244,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 150,
+          "gen": 700,
+          "s": 190.74,
+          "hit_limit": true
+        },
+        {
+          "kind": "repair",
+          "read": 782,
+          "gen": 700,
+          "s": 277.63,
+          "hit_limit": true
+        }
+      ],
+      "ai_read": 1037,
+      "ai_wrote": 1494,
+      "mWh_est": 3779.47,
+      "skill": null,
+      "notes": [
+        "reflex tool error: could not read https://crm-customer-renewal-tables.com/table.csv: <urlopen error [Errno 11001] getaddrinfo failed>",
+        "prefix read in 64.48s and saved to the cache",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote out/c2_06_renewals.md. Please check: out/c2_06_renewals.md: wrote 1558 characters to out/c2_06_renewals.md (best of 1; still failing: numbers not found in the sources: 1188.0, 4198.00)",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "crm_customers.csv"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_06_renewals.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [
+            "numbers not found in the sources: 1188.0, 4198.00"
+          ],
+          "s": 468.7
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "text outside the table contains invented numbers or a wrong year",
+        "20 customer rows (want 12)",
+        "Larkspur Studio: want 2026-12-20 / Pro / 725, got ['2026-12-12', 'Pro', '725.00']",
+        "rows are not sorted soonest first",
+        "total monthly fee for AUD (440.00) missing",
+        "total monthly fee for EUR (891.00) missing",
+        "total monthly fee for GBP (180.00) missing",
+        "total monthly fee for JPY (234,000.00) missing",
+        "total monthly fee for USD (1,603.00) missing"
+      ],
+      "n_checks": 28,
+      "n_passed": 19
+    },
+    {
+      "id": "C2-07",
+      "category": "client email",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "verified": null,
+      "not_verified": [],
+      "seconds": 326.032,
+      "calls": [
+        {
+          "kind": "pick",
+          "read": 1005,
+          "gen": 15,
+          "s": 111.3,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 96,
+          "gen": 261,
+          "s": 110.2,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 1155,
+      "ai_wrote": 347,
+      "mWh_est": 2264.11,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "prefix read in 95.8s and saved to the cache",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote out/c2_07_reply.md.",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "email_harbourview.txt"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "pick",
+          "offered": 30,
+          "picked": [
+            "billing_ledger.csv",
+            "known_issues.md"
+          ],
+          "s": 111.3
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "billing_ledger.csv"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "known_issues.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_07_reply.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 110.4
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "c2_07_reply.md: not addressed to Dr Nair / Priya",
+        "c2_07_reply.md: goodwill credit of AUD 17.60 missing",
+        "c2_07_reply.md: does not own up to the missed call",
+        "c2_07_reply.md: no new call offered (Tue 8 or Wed 9 December)",
+        "c2_07_reply.md: leaks internal notes / root cause"
+      ],
+      "n_checks": 25,
+      "n_passed": 20
+    },
+    {
+      "id": "C2-08",
+      "category": "client email",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "verified": null,
+      "not_verified": [],
+      "seconds": 124.306,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 96,
+          "gen": 183,
+          "s": 77.29,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 149,
+      "ai_wrote": 284,
+      "mWh_est": 863.24,
+      "skill": null,
+      "notes": [
+        "reflex: would have to compose text -> thinking brain",
+        "prefix read in 36.39s and saved to the cache",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote out/c2_08_welcome.md.",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "onboarding_checklist.md"
+          },
+          "why": "described in the request"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "order_form_lindenvoss.txt"
+          },
+          "why": "described in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_08_welcome.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 77.4
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "c2_08_welcome.md: signature (Elena Marsh) missing",
+        "c2_08_welcome.md: 14 seats missing",
+        "c2_08_welcome.md: plan (Pro) missing",
+        "c2_08_welcome.md: monthly price 378 (14 x 27, excluding VAT) missing",
+        "c2_08_welcome.md: kickoff call (Tue 5 January, 10:00) missing",
+        "c2_08_welcome.md: Zoom link for THEIR kickoff missing",
+        "c2_08_welcome.md: CSV contact list due 28 December missing",
+        "c2_08_welcome.md: both training sessions (13 and 14 January) missing",
+        "c2_08_welcome.md: training time (14:00) missing"
+      ],
+      "n_checks": 27,
+      "n_passed": 18
+    },
+    {
+      "id": "C2-09",
+      "category": "client email",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "verified": null,
+      "not_verified": [],
+      "seconds": 297.101,
+      "calls": [
+        {
+          "kind": "pick",
+          "read": 1052,
+          "gen": 23,
+          "s": 129.03,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 147,
+          "gen": 295,
+          "s": 118.66,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 1266,
+      "ai_wrote": 461,
+      "mWh_est": 2063.2,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "prefix read in 33.36s and saved to the cache",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote out/c2_09_renewal.md.",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "contract_osei_retail.md"
+          },
+          "why": "described in the request"
+        },
+        {
+          "action": "pick",
+          "offered": 30,
+          "picked": [
+            "crmapp_pricing_2027.md"
+          ],
+          "s": 129.03
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "crmapp_pricing_2027.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_09_renewal.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 118.8
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "c2_09_renewal.md: placeholder left",
+        "c2_09_renewal.md: not signed by Elena",
+        "c2_09_renewal.md: new price per seat GBP 41.60 missing",
+        "c2_09_renewal.md: the 4% increase missing",
+        "c2_09_renewal.md: annual total GBP 9,984.00 missing",
+        "c2_09_renewal.md: last day to give notice (14 January 2027) missing",
+        "c2_09_renewal.md: notice must be in writing - not said",
+        "c2_09_renewal.md: does not say prices exclude VAT",
+        "c2_09_renewal.md: applies the 5% cap instead of 4%",
+        "c2_09_renewal.md: invented dates [(28, 12)]"
+      ],
+      "n_checks": 24,
+      "n_passed": 14
+    },
+    {
+      "id": "C2-10",
+      "category": "multi-step",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "verified": null,
+      "not_verified": [],
+      "seconds": 125.093,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 155,
+          "gen": 136,
+          "s": 58.05,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 89,
+          "gen": 60,
+          "s": 28.84,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 327,
+      "ai_wrote": 357,
+      "mWh_est": 868.7,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "prefix read in 23.83s and saved to the cache",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote out/c2_10_brief.md, out/c2_10_confirm.md.",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "call_notes_kestrel.md"
+          },
+          "why": "described in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_10_brief.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 58.1
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_10_confirm.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 28.9
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "brief: client and contact (Kestrel, Tom Reyes) missing",
+        "brief: 9 seats on the Pro plan missing",
+        "brief: monthly price AUD 396 (9 x 44) missing",
+        "brief: trial end date (18 December) missing",
+        "brief: call time (Thu 10 December, 14:00) missing",
+        "c2_10_confirm.md: no 'Subject:' line at the top",
+        "confirm: date and time (Thu 10 December, 14:00) missing",
+        "confirm: time zone (AEDT / Melbourne) missing",
+        "confirm: the Meet link for THIS call is missing"
+      ],
+      "n_checks": 41,
+      "n_passed": 32
+    },
+    {
+      "id": "C2-11",
+      "category": "multi-step",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "verified": null,
+      "not_verified": [],
+      "seconds": 224.715,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 218,
+          "gen": 54,
+          "s": 48.59,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 99,
+          "gen": 52,
+          "s": 32.72,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 141,
+          "gen": 97,
+          "s": 43.58,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 252,
+          "gen": 121,
+          "s": 62.53,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 804,
+      "ai_wrote": 381,
+      "mWh_est": 1560.52,
+      "skill": null,
+      "notes": [
+        "reflex: would have to compose text -> thinking brain",
+        "prefix read in 29.23s and saved to the cache",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote out/c2_11_quote.md, out/c2_11_tasks.md. Please check: out/c2_11_quote.md: wrote 182 characters to out/c2_11_quote.md (best of 1; still failing: copies the source (100% of phrases copied word-for",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "email_dijkstra.txt"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "estimate_dijkstra.md"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_11_quote.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [
+            "copies the source (100% of phrases copied word-for-word); rewrite in new words"
+          ],
+          "s": 81.4
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_11_tasks.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [
+            "copies the source (100% of phrases copied word-for-word); rewrite in new words",
+            "too similar to out/c2_11_quote.md; each channel/recipient needs its own text"
+          ],
+          "s": 106.3
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "c2_11_quote.md: copies the input (100%)",
+        "c2_11_quote.md: client (Dijkstra Bikes / Bram) missing",
+        "c2_11_quote.md: subtotal 4,750.00 (50 h x 95) missing",
+        "c2_11_quote.md: 10% subscriber discount line (475.00) missing",
+        "c2_11_quote.md: net amount 4,275.00 missing",
+        "c2_11_quote.md: VAT 21% = 897.75 missing",
+        "c2_11_quote.md: total 5,172.75 missing",
+        "c2_11_quote.md: not in euros",
+        "c2_11_quote.md: delivery date (5 February) missing",
+        "c2_11_quote.md: validity (30 days) missing",
+        "c2_11_quote.md: not signed by Elena",
+        "c2_11_tasks.md: copies the input (100%)",
+        "c2_11_tasks.md: total of 50 hours missing",
+        "c2_11_tasks.md: does not say which client it is for"
+      ],
+      "n_checks": 45,
+      "n_passed": 31
+    },
+    {
+      "id": "C2-12",
+      "category": "multi-step",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "verified": null,
+      "not_verified": [],
+      "seconds": 328.734,
+      "calls": [
+        {
+          "kind": "pick",
+          "read": 857,
+          "gen": 17,
+          "s": 112.56,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 246,
+          "gen": 162,
+          "s": 95.93,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 148,
+          "gen": 137,
+          "s": 72.53,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 1350,
+      "ai_wrote": 498,
+      "mWh_est": 2282.88,
+      "skill": null,
+      "notes": [
+        "reflex: would have to compose text -> thinking brain",
+        "prefix read in 32.57s and saved to the cache",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote out/c2_12_leads.json, out/c2_12_note.md.",
+      "steps": [
+        {
+          "action": "pick",
+          "offered": 30,
+          "picked": [
+            "crmapp_pricing_2027.md"
+          ],
+          "s": 112.56
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "crmapp_pricing_2027.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_12_leads.json",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 96.0
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c2_12_note.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 72.7
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "wrong set of companies: missing ['bluegum landscaping', 'fjordline travel ltd', 'tamura logistics kk'], extra ['globalfin analytics', 'technova solutions', 'urbanlabs inc']",
+        "c2_12_note.md: not addressed to Sofia",
+        "c2_12_note.md: does not name all three leads",
+        "c2_12_note.md: pipeline total GBP 192 missing (one line with the currency and the number)",
+        "c2_12_note.md: pipeline total JPY 216,000 missing (one line with the currency and the number)",
+        "c2_12_note.md: pipeline total AUD 72 missing (one line with the currency and the number)",
+        "c2_12_note.md: does not say to call Tamura first (most seats)"
+      ],
+      "n_checks": 22,
+      "n_passed": 15
+    }
+  ]
+}

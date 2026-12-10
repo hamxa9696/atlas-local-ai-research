@@ -1,0 +1,5 @@
+- buy printer paper
+- dentist Tuesday 15:30
+- renew the tidewater domain (due Jan)
+- ask Pieter about his holiday dates
+- call mum

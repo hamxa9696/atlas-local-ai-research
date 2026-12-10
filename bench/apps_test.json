@@ -1,0 +1,160 @@
+[
+ {
+  "job": "calculator multiply",
+  "ai": {
+   "answer": "69,104",
+   "seconds": 14.01,
+   "open_s": 1.78,
+   "calls": 2,
+   "read_tok": 8,
+   "write_tok": 68,
+   "error": null,
+   "problems": null,
+   "ok": true,
+   "steps": [
+    {
+     "action": "key",
+     "kind": "",
+     "name": "",
+     "text": "1234*56="
+    },
+    {
+     "action": "done",
+     "answer_line": "Display is "
+    }
+   ]
+  },
+  "recipe": {
+   "answer": "64,155",
+   "seconds": 2.39,
+   "open_s": 1.14,
+   "calls": 0,
+   "read_tok": 0,
+   "write_tok": 0,
+   "error": null,
+   "problems": [],
+   "ok": true
+  }
+ },
+ {
+  "job": "installed ram",
+  "ai": {
+   "answer": "16 GB",
+   "seconds": 31.33,
+   "open_s": 1.24,
+   "calls": 2,
+   "read_tok": 821,
+   "write_tok": 57,
+   "error": null,
+   "problems": null,
+   "ok": true,
+   "steps": [
+    {
+     "action": "click",
+     "kind": "menu",
+     "name": "System",
+     "text": ""
+    },
+    {
+     "action": "done",
+     "answer_line": "Installed RAM "
+    }
+   ]
+  },
+  "recipe": {
+   "answer": "16 GB",
+   "seconds": 2.68,
+   "open_s": 1.03,
+   "calls": 0,
+   "read_tok": 0,
+   "write_tok": 0,
+   "error": null,
+   "problems": [],
+   "ok": true
+  }
+ },
+ {
+  "job": "notepad write line",
+  "ai": {
+   "answer": "",
+   "seconds": 78.75,
+   "open_s": 3.29,
+   "calls": 4,
+   "read_tok": 1718,
+   "write_tok": 116,
+   "error": null,
+   "problems": null,
+   "ok": true,
+   "steps": [
+    {
+     "action": "click",
+     "kind": "edit",
+     "name": "Text editor",
+     "text": ""
+    },
+    {
+     "action": "type",
+     "kind": "edit",
+     "name": "Text editor",
+     "text": "Meeting with Sara at 3pm"
+    },
+    {
+     "action": "key",
+     "kind": "",
+     "name": "",
+     "text": "^s"
+    },
+    {
+     "action": "done",
+     "answer_line": null
+    }
+   ]
+  },
+  "recipe": {
+   "answer": "",
+   "seconds": 5.8,
+   "open_s": 3.26,
+   "calls": 0,
+   "read_tok": 0,
+   "write_tok": 0,
+   "error": null,
+   "problems": [],
+   "ok": true
+  }
+ },
+ {
+  "job": "folder files",
+  "ai": {
+   "answer": "__pycache__, app_note, apps_note, apps_note_1796892473, apps_note_1796892697, apps_note_1796892777, hello",
+   "seconds": 48.15,
+   "open_s": 1.73,
+   "calls": 1,
+   "read_tok": 1324,
+   "write_tok": 79,
+   "error": null,
+   "problems": null,
+   "ok": true,
+   "steps": [
+    {
+     "action": "done",
+     "answer_line": null,
+     "answer_items": {
+      "kind": "item",
+      "parent": "Items View"
+     }
+    }
+   ]
+  },
+  "recipe": {
+   "answer": "__pycache__, app_note, apps_note, apps_note_1796892473, apps_note_1796892697, apps_note_1796892777, hello, notes, prime.py",
+   "seconds": 2.51,
+   "open_s": 1.54,
+   "calls": 0,
+   "read_tok": 0,
+   "write_tok": 0,
+   "error": null,
+   "problems": [],
+   "ok": true
+  }
+ }
+]

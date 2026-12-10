@@ -1,0 +1,133 @@
+{
+  "strict_passed": 7,
+  "tasks": 15,
+  "rows": [
+    {
+      "id": "T1a",
+      "old": true,
+      "strict": true,
+      "why": []
+    },
+    {
+      "id": "T1b",
+      "old": true,
+      "strict": true,
+      "why": []
+    },
+    {
+      "id": "T2a",
+      "old": false,
+      "strict": false,
+      "why": [
+        "x.md: copies the input (94%)",
+        "facebook.md: copies the input (100%)",
+        "x.md: length 466 not in 40..280",
+        "x.md and facebook.md too similar"
+      ]
+    },
+    {
+      "id": "T2b",
+      "old": false,
+      "strict": false,
+      "why": [
+        "linkedin.md: copies the input (100%)",
+        "note.md: copies the input (100%)",
+        "linkedin.md and note.md too similar",
+        "reuses posts/x.md",
+        "reuses posts/facebook.md"
+      ]
+    },
+    {
+      "id": "T3",
+      "old": false,
+      "strict": false,
+      "why": [
+        "x_thread.md: copies the input (94%)",
+        "youtube.md: copies the input (61%)",
+        "a thread post is over 280 characters",
+        "thread and outline too similar"
+      ]
+    },
+    {
+      "id": "T4a",
+      "old": true,
+      "strict": true,
+      "why": [
+        "judged from the run"
+      ]
+    },
+    {
+      "id": "T4b",
+      "old": true,
+      "strict": true,
+      "why": [
+        "judged from the run"
+      ]
+    },
+    {
+      "id": "T5a",
+      "old": true,
+      "strict": false,
+      "why": [
+        "proposals/acme.md: missing '$4,000'",
+        "proposals/acme.md: wrong year ['2023']"
+      ]
+    },
+    {
+      "id": "T5b",
+      "old": true,
+      "strict": false,
+      "why": [
+        "proposals/sakura.md: wrong year ['2023']"
+      ]
+    },
+    {
+      "id": "T6",
+      "old": true,
+      "strict": true,
+      "why": []
+    },
+    {
+      "id": "T8",
+      "old": false,
+      "strict": false,
+      "why": [
+        "slugify wrong: Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\nValueError: source code string cannot contain null bytes"
+      ]
+    },
+    {
+      "id": "T9a",
+      "old": true,
+      "strict": false,
+      "why": [
+        "doesn't give the real campaign status (70% / YouTube script)",
+        "claims no risk although the YouTube script is missing"
+      ]
+    },
+    {
+      "id": "T9b",
+      "old": true,
+      "strict": false,
+      "why": [
+        "friend.md: copies the input (100%)",
+        "reply is a near copy of the message"
+      ]
+    },
+    {
+      "id": "T10a",
+      "old": true,
+      "strict": true,
+      "why": [
+        "judged from the run"
+      ]
+    },
+    {
+      "id": "T10b",
+      "old": true,
+      "strict": true,
+      "why": [
+        "judged from the run"
+      ]
+    }
+  ]
+}

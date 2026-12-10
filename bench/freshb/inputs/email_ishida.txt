@@ -1,0 +1,11 @@
+From: Yuta Ishida <yuta@ishida-yoga.example>
+To: ren@crmapp.example
+Subject: Cancelling next month
+Date: 2 Dec 2026
+
+Hi Ren,
+
+I only have 1 user on the Light plan and I am thinking of cancelling at the end of December. Will I get a refund for January if I pay now? Also, is my data deleted after I cancel?
+
+Thanks,
+Yuta

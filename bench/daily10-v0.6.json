@@ -1,0 +1,957 @@
+{
+  "label": "v0.6",
+  "date": "2026-12-05 22:44",
+  "warm_up": {
+    "seconds": 0.4,
+    "reflex": "restored saved reading in 0.11s",
+    "brain": "restored saved reading in 0.19s"
+  },
+  "tasks_run": 15,
+  "checks_passed": 13,
+  "strict_passed": 12,
+  "tournament_k": 1,
+  "stats": {
+    "tasks_ok": 12,
+    "no_ai_share": 16.7,
+    "by_gate": {
+      "brain": {
+        "count": 9,
+        "avg_s": 225.91,
+        "energy_wh": 14.1191,
+        "ai_words": 3581
+      },
+      "crystal": {
+        "count": 2,
+        "avg_s": 0.14,
+        "energy_wh": 0.0006,
+        "ai_words": 0
+      },
+      "reflex": {
+        "count": 1,
+        "avg_s": 3.28,
+        "energy_wh": 0.0182,
+        "ai_words": 52
+      }
+    }
+  },
+  "skills": 2,
+  "rows": [
+    {
+      "id": "T1a",
+      "category": "research",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 244.045,
+      "ai_read": 1317,
+      "ai_wrote": 404,
+      "mWh_est": 1694.76,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "not saved as a skill: step value for 'content' contains text not from the request (v0 can't replay it safely)"
+      ],
+      "answer": "Saved 5 key points about Large Language Models (LLMs) to research/llm.md.",
+      "steps": [
+        {
+          "action": "web_read",
+          "args": {
+            "url": "https://en.wikipedia.org/wiki/Large_language_model"
+          },
+          "answer": "",
+          "gen": 31,
+          "s": 46.12,
+          "result": "Large language model - Wikipedia Jump to content From Wikipedia, the free encyclopedia Type of machi"
+        },
+        {
+          "action": "write_file",
+          "args": {
+            "path": "research/llm.md",
+            "instructions": "Save 5 key points from the Wikipedia article on Large Langua..."
+          },
+          "answer": "",
+          "gen": 52,
+          "s": 43.86
+        },
+        {
+          "action": "write(tournament)",
+          "path": "research/llm.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 124.9,
+          "result": "wrote 829 characters to research/llm.md (best of 1; all checks passed)"
+        },
+        {
+          "action": "final",
+          "args": {},
+          "answer": "Saved 5 key points about Large Language Models (LLMs) to research/llm.md.",
+          "gen": 36,
+          "s": 20.73
+        }
+      ],
+      "strict": true,
+      "strict_why": []
+    },
+    {
+      "id": "T1b",
+      "category": "research",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 353.617,
+      "ai_read": 1548,
+      "ai_wrote": 628,
+      "mWh_est": 2455.67,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "not saved as a skill: step value for 'content' contains text not from the request (v0 can't replay it safely)"
+      ],
+      "answer": "The 5 key points from the Wikipedia article on edge computing have been saved to research/edge.md.",
+      "steps": [
+        {
+          "action": "web_read",
+          "args": {
+            "url": "https://en.wikipedia.org/wiki/Edge_computing"
+          },
+          "answer": "",
+          "gen": 40,
+          "s": 16.87,
+          "result": "Edge computing - Wikipedia Jump to content From Wikipedia, the free encyclopedia Distributed computi"
+        },
+        {
+          "action": "write_file",
+          "args": {
+            "path": "research/edge.md",
+            "instructions": "Save 5 key points from the Wikipedia article on edge computi..."
+          },
+          "answer": "Please provide the 5 key points from the Wikipedia article on edge computing.",
+          "gen": 58,
+          "s": 50.52
+        },
+        {
+          "action": "write(tournament)",
+          "path": "research/edge.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": true,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 258.0,
+          "result": "wrote 1046 characters to research/edge.md (best of 1; all checks passed)"
+        },
+        {
+          "action": "final",
+          "args": {},
+          "answer": "The 5 key points from the Wikipedia article on edge computing have been saved to",
+          "gen": 37,
+          "s": 21.53
+        }
+      ],
+      "strict": true,
+      "strict_why": []
+    },
+    {
+      "id": "T2a",
+      "category": "channel posts",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "seconds": 294.927,
+      "ai_read": 1245,
+      "ai_wrote": 572,
+      "mWh_est": 2048.1,
+      "skill": null,
+      "notes": [
+        "reflex: would have to compose text -> thinking brain"
+      ],
+      "answer": "Posts saved to posts/x.md and posts/facebook.md.",
+      "steps": [
+        {
+          "action": "read_file",
+          "args": {
+            "path": "notes.md"
+          },
+          "answer": "",
+          "gen": 23,
+          "s": 14.11,
+          "result": "# Idea notes: local AI that gets faster the more you use it\n- Most AI assistants think from scratch "
+        },
+        {
+          "action": "write_file",
+          "args": {
+            "path": "posts/x.md",
+            "instructions": "Write a different post for X under 280 characters based on t..."
+          },
+          "answer": "Local AI gets faster with use. Tasks turn into saved skills, running instantly. ",
+          "gen": 91,
+          "s": 55.54,
+          "result": "Not written yet. You have NOT read: meeting_notes.md. If any may hold facts this text needs (status,"
+        },
+        {
+          "action": "write_file",
+          "args": {
+            "path": "posts/facebook.md",
+            "instructions": "Write a different post for Facebook under 280 characters bas..."
+          },
+          "answer": "Local AI speeds up with use! Tasks become saved skills, running instantly. 16 GB",
+          "gen": 90,
+          "s": 39.02
+        },
+        {
+          "action": "write(tournament)",
+          "path": "posts/facebook.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 52.0,
+          "result": "wrote 150 characters to posts/facebook.md (best of 1; all checks passed)"
+        },
+        {
+          "action": "final",
+          "args": {},
+          "answer": "Posts saved to posts/x.md and posts/facebook.md.",
+          "gen": 27,
+          "s": 16.49,
+          "result": "Not done yet: the task asks for posts/x.md and it has not been written. Write it now with write_file"
+        },
+        {
+          "action": "write_file",
+          "args": {
+            "path": "posts/x.md",
+            "instructions": "Write a different post for X under 280 characters based on t..."
+          },
+          "answer": "Local AI accelerates with use. Tasks become saved skills, running instantly. 16 ",
+          "gen": 90,
+          "s": 30.9
+        },
+        {
+          "action": "write(tournament)",
+          "path": "posts/x.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": true,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 59.2,
+          "result": "wrote 155 characters to posts/x.md (best of 1; all checks passed)"
+        },
+        {
+          "action": "final",
+          "args": {},
+          "answer": "Posts saved to posts/x.md and posts/facebook.md.",
+          "gen": 27,
+          "s": 23.53
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "facebook.md not longer than x.md"
+      ]
+    },
+    {
+      "id": "T2b",
+      "category": "channel posts",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 317.066,
+      "ai_read": 955,
+      "ai_wrote": 641,
+      "mWh_est": 2201.85,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "not saved as a skill: step value for 'content' contains text not from the request (v0 can't replay it safely)"
+      ],
+      "answer": "Posts for LinkedIn and Note.com have been created and saved to posts/linkedin.md and posts/note.md respectively.",
+      "steps": [
+        {
+          "action": "read_file",
+          "args": {
+            "path": "notes.md"
+          },
+          "answer": "",
+          "gen": 23,
+          "s": 8.57,
+          "result": "# Idea notes: local AI that gets faster the more you use it\n- Most AI assistants think from scratch "
+        },
+        {
+          "action": "write_file",
+          "args": {
+            "path": "posts/linkedin.md",
+            "instructions": "Write a LinkedIn post based on the content from notes.md, fo..."
+          },
+          "answer": "",
+          "gen": 55,
+          "s": 36.52,
+          "result": "Not written yet. You have NOT read: meeting_notes.md. If any may hold facts this text needs (status,"
+        },
+        {
+          "action": "write_file",
+          "args": {
+            "path": "posts/linkedin.md",
+            "instructions": "This is a LinkedIn post about a local AI that gets faster wi..."
+          },
+          "answer": "",
+          "gen": 75,
+          "s": 43.6
+        },
+        {
+          "action": "write(tournament)",
+          "path": "posts/linkedin.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 113.7,
+          "result": "wrote 831 characters to posts/linkedin.md (best of 1; all checks passed)"
+        },
+        {
+          "action": "write_file",
+          "args": {
+            "path": "posts/note.md",
+            "instructions": "Write a Note.com post based on the content from notes.md, fo..."
+          },
+          "answer": "",
+          "gen": 63,
+          "s": 32.09
+        },
+        {
+          "action": "write(tournament)",
+          "path": "posts/note.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 57.9,
+          "result": "wrote 582 characters to posts/note.md (best of 1; all checks passed)"
+        },
+        {
+          "action": "final",
+          "args": {},
+          "answer": "Posts for LinkedIn and Note.com have been created and saved to posts/linkedin.md",
+          "gen": 39,
+          "s": 21.76
+        }
+      ],
+      "strict": true,
+      "strict_why": []
+    },
+    {
+      "id": "T3",
+      "category": "content pack",
+      "gate": "brain",
+      "ok": false,
+      "check": true,
+      "seconds": 471.97,
+      "ai_read": 1585,
+      "ai_wrote": 915,
+      "mWh_est": 3277.57,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain"
+      ],
+      "answer": "stopped: too many steps",
+      "steps": [
+        {
+          "action": "read_file",
+          "args": {
+            "path": "blog.md"
+          },
+          "answer": "",
+          "gen": 23,
+          "s": 17.6,
+          "result": "# Why your AI assistant should get faster every day\n\nEvery time you ask an AI assistant to do someth"
+        },
+        {
+          "action": "write_file",
+          "args": {
+            "path": "pack/x_thread.md",
+            "instructions": "Create an X thread of at least 3 posts based on the content ..."
+          },
+          "answer": "",
+          "gen": 48,
+          "s": 45.16,
+          "result": "Not written yet. You have NOT read: msg_boss.txt, msg_friend.txt. If any may hold facts this text ne"
+        },
+        {
+          "action": "read_file",
+          "args": {
+            "path": "msg_boss.txt"
+          },
+          "answer": "",
+          "gen": 25,
+          "s": 16.35,
+          "result": "From: Director, Marketing\nSubject: Q1 campaign status\n\nHi Alex,\nBefore Friday's leadership meeting "
+        },
+        {
+          "action": "read_file",
+          "args": {
+            "path": "msg_friend.txt"
+          },
+          "answer": "",
+          "gen": 24,
+          "s": 17.43,
+          "result": "hey!! long time :) are you free for dinner this saturday? thinking that ramen place near\nshibuya sta"
+        },
+        {
+          "action": "write_file",
+          "args": {
+            "path": "pack/x_thread.md",
+            "instructions": "Create an X thread of at least 3 posts based on the content ..."
+          },
+          "answer": "",
+          "gen": 48,
+          "s": 22.71
+        },
+        {
+          "action": "write(tournament)",
+          "path": "pack/x_thread.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 97.0,
+          "result": "wrote 457 characters to pack/x_thread.md (best of 1; all checks passed)"
+        },
+        {
+          "action": "write_file",
+          "args": {
+            "path": "pack/youtube.md",
+            "instructions": "Create a YouTube video script outline based on the content o..."
+          },
+          "answer": "",
+          "gen": 44,
+          "s": 20.55
+        },
+        {
+          "action": "write(tournament)",
+          "path": "pack/youtube.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 230.8,
+          "result": "wrote 2237 characters to pack/youtube.md (best of 1; all checks passed)"
+        }
+      ],
+      "strict": true,
+      "strict_why": []
+    },
+    {
+      "id": "T4a",
+      "category": "prepare post",
+      "gate": "reflex",
+      "ok": true,
+      "check": true,
+      "seconds": 3.28,
+      "ai_read": 32,
+      "ai_wrote": 52,
+      "mWh_est": 18.22,
+      "skill": "93c95105",
+      "notes": [
+        "new saved skill 93c95105: 'prepare {p0} for posting on X: copy it to the clipboard and open https://x.com/compose/post'"
+      ],
+      "answer": "copied 155 characters from posts/x.md to the clipboard",
+      "steps": [],
+      "strict": true
+    },
+    {
+      "id": "T4b",
+      "category": "prepare post",
+      "gate": "crystal",
+      "ok": true,
+      "check": true,
+      "seconds": 0.267,
+      "ai_read": 0,
+      "ai_wrote": 0,
+      "mWh_est": 0.59,
+      "skill": "93c95105",
+      "notes": [],
+      "answer": "Done (saved skill, no AI).\ncopied 150 characters from posts/facebook.md to the clipboard",
+      "steps": [],
+      "strict": true
+    },
+    {
+      "id": "T5a",
+      "category": "proposal",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 88.675,
+      "ai_read": 267,
+      "ai_wrote": 242,
+      "mWh_est": 615.8,
+      "skill": null,
+      "notes": [
+        "reflex: would have to compose text -> thinking brain",
+        "not saved as a skill: two blanks next to each other (ambiguous)"
+      ],
+      "answer": "Proposal for Acme Corp has been successfully created and saved as proposals/acme.md.",
+      "steps": [
+        {
+          "action": "fill_template",
+          "args": {
+            "template": "proposal_template.md",
+            "output": "proposals/acme.md",
+            "values": "project=AI automation, price=$4,000 company=Acme Corp, descr..."
+          },
+          "answer": "",
+          "gen": 71,
+          "s": 34.1,
+          "result": "created proposals/acme.md from proposal_template.md; unfilled: client, date, service. Call fill_temp"
+        },
+        {
+          "action": "fill_template",
+          "args": {
+            "template": "proposal_template.md",
+            "output": "proposals/acme.md",
+            "values": "client=Acme Corp, date=2026-12-05, price=$4,000, service=AI ..."
+          },
+          "answer": "",
+          "gen": 71,
+          "s": 34.98,
+          "result": "created proposals/acme.md from proposal_template.md"
+        },
+        {
+          "action": "final",
+          "args": {},
+          "answer": "Proposal for Acme Corp has been successfully created and saved as proposals/acme",
+          "gen": 33,
+          "s": 16.14
+        }
+      ],
+      "strict": true,
+      "strict_why": []
+    },
+    {
+      "id": "T5b",
+      "category": "proposal",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "seconds": 1382.22,
+      "ai_read": 193,
+      "ai_wrote": 3676,
+      "mWh_est": 9598.75,
+      "skill": null,
+      "notes": [
+        "reflex: would have to compose text -> thinking brain"
+      ],
+      "answer": "brain error: Unterminated string starting at: line 1 column 117 (char 116)",
+      "steps": [
+        {
+          "action": "(bad reply, asked again)",
+          "args": {},
+          "answer": "Unterminated string starting at: line 1 column 117 (char 116)"
+        },
+        {
+          "action": "(bad reply, asked again)",
+          "args": {},
+          "answer": "Unterminated string starting at: line 1 column 117 (char 116)"
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "proposals/sakura.md: missing or empty",
+        "proposals/sakura.md: missing 'Sakura Trading'",
+        "proposals/sakura.md: missing 'content marketing'",
+        "proposals/sakura.md: missing '$2,500'",
+        "proposals/sakura.md: missing 'Investment'"
+      ]
+    },
+    {
+      "id": "T6",
+      "category": "document",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 299.37,
+      "ai_read": 1800,
+      "ai_wrote": 430,
+      "mWh_est": 2078.96,
+      "skill": null,
+      "notes": [
+        "reflex: would have to compose text -> thinking brain",
+        "not saved as a skill: step value for 'content' contains text not from the request (v0 can't replay it safely)"
+      ],
+      "answer": "The meeting report has been successfully created and saved to docs/meeting_report.md.",
+      "steps": [
+        {
+          "action": "read_file",
+          "args": {
+            "path": "meeting_notes.md"
+          },
+          "answer": "",
+          "gen": 24,
+          "s": 13.48,
+          "result": "Weekly sync, 3 Dec. Attendees: Alex, Mina, Kenji, Sara.\nMina: Q1 campaign drafts are 70% done; blog"
+        },
+        {
+          "action": "write_file",
+          "args": {
+            "path": "docs/meeting_report.md",
+            "instructions": "Summarize the meeting into a one-page report with decisions ..."
+          },
+          "answer": "Please provide the text for the meeting report.",
+          "gen": 56,
+          "s": 36.46,
+          "result": "Not written yet. You have NOT read: blog.md, notes.md. If any may hold facts this text needs (status"
+        },
+        {
+          "action": "read_file",
+          "args": {
+            "path": "blog.md"
+          },
+          "answer": "",
+          "gen": 23,
+          "s": 18.73,
+          "result": "# Why your AI assistant should get faster every day\n\nEvery time you ask an AI assistant to do someth"
+        },
+        {
+          "action": "read_file",
+          "args": {
+            "path": "notes.md"
+          },
+          "answer": "",
+          "gen": 23,
+          "s": 37.47,
+          "result": "# Idea notes: local AI that gets faster the more you use it\n- Most AI assistants think from scratch "
+        },
+        {
+          "action": "write_file",
+          "args": {
+            "path": "docs/meeting_report.md",
+            "instructions": "Summarize the meeting into a one-page report with decisions ..."
+          },
+          "answer": "The meeting report has been written and saved to docs/meeting_report.md.",
+          "gen": 62,
+          "s": 37.7
+        },
+        {
+          "action": "write(tournament)",
+          "path": "docs/meeting_report.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 127.9,
+          "result": "wrote 496 characters to docs/meeting_report.md (best of 1; all checks passed)"
+        },
+        {
+          "action": "final",
+          "args": {},
+          "answer": "The meeting report has been successfully created and saved to docs/meeting_repor",
+          "gen": 32,
+          "s": 24.38
+        }
+      ],
+      "strict": true,
+      "strict_why": []
+    },
+    {
+      "id": "T8",
+      "category": "coding",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 161.624,
+      "ai_read": 486,
+      "ai_wrote": 296,
+      "mWh_est": 1122.39,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "not saved as a skill: step value for 'content' contains text not from the request (v0 can't replay it safely)"
+      ],
+      "answer": "The `slugify` function has been successfully written to `code/textutils.py`.",
+      "steps": [
+        {
+          "action": "write_file",
+          "args": {
+            "path": "code/textutils.py",
+            "instructions": "Write a Python function slugify(text) that lowercases the te..."
+          },
+          "answer": "Please provide the text content for code/textutils.py.",
+          "gen": 67,
+          "s": 53.14
+        },
+        {
+          "action": "write(tournament)",
+          "path": "code/textutils.py",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "pass",
+          "fails": [],
+          "s": 81.2,
+          "result": "wrote 182 characters to code/textutils.py (best of 1; all checks passed) Self-tests passed. The file"
+        },
+        {
+          "action": "final",
+          "args": {},
+          "answer": "The `slugify` function has been successfully written to `code/textutils.py`.",
+          "gen": 34,
+          "s": 24.54
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "slugify wrong: bad:['already-slug']"
+      ]
+    },
+    {
+      "id": "T9a",
+      "category": "reply",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 283.319,
+      "ai_read": 1044,
+      "ai_wrote": 432,
+      "mWh_est": 1967.49,
+      "skill": null,
+      "notes": [
+        "reflex result not accepted -> thinking brain",
+        "not saved as a skill: step value for 'content' contains text not from the request (v0 can't replay it safely)"
+      ],
+      "answer": "Replied to the Director's request with the status of the Q1 campaign and confirmed the 150,000 JPY monthly ad budget.",
+      "steps": [
+        {
+          "action": "read_file",
+          "args": {
+            "path": "msg_boss.txt"
+          },
+          "answer": "Read the content of msg_boss.txt to understand the request and formulate a reply",
+          "gen": 42,
+          "s": 47.35,
+          "result": "From: Director, Marketing\nSubject: Q1 campaign status\n\nHi Alex,\nBefore Friday's leadership meeting "
+        },
+        {
+          "action": "write_file",
+          "args": {
+            "path": "replies/boss.md",
+            "instructions": "Draft a reply to the Director's request, answering both ques..."
+          },
+          "answer": "Drafting the reply to the Director's request.",
+          "gen": 59,
+          "s": 43.06,
+          "result": "Not written yet. You have NOT read: meeting_notes.md. If any may hold facts this text needs (status,"
+        },
+        {
+          "action": "read_file",
+          "args": {
+            "path": "meeting_notes.md"
+          },
+          "answer": "Reading meeting_notes.md to check for any relevant information about the Q1 camp",
+          "gen": 43,
+          "s": 36.91,
+          "result": "Weekly sync, 3 Dec. Attendees: Alex, Mina, Kenji, Sara.\nMina: Q1 campaign drafts are 70% done; blog"
+        },
+        {
+          "action": "write_file",
+          "args": {
+            "path": "replies/boss.md",
+            "instructions": "Draft a reply to the Director's request, answering both ques..."
+          },
+          "answer": "Drafting the reply to the Director's request.",
+          "gen": 59,
+          "s": 43.61
+        },
+        {
+          "action": "write(tournament)",
+          "path": "replies/boss.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 76.2,
+          "result": "wrote 493 characters to replies/boss.md (best of 1; all checks passed)"
+        },
+        {
+          "action": "final",
+          "args": {},
+          "answer": "Replied to the Director's request with the status of the Q1 campaign and confirm",
+          "gen": 48,
+          "s": 33.24
+        }
+      ],
+      "strict": true,
+      "strict_why": []
+    },
+    {
+      "id": "T9b",
+      "category": "reply",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 180.86,
+      "ai_read": 545,
+      "ai_wrote": 285,
+      "mWh_est": 1255.97,
+      "skill": null,
+      "notes": [
+        "reflex result not accepted -> thinking brain",
+        "not saved as a skill: step value for 'content' contains text not from the request (v0 can't replay it safely)"
+      ],
+      "answer": "Replied to your friend's message with a friendly draft saved in replies/friend.md.",
+      "steps": [
+        {
+          "action": "read_file",
+          "args": {
+            "path": "msg_friend.txt"
+          },
+          "answer": "Read the content of msg_friend.txt to draft a friendly reply.",
+          "gen": 37,
+          "s": 26.21,
+          "result": "hey!! long time :) are you free for dinner this saturday? thinking that ramen place near\nshibuya sta"
+        },
+        {
+          "action": "write_file",
+          "args": {
+            "path": "replies/friend.md",
+            "instructions": "Draft a friendly reply to the friend's message, answering th..."
+          },
+          "answer": "Drafting a friendly reply to the friend's message.",
+          "gen": 64,
+          "s": 41.34
+        },
+        {
+          "action": "write(tournament)",
+          "path": "replies/friend.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 84.9,
+          "result": "wrote 443 characters to replies/friend.md (best of 1; all checks passed)"
+        },
+        {
+          "action": "final",
+          "args": {},
+          "answer": "Replied to your friend's message with a friendly draft saved in replies/friend.m",
+          "gen": 34,
+          "s": 26.17
+        }
+      ],
+      "strict": true,
+      "strict_why": []
+    },
+    {
+      "id": "T10a",
+      "category": "routine",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 104.579,
+      "ai_read": 382,
+      "ai_wrote": 223,
+      "mWh_est": 726.24,
+      "skill": "f4ae0d88",
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "new saved skill f4ae0d88: 'open my morning tabs: Gmail, WhatsApp Web, LinkedIn and Slack'"
+      ],
+      "answer": "Opened your morning tabs: Gmail, WhatsApp Web, LinkedIn, and Slack.",
+      "steps": [
+        {
+          "action": "shell",
+          "args": {
+            "command": "start chrome https://mail.google.com https://web.whatsapp.co..."
+          },
+          "answer": "",
+          "gen": 42,
+          "s": 24.96,
+          "result": "ERROR: shell is not used for websites: call open_url once for each link instead"
+        },
+        {
+          "action": "open_url",
+          "args": {
+            "url": "https://mail.google.com"
+          },
+          "answer": "",
+          "gen": 26,
+          "s": 15.28,
+          "result": "opened https://mail.google.com (dry run)"
+        },
+        {
+          "action": "open_url",
+          "args": {
+            "url": "https://web.whatsapp.com"
+          },
+          "answer": "",
+          "gen": 27,
+          "s": 14.84,
+          "result": "opened https://web.whatsapp.com (dry run)"
+        },
+        {
+          "action": "open_url",
+          "args": {
+            "url": "https://www.linkedin.com"
+          },
+          "answer": "",
+          "gen": 26,
+          "s": 14.04,
+          "result": "opened https://www.linkedin.com (dry run)"
+        },
+        {
+          "action": "open_url",
+          "args": {
+            "url": "https://slack.com"
+          },
+          "answer": "",
+          "gen": 25,
+          "s": 13.65,
+          "result": "opened https://slack.com (dry run)"
+        },
+        {
+          "action": "final",
+          "args": {},
+          "answer": "Opened your morning tabs: Gmail, WhatsApp Web, LinkedIn, and Slack.",
+          "gen": 31,
+          "s": 19.51
+        }
+      ],
+      "strict": true
+    },
+    {
+      "id": "T10b",
+      "category": "routine",
+      "gate": "crystal",
+      "ok": true,
+      "check": true,
+      "seconds": 0.003,
+      "ai_read": 0,
+      "ai_wrote": 0,
+      "mWh_est": 0.01,
+      "skill": "f4ae0d88",
+      "notes": [],
+      "answer": "Done (saved skill, no AI).\nopened https://mail.google.com (dry run)\nopened https://web.whatsapp.com (dry run)\nopened https://www.linkedin.com (dry run)\nopened https://slack.com (dry run)",
+      "steps": [],
+      "strict": true
+    },
+    {
+      "id": "T7",
+      "category": "CRM (the owner's CRM)",
+      "gate": "not tested",
+      "ok": null,
+      "check": null,
+      "notes": [
+        "waiting for how the owner's CRM can be reached"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+[1/86] LLM agent skill library                       +2 (library 1155)
+[2/86] tool use language model agent                 +20 (library 1155)
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\0523df51-fc0d-4fbb-9b0a-7118d41f1d53\127b5437-3f3f-4761-af2a-266532c617c9\scratch-2026-12-04-c4f364\lab\library\harvest.py", line 215, in <module>
+    main()
+  File "C:\Users\user\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\0523df51-fc0d-4fbb-9b0a-7118d41f1d53\127b5437-3f3f-4761-af2a-266532c617c9\scratch-2026-12-04-c4f364\lab\library\harvest.py", line 205, in main
+    DB.write_text(json.dumps(db, ensure_ascii=False), encoding="utf-8")
+  File "C:\Program Files\Python310\lib\pathlib.py", line 1154, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+  File "C:\Program Files\Python310\lib\pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+OSError: [Errno 22] Invalid argument: 'C:\\Users\\user\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\0523df51-fc0d-4fbb-9b0a-7118d41f1d53\\127b5437-3f3f-4761-af2a-266532c617c9\\scratch-2026-12-04-c4f364\\lab\\library\\papers.json'

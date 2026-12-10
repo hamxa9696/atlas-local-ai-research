@@ -1,0 +1,514 @@
+{
+  "label": "1a-plain",
+  "date": "2026-12-07 06:08",
+  "warm_up": {
+    "seconds": 4.8,
+    "engine": "-dev Vulkan1 -ngl 37 -t 8 -tb 8 -c 8192 -np 1 --cache-ram 1024 --no-op-offload -fa on -ctk q8_0 -ctv q8_0"
+  },
+  "tasks_run": 12,
+  "checks_passed": 9,
+  "strict_passed": 0,
+  "n_checks": 243,
+  "n_passed": 134,
+  "tournament_k": 1,
+  "features": [],
+  "stats": {},
+  "skills": 0,
+  "plain": true,
+  "fingerprint": "1c15b84329783dd1",
+  "sampling": "qwen",
+  "n_predict": 2048,
+  "ctx": 8192,
+  "profile": [
+    "4b-card",
+    "diet",
+    "kv8"
+  ],
+  "rows": [
+    {
+      "id": "C1-01",
+      "category": "coding",
+      "gate": "plain",
+      "ok": true,
+      "check": false,
+      "verified": null,
+      "not_verified": [],
+      "seconds": 301.45,
+      "calls": 1,
+      "ai_read": 6077,
+      "ai_wrote": 538,
+      "mWh_est": 2093.4,
+      "skill": null,
+      "notes": [
+        "input files cut to 80% of their length (from the end) to fit the 8192-token window (6917 tokens needed, 6128 available)",
+        "tz_rules.md: block had no END FILE line"
+      ],
+      "answer": "The requested function `local_time(utc_text, city)` has been updated in the `tz_rules.md` file to include the complete rules for determining a client's local time from a UTC call time. The function is",
+      "steps": [],
+      "files_written": [
+        "tz_rules.md"
+      ],
+      "truncated": true,
+      "kept_share": 0.8,
+      "reply_chars": 2031,
+      "strict": false,
+      "strict_why": [
+        "fixed offsets: code/tz.py missing",
+        "EU summer and winter: code/tz.py missing",
+        "EU switch moments 2026: code/tz.py missing",
+        "EU switch moments other years: code/tz.py missing",
+        "US summer and winter: code/tz.py missing",
+        "US switch moments 2026: code/tz.py missing",
+        "US switch moments other years: code/tz.py missing",
+        "midnight, year end, leap day: code/tz.py missing",
+        "accepted input formats: code/tz.py missing",
+        "city names: code/tz.py missing",
+        "rejected input: code/tz.py missing",
+        "type errors: code/tz.py missing"
+      ],
+      "n_checks": 12,
+      "n_passed": 0
+    },
+    {
+      "id": "C1-02",
+      "category": "coding",
+      "gate": "plain",
+      "ok": true,
+      "check": true,
+      "verified": null,
+      "not_verified": [],
+      "seconds": 288.22,
+      "calls": 1,
+      "ai_read": 146,
+      "ai_wrote": 1448,
+      "mWh_est": 2001.53,
+      "skill": null,
+      "notes": [
+        "input files cut to 80% of their length (from the end) to fit the 8192-token window (6916 tokens needed, 6128 available)"
+      ],
+      "answer": "The issue in the original invoice.py file was that the decimal handling for JPY (Japanese Yen) was incorrect. The original code used 2 decimal places for JPY, which is not correct as JPY has 0 decimal",
+      "steps": [],
+      "files_written": [
+        "invoice.py"
+      ],
+      "truncated": true,
+      "kept_share": 0.8,
+      "reply_chars": 5470,
+      "strict": false,
+      "strict_why": [
+        "half up on one line: invoice.py: import/run failed:     getcontext().rounding = Decimal.ROUND_HALF_UP AttributeError: type object 'decimal.Decimal' has no attribute 'ROUND_HALF_UP'",
+        "lines rounded before summing: invoice.py: import/run failed:     getcontext().rounding = Decimal.ROUND_HALF_UP AttributeError: type object 'decimal.Decimal' has no attribute 'ROUND_HALF_UP'",
+        "JPY has no decimals: invoice.py: import/run failed:     getcontext().rounding = Decimal.ROUND_HALF_UP AttributeError: type object 'decimal.Decimal' has no attribute 'ROUND_HALF_UP'",
+        "USD keeps two decimals: invoice.py: import/run failed:     getcontext().rounding = Decimal.ROUND_HALF_UP AttributeError: type object 'decimal.Decimal' has no attribute 'ROUND_HALF_UP'",
+        "discount: invoice.py: import/run failed:     getcontext().rounding = Decimal.ROUND_HALF_UP AttributeError: type object 'decimal.Decimal' has no attribute 'ROUND_HALF_UP'",
+        "tax on the discounted amount: invoice.py: import/run failed:     getcontext().rounding = Decimal.ROUND_HALF_UP AttributeError: type object 'decimal.Decimal' has no attribute 'ROUND_HALF_UP'",
+        "real scenarios: invoice.py: import/run failed:     getcontext().rounding = Decimal.ROUND_HALF_UP AttributeError: type object 'decimal.Decimal' has no attribute 'ROUND_HALF_UP'",
+        "result type and keys: invoice.py: import/run failed:     getcontext().rounding = Decimal.ROUND_HALF_UP AttributeError: type object 'decimal.Decimal' has no attribute 'ROUND_HALF_UP'",
+        "empty invoice: invoice.py: import/run failed:     getcontext().rounding = Decimal.ROUND_HALF_UP AttributeError: type object 'decimal.Decimal' has no attribute 'ROUND_HALF_UP'",
+        "input types: invoice.py: import/run failed:     getcontext().rounding = Decimal.ROUND_HALF_UP AttributeError: type object 'decimal.Decimal' has no attribute 'ROUND_HALF_UP'",
+        "errors: invoice.py: import/run failed:     getcontext().rounding = Decimal.ROUND_HALF_UP AttributeError: type object 'decimal.Decimal' has no attribute 'ROUND_HALF_UP'",
+        "format_money: invoice.py: import/run failed:     getcontext().rounding = Decimal.ROUND_HALF_UP AttributeError: type object 'decimal.Decimal' has no attribute 'ROUND_HALF_UP'",
+        "format_money edge cases: invoice.py: import/run failed:     getcontext().rounding = Decimal.ROUND_HALF_UP AttributeError: type object 'decimal.Decimal' has no attribute 'ROUND_HALF_UP'"
+      ],
+      "n_checks": 14,
+      "n_passed": 1
+    },
+    {
+      "id": "C1-03",
+      "category": "coding",
+      "gate": "plain",
+      "ok": true,
+      "check": true,
+      "verified": null,
+      "not_verified": [],
+      "seconds": 131.31,
+      "calls": 1,
+      "ai_read": 146,
+      "ai_wrote": 650,
+      "mWh_est": 911.88,
+      "skill": null,
+      "notes": [
+        "input files cut to 80% of their length (from the end) to fit the 8192-token window (6916 tokens needed, 6128 available)"
+      ],
+      "answer": "",
+      "steps": [],
+      "files_written": [
+        "code/durations.py"
+      ],
+      "truncated": true,
+      "kept_share": 0.8,
+      "reply_chars": 2450,
+      "strict": false,
+      "strict_why": [
+        "hours and minutes: '1h30m': got 60 want 90",
+        "words: '45 min': raised ValueError unknown unit",
+        "decimal hours and rounding: '1,5h': got 300 want 90",
+        "Japanese: '1時間30分': raised ValueError invalid literal for int() with base 10: '分'",
+        "case, spaces, full-width: '1H30M': got 60 want 90",
+        "24 hour limit: '23h59m': got 1380 want 1439",
+        "rejected text: '1h 30': no error (got 60)",
+        "type errors: None: raised ValueError, wanted TypeError",
+        "format_minutes: 0: got '0h' want '0m'",
+        "round trip: every minute 0..1440: got 61 want -1"
+      ],
+      "n_checks": 12,
+      "n_passed": 2
+    },
+    {
+      "id": "C1-04",
+      "category": "coding",
+      "gate": "plain",
+      "ok": true,
+      "check": false,
+      "verified": null,
+      "not_verified": [],
+      "seconds": 322.61,
+      "calls": 1,
+      "ai_read": 136,
+      "ai_wrote": 1620,
+      "mWh_est": 2240.35,
+      "skill": null,
+      "notes": [
+        "input files cut to 80% of their length (from the end) to fit the 8192-token window (6906 tokens needed, 6128 available)"
+      ],
+      "answer": "",
+      "steps": [],
+      "files_written": [
+        "cleaner.py"
+      ],
+      "truncated": true,
+      "kept_share": 0.8,
+      "reply_chars": 8287,
+      "strict": false,
+      "strict_why": [
+        "basic row: code/cleaner.py missing",
+        "BOM and header aliases: code/cleaner.py missing",
+        "name whitespace: code/cleaner.py missing",
+        "email validity: code/cleaner.py missing",
+        "duplicates: latest contact wins: code/cleaner.py missing",
+        "duplicates: ties and empty dates: code/cleaner.py missing",
+        "sorted by email: code/cleaner.py missing",
+        "country codes: code/cleaner.py missing",
+        "phone numbers: code/cleaner.py missing",
+        "last contact dates: code/cleaner.py missing",
+        "quoting: code/cleaner.py missing",
+        "structure edge cases: code/cleaner.py missing",
+        "type error: code/cleaner.py missing",
+        "running it twice changes nothing: code/cleaner.py missing"
+      ],
+      "n_checks": 14,
+      "n_passed": 0
+    },
+    {
+      "id": "C1-05",
+      "category": "content",
+      "gate": "plain",
+      "ok": true,
+      "check": true,
+      "verified": null,
+      "not_verified": [],
+      "seconds": 43.42,
+      "calls": 1,
+      "ai_read": 158,
+      "ai_wrote": 189,
+      "mWh_est": 301.53,
+      "skill": null,
+      "notes": [
+        "input files cut to 80% of their length (from the end) to fit the 8192-token window (6928 tokens needed, 6128 available)"
+      ],
+      "answer": "",
+      "steps": [],
+      "files_written": [
+        "out/c05_linkedin.md"
+      ],
+      "truncated": true,
+      "kept_share": 0.8,
+      "reply_chars": 798,
+      "strict": false,
+      "strict_why": [
+        "'per user per month' missing",
+        "exclamation mark (brand voice: none)",
+        "4 hashtags (brand voice: exactly 3)",
+        "must end with the 3 hashtags on one line, then 'Daichi Morita' alone on the last line",
+        "quotes the rough beta claim",
+        "c05_linkedin.md: invented numbers ['34']"
+      ],
+      "n_checks": 24,
+      "n_passed": 18
+    },
+    {
+      "id": "C1-06",
+      "category": "content",
+      "gate": "plain",
+      "ok": true,
+      "check": true,
+      "verified": null,
+      "not_verified": [],
+      "seconds": 39.69,
+      "calls": 1,
+      "ai_read": 156,
+      "ai_wrote": 169,
+      "mWh_est": 275.62,
+      "skill": null,
+      "notes": [
+        "input files cut to 80% of their length (from the end) to fit the 8192-token window (6926 tokens needed, 6128 available)"
+      ],
+      "answer": "",
+      "steps": [],
+      "files_written": [
+        "out/c06_newsletter.md"
+      ],
+      "truncated": true,
+      "kept_share": 0.8,
+      "reply_chars": 758,
+      "strict": false,
+      "strict_why": [
+        "no 'Subject:' line first",
+        "subject is 0 characters (need 1..50)",
+        "body has 112 words (need 120..180)",
+        "renewal-reminder result (61% -> 97%) missing",
+        "approved quote is not used word for word",
+        "sign-off 'Daichi Morita / the owner's CRM Studio' missing",
+        "sign-off must be the last lines (Daichi Morita, then the owner's CRM Studio)"
+      ],
+      "n_checks": 25,
+      "n_passed": 18
+    },
+    {
+      "id": "C1-07",
+      "category": "content",
+      "gate": "plain",
+      "ok": true,
+      "check": true,
+      "verified": null,
+      "not_verified": [],
+      "seconds": 54.17,
+      "calls": 1,
+      "ai_read": 174,
+      "ai_wrote": 243,
+      "mWh_est": 376.18,
+      "skill": null,
+      "notes": [
+        "input files cut to 80% of their length (from the end) to fit the 8192-token window (6944 tokens needed, 6128 available)",
+        "out/c07_blog_intro.md: block had no END FILE line",
+        "out/c07_x.md: block had no END FILE line"
+      ],
+      "answer": "The blog post discusses the optimal timing for follow-up after a demo, using data from followup_stats.csv. It highlights that consistent engagement within the first week is crucial for converting demo",
+      "steps": [],
+      "files_written": [
+        "out/c07_blog_intro.md",
+        "out/c07_x.md"
+      ],
+      "truncated": true,
+      "kept_share": 0.8,
+      "reply_chars": 1038,
+      "strict": false,
+      "strict_why": [
+        "intro has 77 words (need 90..130, title not counted)",
+        "intro must start with a question or a number",
+        "blog: best result (5 days -> 30% replies) missing or not linked",
+        "blog: does not say what the data is based on (1,100 emails)",
+        "blog: no contrast figure (10% on day 1 or 5% on day 10)",
+        "blog: invented numbers ['220']",
+        "X: best result (5 days -> 30% replies) missing or not linked",
+        "X: invented numbers or banned word"
+      ],
+      "n_checks": 28,
+      "n_passed": 20
+    },
+    {
+      "id": "C1-08",
+      "category": "content",
+      "gate": "plain",
+      "ok": true,
+      "check": true,
+      "verified": null,
+      "not_verified": [],
+      "seconds": 71.64,
+      "calls": 1,
+      "ai_read": 152,
+      "ai_wrote": 339,
+      "mWh_est": 497.5,
+      "skill": null,
+      "notes": [
+        "input files cut to 80% of their length (from the end) to fit the 8192-token window (6922 tokens needed, 6128 available)"
+      ],
+      "answer": "",
+      "steps": [],
+      "files_written": [
+        "out/c08_post_de.md"
+      ],
+      "truncated": true,
+      "kept_share": 0.8,
+      "reply_chars": 1229,
+      "strict": false,
+      "strict_why": [
+        "length 1178 not in 300..900",
+        "verified result (3 Tage -> 4 Stunden) missing",
+        "hashtags must be 1 to 3, all on the last line",
+        "no standalone first line (hook)"
+      ],
+      "n_checks": 23,
+      "n_passed": 19
+    },
+    {
+      "id": "C1-09",
+      "category": "sales",
+      "gate": "plain",
+      "ok": true,
+      "check": true,
+      "verified": null,
+      "not_verified": [],
+      "seconds": 35.79,
+      "calls": 1,
+      "ai_read": 142,
+      "ai_wrote": 151,
+      "mWh_est": 248.54,
+      "skill": null,
+      "notes": [
+        "input files cut to 80% of their length (from the end) to fit the 8192-token window (6912 tokens needed, 6128 available)"
+      ],
+      "answer": "",
+      "steps": [],
+      "files_written": [
+        "out/c09_reply.md"
+      ],
+      "truncated": true,
+      "kept_share": 0.8,
+      "reply_chars": 528,
+      "strict": false,
+      "strict_why": [
+        "Q1: 12 users on Growth per month after the 8% volume discount (342.24) missing",
+        "Q2: price of the year when prepaid (10 months of 342.24 = 3,422.40) missing",
+        "Q3: onboarding (one-off 400) missing",
+        "Q5: invoice payment is possible for the annual prepay only (sentence missing)",
+        "c09_reply.md: invented numbers ['357']"
+      ],
+      "n_checks": 22,
+      "n_passed": 17
+    },
+    {
+      "id": "C1-10",
+      "category": "sales",
+      "gate": "plain",
+      "ok": true,
+      "check": false,
+      "verified": null,
+      "not_verified": [],
+      "seconds": 91.37,
+      "calls": 1,
+      "ai_read": 150,
+      "ai_wrote": 443,
+      "mWh_est": 634.51,
+      "skill": null,
+      "notes": [
+        "input files cut to 80% of their length (from the end) to fit the 8192-token window (6920 tokens needed, 6128 available)"
+      ],
+      "answer": "",
+      "steps": [],
+      "files_written": [
+        "c10_quote.md"
+      ],
+      "truncated": true,
+      "kept_share": 0.8,
+      "reply_chars": 1249,
+      "strict": false,
+      "strict_why": [
+        "c10_quote.md: missing or empty",
+        "client name missing",
+        "Scale for 28 users missing",
+        "quote date (7 December 2026) missing",
+        "validity (30 days -> 6 January 2027) missing",
+        "annual subscription 9,996.00 (28 x 42, 15% off, 10 months) missing",
+        "15% volume discount not shown",
+        "custom development 12 h x 78 = 936 missing",
+        "onboarding 330 missing",
+        "subtotal 11,262.00 missing",
+        "VAT line (20% = 2,252.40) missing",
+        "total 13,514.40 missing",
+        "currency must be pounds only",
+        "not signed Daichi Morita"
+      ],
+      "n_checks": 24,
+      "n_passed": 10
+    },
+    {
+      "id": "C1-11",
+      "category": "sales",
+      "gate": "plain",
+      "ok": true,
+      "check": true,
+      "verified": null,
+      "not_verified": [],
+      "seconds": 27.49,
+      "calls": 1,
+      "ai_read": 137,
+      "ai_wrote": 107,
+      "mWh_est": 190.9,
+      "skill": null,
+      "notes": [
+        "input files cut to 80% of their length (from the end) to fit the 8192-token window (6907 tokens needed, 6128 available)"
+      ],
+      "answer": "",
+      "steps": [],
+      "files_written": [
+        "out/c11_followup.md"
+      ],
+      "truncated": true,
+      "kept_share": 0.8,
+      "reply_chars": 365,
+      "strict": false,
+      "strict_why": [
+        "not greeted as 'Mizuno-san,'",
+        "does not mention his Google Sheets / CSV import question",
+        "trial end date (15 December) missing",
+        "0 question marks (need exactly ONE)",
+        "sign-off (Best regards, Daichi Morita, the owner's CRM Studio) missing",
+        "sign-off lines must be the last two lines",
+        "c11_followup.md: invented numbers ['12']",
+        "c11_followup.md: invented dates [(12, 12)]"
+      ],
+      "n_checks": 22,
+      "n_passed": 14
+    },
+    {
+      "id": "C1-12",
+      "category": "sales",
+      "gate": "plain",
+      "ok": true,
+      "check": true,
+      "verified": null,
+      "not_verified": [],
+      "seconds": 29.61,
+      "calls": 1,
+      "ai_read": 142,
+      "ai_wrote": 118,
+      "mWh_est": 205.62,
+      "skill": null,
+      "notes": [
+        "input files cut to 80% of their length (from the end) to fit the 8192-token window (6912 tokens needed, 6128 available)"
+      ],
+      "answer": "",
+      "steps": [],
+      "files_written": [
+        "out/c12_reply.md"
+      ],
+      "truncated": true,
+      "kept_share": 0.8,
+      "reply_chars": 511,
+      "strict": false,
+      "strict_why": [
+        "not addressed to Jonas / Krüger",
+        "reply has 80 words (need 90..260)",
+        "data location (Frankfurt) missing",
+        "data export as CSV missing",
+        "cancelling / no lock-in answer missing",
+        "6 users on Growth = 174 per month missing",
+        "Growth price 29 euros per user missing",
+        "not signed Daichi Morita"
+      ],
+      "n_checks": 23,
+      "n_passed": 15
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+company,contact,email,country,stage,last_contact,trial_ends,notes
+Mizuno Trading Co.,Satoru Mizuno,satoru@mizuno-trading.example,JP,trial,2026-12-01,2026-12-15,"Demo on 26 Nov. He asked whether the owner's CRM can bring in his customer list from Google Sheets; I said yes, via a CSV download. Likes short plain-English emails. INTERNAL: budget is tight, do not bring up price. My last email was on 1 Dec, no reply."
+Greenfield Landscaping,Holly Green,holly@greenfield-landscaping.example,GB,quoted,2026-11-20,,"Waiting for their accountant to look at the quote."
+Lumen Studio GmbH,Tobias Lang,tobias@lumen-studio.example,DE,trial,2026-11-29,2026-12-10,"Wants a DATEV export. Told him it is not available."
+Harbor Logistics Osaka,Ayumi Nakano,ayumi@harbor-osaka.example,JP,new,2026-12-02,,"Asked for a demo, none booked yet."
+Bluebird Books,Carl Reyes,carl@bluebird-books.example,US,won,2026-10-14,,"Signed up for Starter, 3 users."

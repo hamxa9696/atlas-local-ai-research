@@ -1,0 +1,7 @@
+date,customer,plan,amount_yen,status
+2025-09-02,Endo Books,standard,5400,paid
+2025-09-04,Hayashi Tools,team,13500,paid
+2025-10-02,Endo Books,standard,5400,paid
+2025-10-04,Hayashi Tools,team,13500,paid
+2025-11-03,Endo Books,standard,5400,paid
+2025-11-05,Hayashi Tools,team,13500,failed

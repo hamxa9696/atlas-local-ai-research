@@ -1,0 +1,17 @@
+{
+ "id": "YOUR_KAGGLE_USERNAME/atlas-b-planes",
+ "title": "atlas-b-planes",
+ "code_file": "atlas-b-planes.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_tpu": false,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "competition_sources": [],
+ "model_sources": [],
+ "kernel_sources": [
+  "YOUR_KAGGLE_USERNAME/atlas-a-pulse"
+ ]
+}

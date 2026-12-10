@@ -1,0 +1,25 @@
+From: Dev Raman <dev@harbourline.example>
+To: Dario Vance
+Date: Thu 3 Dec 2026
+Subject: Quote request - customer portal for marine parts orders
+
+Hi Dario,
+
+We supply marine parts to about 200 boat yards across Atlantic Canada (Halifax head office). Right now every
+order comes in by phone or email and my warehouse team re-types it.
+
+We would like a simple customer portal:
+- yards log in with email and password (no single sign-on needed)
+- each yard sees its own price list
+- they can reorder from a past order in a couple of clicks
+- they can export their order history to CSV
+- my warehouse gets an email the moment a new order lands
+- it has to work well on a phone (yard staff order from the docks)
+- we already drop an inventory CSV on a server every night; the portal should read it so stock levels are right
+
+We would like to be live before the spring season. Please send a proposal with the price up front.
+We are in Nova Scotia, so I assume HST applies.
+
+Thanks,
+Dev Raman
+Operations, Harbourline Marine Supplies

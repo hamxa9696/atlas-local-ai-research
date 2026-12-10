@@ -1,0 +1,21 @@
+deal_id,company,stage,amount,currency,owner
+D-1041,Alder Street Dental,lead,3200,GBP,Dario
+D-1042,Bonaventure Cycles,quoted,5600,CAD,Dario
+D-1043,Kestrel Analytics,negotiating,12800,EUR,Sunita
+D-1044,Ishikawa Foods,demo,420000,JPY,Dario
+D-1045,Prairie Wind Farms,quoted,9100,CAD,Sunita
+D-1046,Tidewater Marine,won,7400,USD,Dario
+D-1047,Okafor & Daughters,lead,2100,GBP,Sunita
+D-1048,Lakeside Pilates,demo,2750,USD,Dario
+D-1049,Brennan Haulage,negotiating,8900,GBP,Dario
+D-1050,Hollis Brewing,lost,4300,USD,Sunita
+D-1051,Marlow Print Works,quoted,6400,GBP,Sunita
+D-1052,Sakamoto Tea,lead,180000,JPY,Dario
+D-1053,Reinholt Elektro,demo,5900,EUR,Sunita
+D-1054,Summit Physio,quoted,3300,USD,Dario
+D-1055,Corvid Games,won,15000,USD,Sunita
+D-1056,Vandenberg Bakery,lead,1900,EUR,Dario
+D-1057,Foxglove Florist,quoted,2450,GBP,Dario
+D-1058,Nakagawa Optics,negotiating,760000,JPY,Sunita
+D-1059,Birchwood Joinery,demo,4800,CAD,Dario
+D-1060,Carrow Estates,lost,11200,GBP,Sunita

@@ -1,0 +1,7 @@
+txn_id,date,client,description,amount,currency,status,note
+T-88015,2026-11-02,Harbourview Dental,the owner's CRM Pro 4 seats Nov,176.00,AUD,settled,
+T-88098,2026-12-01,Osei Retail Ltd,the owner's CRM Business annual,9600.00,GBP,settled,
+T-88121,2026-12-02,Harbourview Dental,the owner's CRM Pro 4 seats Dec,176.00,AUD,settled,
+T-88147,2026-12-02,Harbourview Dental,the owner's CRM Pro 4 seats Dec,176.00,AUD,settled,duplicate of T-88121 - card retry after a timeout; INTERNAL: our payment retry bug (patched 4 Dec) - do not share root cause
+R-3302,2026-12-06,Harbourview Dental,Refund of T-88147,-176.00,AUD,pending,refund sent to the card on 6 Dec; shows up within 5 business days
+T-88160,2026-12-03,Larkspur Studio,the owner's CRM Pro 25 seats Dec,725.00,USD,settled,

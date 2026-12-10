@@ -1,0 +1,6 @@
+From: Callum Reid <callum@fjordlinetravel.example>
+Date: Mon 30 Nov 2026
+Subject: the owner's CRM for our travel agency
+
+Hello, we are a small travel agency in Edinburgh, eight of us in total. Our sales staff should not be able to see the commission data, so we need custom roles. Prices in pounds please.
+Callum Reid, Fjordline Travel Ltd

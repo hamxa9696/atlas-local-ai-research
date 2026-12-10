@@ -1,0 +1,5 @@
+Webinar: "Pipeline hygiene in 20 minutes" (October session)
+Thu 15.10.2026, 17:00 CEST - 58 registered
+Replay: https://northgate.example/replay/pipeline (REMOVED 30.10.2026)
+Offer: free 30-minute pipeline audit, book by 30.10.2026 at https://northgate.example/audit
+Speaker: Sunita Rao

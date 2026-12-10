@@ -1,0 +1,21 @@
+company,country,currency,plan,seats,status,renewal_date,monthly_fee
+Harbourview Dental,AU,AUD,Pro,4,active,15/12/2026,176.00
+Linden & Voss GmbH,DE,EUR,Pro,14,active,04/01/2027,378.00
+Osei Retail Ltd,GB,GBP,Business,20,active,01/03/2027,800.00
+Tamura Logistics KK,JP,JPY,Business,30,active,10/01/2027,216000
+Kestrel Surveying,AU,AUD,Starter,5,paused,20/12/2026,90.00
+Larkspur Studio,US,USD,Pro,25,active,12/20/2026,725.00
+Dijkstra Bikes,NL,EUR,Business,6,active,02/01/2027,270.00
+Fjordline Travel Ltd,GB,GBP,Pro,8,churned,15/12/2026,192.00
+Bluegum Landscaping,AU,AUD,Starter,4,active,07/12/2026,72.00
+Ando Print,JP,JPY,Starter,10,active,08/12/2026,18000
+Redwood Clinics,US,USD,Business,12,active,01/31/2027,588.00
+Calloway & Sons,US,USD,Starter,3,active,02/01/2027,36.00
+Marden Foods,GB,GBP,Starter,6,active,31/01/2027,60.00
+Sato Seika,JP,JPY,Pro,7,active,05/02/2027,29400
+Eisenhower Tools GmbH,DE,EUR,Pro,9,active,11/12/2026,243.00
+Pemberton Legal,AU,AUD,Business,3,active,03/12/2026,225.00
+Yamashita Shoten,JP,JPY,Starter,2,active,01/02/2027,3600
+Coral Bay Diving,AU,AUD,Pro,6,active,06/01/2027,264.00
+Hartley Print,US,USD,Pro,10,active,01/06/2027,290.00
+Okafor Imports,GB,GBP,Pro,5,active,12/01/2027,120.00

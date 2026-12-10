@@ -1,0 +1,6 @@
+# 9-sustainability-economics
+
+- **[Advancing Green AI: Efficient and Accurate Lightweight CNNs for Rice Leaf Disease Identification](https://arxiv.org/abs/2408.01752)** (2024, 17 cites; topics: green AI efficiency)
+  Rice plays a vital role as a primary food source for over half of the world's population, and its production is critical for global food security. Nevertheless, rice cultivation is frequently affected by various diseases that can severely decrease yield and...
+- **[Token-Budget-Aware Pool Routing for Cost-Efficient LLM Inference](https://arxiv.org/abs/2604.09613)** (2026, 3 cites; topics: cost efficient LLM inference)
+  Production vLLM fleets provision every instance for worst-case context length, wasting 4-8x concurrency on the 80-95% of requests that are short and simultaneously triggering KV-cache failures -- OOM crashes, preemption storms, and request rejections. Both...

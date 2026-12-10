@@ -1,0 +1,271 @@
+{
+  "label": "baseline-v0",
+  "date": "2026-12-04 22:47",
+  "warm_up": {
+    "seconds": 84.9,
+    "reflex": "read + saved prefix in 1.9s",
+    "brain": "read + saved prefix in 36.7s"
+  },
+  "tasks_run": 15,
+  "checks_passed": 5,
+  "stats": {
+    "tasks_ok": 6,
+    "no_ai_share": 33.3,
+    "by_gate": {
+      "brain": {
+        "count": 3,
+        "avg_s": 240.18,
+        "energy_wh": 5.0038,
+        "ai_words": 1533
+      },
+      "crystal": {
+        "count": 2,
+        "avg_s": 0.0,
+        "energy_wh": 0.0,
+        "ai_words": 0
+      },
+      "reflex": {
+        "count": 1,
+        "avg_s": 5.94,
+        "energy_wh": 0.033,
+        "ai_words": 66
+      }
+    }
+  },
+  "skills": 2,
+  "rows": [
+    {
+      "id": "T1a",
+      "category": "research",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 334.036,
+      "ai_read": 958,
+      "ai_wrote": 710,
+      "mWh_est": 2319.69,
+      "skill": null,
+      "notes": [
+        "reflex tool error: no such file: https://en.wikipedia.org/wiki/Large_language_model",
+        "not saved as a skill: step value for 'content' contains text not from the request (v0 can't replay it safely)"
+      ],
+      "answer": "Saved 5 key points about large language models to research/llm.md."
+    },
+    {
+      "id": "T1b",
+      "category": "research",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 315.202,
+      "ai_read": 949,
+      "ai_wrote": 645,
+      "mWh_est": 2188.9,
+      "skill": null,
+      "notes": [
+        "reflex tool error: no such file: https://en.wikipedia.org/wiki/Edge_computing",
+        "not saved as a skill: step value for 'content' contains text not from the request (v0 can't replay it safely)"
+      ],
+      "answer": "The key points about edge computing have been successfully saved to research/edge.md."
+    },
+    {
+      "id": "T2a",
+      "category": "channel posts",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "seconds": 265.195,
+      "ai_read": 795,
+      "ai_wrote": 588,
+      "mWh_est": 1841.63,
+      "skill": null,
+      "notes": [
+        "reflex tool error: no such file: posts/x.md"
+      ],
+      "answer": "Posts saved to posts/x.md and posts/facebook.md."
+    },
+    {
+      "id": "T2b",
+      "category": "channel posts",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "seconds": 206.437,
+      "ai_read": 631,
+      "ai_wrote": 486,
+      "mWh_est": 1433.59,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain"
+      ],
+      "answer": "stopped: too many steps"
+    },
+    {
+      "id": "T3",
+      "category": "content pack",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "seconds": 1029.53,
+      "ai_read": 1968,
+      "ai_wrote": 1926,
+      "mWh_est": 7149.51,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain"
+      ],
+      "answer": "stopped: too many steps"
+    },
+    {
+      "id": "T4a",
+      "category": "prepare post",
+      "gate": "error",
+      "ok": false,
+      "check": false,
+      "error": "FileNotFoundError(2, 'The system cannot find the file specified', None, 2, None)"
+    },
+    {
+      "id": "T4b",
+      "category": "prepare post",
+      "gate": "error",
+      "ok": false,
+      "check": false,
+      "error": "FileNotFoundError(2, 'The system cannot find the file specified', None, 2, None)"
+    },
+    {
+      "id": "T5a",
+      "category": "proposal",
+      "gate": "reflex",
+      "ok": true,
+      "check": true,
+      "seconds": 5.94,
+      "ai_read": 38,
+      "ai_wrote": 66,
+      "mWh_est": 33.0,
+      "skill": "6592f671",
+      "notes": [
+        "new saved skill 6592f671: 'draft a {p0} from proposal_template.md for {p1} and save {p2}'"
+      ],
+      "answer": "wrote 84 characters to proposals/acme.md"
+    },
+    {
+      "id": "T5b",
+      "category": "proposal",
+      "gate": "crystal",
+      "ok": true,
+      "check": false,
+      "seconds": 0.007,
+      "ai_read": 0,
+      "ai_wrote": 0,
+      "mWh_est": 0.02,
+      "skill": "6592f671",
+      "notes": [],
+      "answer": "Done (saved skill, no AI).\nwrote 95 characters to proposals/acme.md"
+    },
+    {
+      "id": "T6",
+      "category": "document",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "seconds": 573.017,
+      "ai_read": 1292,
+      "ai_wrote": 1224,
+      "mWh_est": 3979.28,
+      "skill": null,
+      "notes": [
+        "reflex tool error: no such file: docs/meeting_report.md"
+      ],
+      "answer": "stopped: too many steps"
+    },
+    {
+      "id": "T8",
+      "category": "coding",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "seconds": 70.502,
+      "ai_read": 199,
+      "ai_wrote": 191,
+      "mWh_est": 489.6,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain"
+      ],
+      "answer": "The slugify function has been successfully written to code/textutils.py."
+    },
+    {
+      "id": "T9a",
+      "category": "reply",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "seconds": 214.566,
+      "ai_read": 596,
+      "ai_wrote": 396,
+      "mWh_est": 1490.04,
+      "skill": null,
+      "notes": [
+        "reflex result not accepted -> thinking brain"
+      ],
+      "answer": "stopped: too many steps"
+    },
+    {
+      "id": "T9b",
+      "category": "reply",
+      "gate": "brain",
+      "ok": false,
+      "check": false,
+      "seconds": 243.565,
+      "ai_read": 622,
+      "ai_wrote": 546,
+      "mWh_est": 1691.42,
+      "skill": null,
+      "notes": [
+        "reflex result not accepted -> thinking brain"
+      ],
+      "answer": "stopped: too many steps"
+    },
+    {
+      "id": "T10a",
+      "category": "routine",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 71.305,
+      "ai_read": 269,
+      "ai_wrote": 178,
+      "mWh_est": 495.17,
+      "skill": "189308b8",
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "new saved skill 189308b8: 'open my morning tabs: Gmail, WhatsApp Web, LinkedIn and Slack'"
+      ],
+      "answer": "All morning tabs are opened: Gmail, WhatsApp Web, LinkedIn, and Slack."
+    },
+    {
+      "id": "T10b",
+      "category": "routine",
+      "gate": "crystal",
+      "ok": true,
+      "check": true,
+      "seconds": 0.002,
+      "ai_read": 0,
+      "ai_wrote": 0,
+      "mWh_est": 0.0,
+      "skill": "189308b8",
+      "notes": [],
+      "answer": "Done (saved skill, no AI).\nopened https://mail.google.com/ (dry run)\nopened https://web.whatsapp.com/ (dry run)\nopened https://www.linkedin.com/ (dry run)\nopened https://slack.com/ (dry run)"
+    },
+    {
+      "id": "T7",
+      "category": "CRM (the owner's CRM)",
+      "gate": "not tested",
+      "ok": null,
+      "check": null,
+      "notes": [
+        "waiting for how the owner's CRM can be reached"
+      ]
+    }
+  ]
+}

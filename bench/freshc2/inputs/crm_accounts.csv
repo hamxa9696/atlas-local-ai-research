@@ -1,0 +1,6 @@
+company,contact,email,country,currency,stage,plan,seats,customer_since,trial_end
+Kestrel Surveying Pty Ltd,Tom Reyes,tom.reyes@kestrelsurveying.example,AU,AUD,trial,Pro,9,,2026-12-18
+Dijkstra Bikes,Bram Dijkstra,bram@dijkstrabikes.example,NL,EUR,customer,Business,6,2025-09-15,
+Osei Retail Ltd,Adaeze Osei,adaeze@oseiretail.example,GB,GBP,customer,Business,20,2026-03-01,
+Harbourview Dental,Priya Nair,priya.nair@harbourviewdental.example,AU,AUD,customer,Pro,4,2026-05-04,
+Fjordline Travel Ltd,Callum Reid,callum@fjordlinetravel.example,GB,GBP,lead,,,,

@@ -1,0 +1,8 @@
+CRMAPP ORDER FORM   Ref OF-2026-117
+Customer:   Linden & Voss GmbH, Kastanienallee 14, 10435 Berlin, Germany
+Contact:    Matthias Voss (Managing Director), m.voss@lindenvoss.example
+Plan:       Pro, 14 seats
+Price:      EUR 27.00 per seat per month, excluding VAT, billed monthly
+Start date: 04.01.2027 (subscription and go-live)
+Signed:     03.12.2026
+Included:   Contact import from CSV (up to 5,000 contacts), 2 training sessions of 90 minutes each

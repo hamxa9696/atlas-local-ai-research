@@ -1,0 +1,164 @@
+[
+ {
+  "k": 8,
+  "task": "code",
+  "rep": 0,
+  "write_tps": 2.6,
+  "read_tps": 1.74,
+  "words": 66,
+  "answer": "```python\ndef normalize_phone(raw, default_country='US'):\n    if not raw:\n        return None\n    cleaned = ''.join(c for c in raw if c.isdigit())\n    if len(cleaned) == 10:\n        return f'+1{cleaned}'\n    return None\n```"
+ },
+ {
+  "k": 8,
+  "task": "code",
+  "rep": 1,
+  "write_tps": 3.4,
+  "read_tps": 2.73,
+  "words": 66,
+  "answer": "```python\ndef normalize_phone(raw, default_country='US'):\n    if not raw:\n        return None\n    cleaned = ''.join(c for c in raw if c.isdigit())\n    if len(cleaned) == 10:\n        return f'+1{cleaned}'\n    return None\n```"
+ },
+ {
+  "k": 8,
+  "task": "writing",
+  "rep": 0,
+  "write_tps": 3.15,
+  "read_tps": 2.2,
+  "words": 57,
+  "answer": "Breaking news: Cedarline just slashed onboarding time from **14 days to 5 days** with our brand-new, streamlined checklist! Faster integration, happier employees, and quicker results. Ready to join the future of onboarding? #CedarlineWins"
+ },
+ {
+  "k": 8,
+  "task": "writing",
+  "rep": 1,
+  "write_tps": 5.02,
+  "read_tps": 4.12,
+  "words": 50,
+  "answer": "Breaking news: Cedarline just slashed onboarding time from 14 days to 5 days with our brand-new checklist! Faster integration, smoother experience, and quicker results. Ready to scale smarter? #OnboardingRevolution"
+ },
+ {
+  "k": 8,
+  "task": "json",
+  "rep": 0,
+  "write_tps": 2.57,
+  "read_tps": 3.31,
+  "words": 51,
+  "answer": "{\n  \"name\": \"Sara Khan\",\n  \"company\": \"Maple & Ash\",\n  \"email\": \"sara@mapleash.co\",\n  \"deal_value\": 12500\n}"
+ },
+ {
+  "k": 8,
+  "task": "json",
+  "rep": 1,
+  "write_tps": 4.98,
+  "read_tps": 4.21,
+  "words": 51,
+  "answer": "{\n  \"name\": \"Sara Khan\",\n  \"company\": \"Maple & Ash\",\n  \"email\": \"sara@mapleash.co\",\n  \"deal_value\": 12500\n}"
+ },
+ {
+  "k": 6,
+  "task": "code",
+  "rep": 0,
+  "write_tps": 3.41,
+  "read_tps": 2.69,
+  "words": 64,
+  "answer": "```python\ndef normalize_phone(raw, default_country='US'):\n    if not raw:\n        return None\n    digits = ''.join(c for c in raw if c.isdigit())\n    if len(digits) == 10:\n        return f\"+1{digits}\"\n    return None\n```"
+ },
+ {
+  "k": 6,
+  "task": "code",
+  "rep": 1,
+  "write_tps": 6.98,
+  "read_tps": 4.74,
+  "words": 64,
+  "answer": "```python\ndef normalize_phone(raw, default_country='US'):\n    if not raw:\n        return None\n    digits = ''.join(c for c in raw if c.isdigit())\n    if len(digits) == 10:\n        return f\"+1{digits}\"\n    return None\n```"
+ },
+ {
+  "k": 6,
+  "task": "writing",
+  "rep": 0,
+  "write_tps": 4.34,
+  "read_tps": 2.74,
+  "words": 52,
+  "answer": "Breaking news: Cedarline just slashed onboarding time from 14 days to 5 days with our brand-new, streamlined checklist. Faster integration, same high standards. Ready to onboard smarter, not harder. #CedarlineUpdates"
+ },
+ {
+  "k": 6,
+  "task": "writing",
+  "rep": 1,
+  "write_tps": 6.51,
+  "read_tps": 6.5,
+  "words": 49,
+  "answer": "Breaking news: Cedarline just slashed onboarding time from 14 days to 5 days with our brand-new, streamlined checklist. Faster integration, same high standards. Ready to onboard smarter. #CedarlineWins"
+ },
+ {
+  "k": 6,
+  "task": "json",
+  "rep": 0,
+  "write_tps": 4.78,
+  "read_tps": 4.3,
+  "words": 51,
+  "answer": "{\n  \"name\": \"Sara Khan\",\n  \"company\": \"Maple & Ash\",\n  \"email\": \"sara@mapleash.co\",\n  \"deal_value\": 12500\n}"
+ },
+ {
+  "k": 6,
+  "task": "json",
+  "rep": 1,
+  "write_tps": 6.75,
+  "read_tps": 6.17,
+  "words": 51,
+  "answer": "{\n  \"name\": \"Sara Khan\",\n  \"company\": \"Maple & Ash\",\n  \"email\": \"sara@mapleash.co\",\n  \"deal_value\": 12500\n}"
+ },
+ {
+  "k": 4,
+  "task": "code",
+  "rep": 0,
+  "write_tps": 5.84,
+  "read_tps": 3.27,
+  "words": 94,
+  "answer": "```python\ndef normalize_phone(raw, default_country='US'):\n    import re\n\n    if not raw:\n        return None\n\n    # Remove all non-digit characters\n    cleaned = re.sub(r'\\D+', '', raw)\n\n    # Check if the number is 10 digits (US number)\n    if len(cleaned) == 10:\n        return f\"+1{cleaned}\"\n    else:\n        return None\n```"
+ },
+ {
+  "k": 4,
+  "task": "code",
+  "rep": 1,
+  "write_tps": 6.63,
+  "read_tps": 5.18,
+  "words": 142,
+  "answer": "```python\ndef normalize_phone(raw, default_country='US'):\n    import re\n\n    if not raw:\n        return None\n\n    # Remove all non-digit characters\n    cleaned = re.sub(r'\\D', '', raw)\n\n    # Check if the number is 10 digits long (US number without country code)\n    if len(cleaned) == 10:\n        return f\"+1{cleaned}\"\n    # Check if the number is 11 digits long (with country code +1)\n    elif len(cleaned) == 11:\n        return f\"+{cleaned}\"\n    # Handle other cases\n    else:\n        return None\n```"
+ },
+ {
+  "k": 4,
+  "task": "writing",
+  "rep": 0,
+  "write_tps": 6.16,
+  "read_tps": 4.8,
+  "words": 46,
+  "answer": "Accelerate your onboarding journey with Cedarline's 14-day onboarding made instant\u2014now 5 days with our new checklist. Streamline, simplify, succeed. #OnboardingOvershoot"
+ },
+ {
+  "k": 4,
+  "task": "writing",
+  "rep": 1,
+  "write_tps": 7.06,
+  "read_tps": 7.8,
+  "words": 220,
+  "answer": "Okay, I need to write a 90-word LinkedIn post for Cedarline announcing that they've cut their onboarding time from 14 to 5 days using a new checklist. The user wants exact numbers and one hashtag.\n\nFirst, start with a strong headline. Maybe \"Big News!\" to grab attention. Then state the key fact: reducing onboarding time from 14 to 5 days. Mention the new checklist as the reason. Use a positive emoji like \ud83d\ude80. \n\nNext, include the exact numbers: 14 days to 5 days. Maybe use a bullet point or just state it clearly. Since it's a LinkedIn post, keep it professional but energetic. End with a call to action, like \"Ready to experience the future of onboarding?\" and add the hashtag. Check the word count. Let me count: \"Big news, team! \ud83d\ude80 Cedarline is thrilled to announce our onboarding process is now 14 days shorter\u2014thanks to our new checklist! We\u2019ve streamlined the process to ensure faster, smoother onboarding in"
+ },
+ {
+  "k": 4,
+  "task": "json",
+  "rep": 0,
+  "write_tps": 4.82,
+  "read_tps": 6.1,
+  "words": 51,
+  "answer": "{\n  \"name\": \"Sara Khan\",\n  \"company\": \"Maple & Ash\",\n  \"email\": \"sara@mapleash.co\",\n  \"deal_value\": 12500\n}"
+ },
+ {
+  "k": 4,
+  "task": "json",
+  "rep": 1,
+  "write_tps": 7.86,
+  "read_tps": 6.13,
+  "words": 51,
+  "answer": "{\n  \"name\": \"Sara Khan\",\n  \"company\": \"Maple & Ash\",\n  \"email\": \"sara@mapleash.co\",\n  \"deal_value\": 12500\n}"
+ }
+]

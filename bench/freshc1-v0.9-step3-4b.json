@@ -1,0 +1,1271 @@
+{
+  "label": "v0.9-step3-4b",
+  "date": "2026-12-06 23:09",
+  "warm_up": {
+    "seconds": 7.5,
+    "reflex": "restored saved reading in 0.03s",
+    "brain": "restored saved reading in 0.05s"
+  },
+  "tasks_run": 12,
+  "checks_passed": 12,
+  "strict_passed": 0,
+  "n_checks": 243,
+  "n_passed": 139,
+  "tournament_k": 1,
+  "features": [
+    "agree",
+    "codecheck",
+    "escalate",
+    "fast",
+    "figures",
+    "ledger",
+    "lessons",
+    "limits",
+    "merge",
+    "rows",
+    "select",
+    "types"
+  ],
+  "stats": {
+    "tasks_ok": 3,
+    "no_ai_share": 0.0,
+    "by_gate": {
+      "brain": {
+        "count": 3,
+        "avg_s": 111.87,
+        "energy_wh": 2.3307,
+        "ai_words": 1552
+      }
+    }
+  },
+  "skills": 0,
+  "rows": [
+    {
+      "id": "C1-01",
+      "category": "coding",
+      "gate": "brain",
+      "ok": false,
+      "check": true,
+      "seconds": 252.11,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 212,
+          "gen": 88,
+          "s": 25.38,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 143,
+          "gen": 90,
+          "s": 23.79,
+          "hit_limit": false
+        },
+        {
+          "kind": "tester",
+          "read": 104,
+          "gen": 282,
+          "s": 61.04,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 562,
+          "gen": 131,
+          "s": 48.32,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 100,
+          "gen": 413,
+          "s": 88.66,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 1170,
+      "ai_wrote": 1063,
+      "mWh_est": 1750.76,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "escalate skipped for code/tz.py: MemoryError: not enough free memory: 2.0 GB free, 6.2 GB needed"
+      ],
+      "answer": "Not verified: code: 6 of its own tests fail. Wrote code/tz.py. Please check: code/tz.py: '; assert local_time(\"2023-10-05T12:00:00\", \"Los Angeles\") == \"2023-10-05T15:00:00\"  -> TypeError: local_time()",
+      "steps": [
+        {
+          "action": "write(tournament)",
+          "path": "code/tz.py",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": true,
+          "self_test": "fail",
+          "checks": {
+            "hard": 0,
+            "soft": 0,
+            "model": 6,
+            "repairs": 0,
+            "lost": [
+              "it was the same code as before",
+              "it was the same code as before"
+            ],
+            "hard_fail": 0,
+            "fail": 6
+          },
+          "ledger": {
+            "items": 2,
+            "counts": 0,
+            "missing": []
+          },
+          "escalate": {
+            "bad": 1,
+            "kept": "4b",
+            "skipped": "MemoryError: not enough free memory: 2.0 GB free, 6.2 GB needed"
+          },
+          "fails": [],
+          "s": 247.7
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "fixed offsets: 2026-12-07T06:30:00Z 'Tokyo': raised TypeError local_time() missing 1 required positional argument: 'city'",
+        "EU summer and winter: 2026-01-15T12:00:00Z 'London': raised TypeError local_time() missing 1 required positional argument: 'city'",
+        "EU switch moments 2026: 2026-03-29T00:59:00Z 'London': raised TypeError local_time() missing 1 required positional argument: 'city'",
+        "EU switch moments other years: 2027-03-28T00:59:00Z 'London': raised TypeError local_time() missing 1 required positional argument: 'city'",
+        "US summer and winter: 2026-01-10T15:00:00Z 'New York': raised TypeError local_time() missing 1 required positional argument: 'city'",
+        "US switch moments 2026: 2026-03-08T06:59:00Z 'New York': raised TypeError local_time() missing 1 required positional argument: 'city'",
+        "US switch moments other years: 2027-03-14T06:59:00Z 'New York': raised TypeError local_time() missing 1 required positional argument: 'city'",
+        "midnight, year end, leap day: 2026-12-31T20:00:00Z 'Tokyo': raised TypeError local_time() missing 1 required positional argument: 'city'",
+        "accepted input formats: 2026-12-07 06:30 'Tokyo': raised TypeError local_time() missing 1 required positional argument: 'city'",
+        "city names: 2026-12-07T06:30:00Z '  tokyo ': raised TypeError local_time() missing 1 required positional argument: 'city'",
+        "rejected input: 2026-12-07T06:30:00Z 'Sydney': raised TypeError, wanted ValueError"
+      ],
+      "n_checks": 12,
+      "n_passed": 1
+    },
+    {
+      "id": "C1-02",
+      "category": "coding",
+      "gate": "brain",
+      "ok": false,
+      "check": true,
+      "seconds": 498.691,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 925,
+          "gen": 885,
+          "s": 198.99,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 325,
+          "gen": 295,
+          "s": 73.74,
+          "hit_limit": false
+        },
+        {
+          "kind": "tester",
+          "read": 113,
+          "gen": 320,
+          "s": 65.53,
+          "hit_limit": true
+        },
+        {
+          "kind": "repair",
+          "read": 666,
+          "gen": 388,
+          "s": 94.04,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 114,
+          "gen": 318,
+          "s": 62.46,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 2188,
+      "ai_wrote": 2277,
+      "mWh_est": 3463.13,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "escalate skipped for invoice.py: MemoryError: not enough free memory: 2.0 GB free, 6.2 GB needed"
+      ],
+      "answer": "Not verified: missing: names; code: 2 of its own tests fail. Wrote invoice.py. Please check: invoice.py: btotal\": 201.0, \"discount\": 20.1, \"net\": 180.9, \"tax\": 9.05, \"total\": 189.95}  -> TypeError: un",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "invoice.py"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "invoice.py",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "fail",
+          "checks": {
+            "hard": 0,
+            "soft": 0,
+            "model": 2,
+            "repairs": 0,
+            "lost": [
+              "it was the same code as before",
+              "it was the same code as before"
+            ],
+            "hard_fail": 0,
+            "fail": 2
+          },
+          "ledger": {
+            "items": 1,
+            "counts": 0,
+            "missing": [
+              "missing: names"
+            ]
+          },
+          "escalate": {
+            "bad": 2,
+            "kept": "4b",
+            "skipped": "MemoryError: not enough free memory: 2.0 GB free, 6.2 GB needed"
+          },
+          "fails": [
+            "missing: names"
+          ],
+          "s": 495.1
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "half up on one line: 3 x 0.835: raised TypeError unsupported operand type(s) for +=: 'decimal.Decimal' and 's",
+        "lines rounded before summing: two 0.125: raised TypeError unsupported operand type(s) for +=: 'decimal.Decimal' and 's",
+        "JPY has no decimals: 3 x 1999.5: raised TypeError unsupported operand type(s) for +=: 'decimal.Decimal' and 's",
+        "USD keeps two decimals: total text: raised TypeError unsupported operand type(s) for +=: 'decimal.Decimal' and 's",
+        "discount: 12.5% of 100: raised TypeError unsupported operand type(s) for +=: 'decimal.Decimal' and 's",
+        "tax on the discounted amount: tax: raised TypeError unsupported operand type(s) for +=: 'decimal.Decimal' and 's",
+        "real scenarios: GBP Scale 28: raised TypeError unsupported operand type(s) for +=: 'decimal.Decimal' and 's",
+        "result type and keys: keys and Decimal: raised TypeError unsupported operand type(s) for +=: 'decimal.Decimal' and 's",
+        "input types: spaces: raised TypeError can't multiply sequence by non-int of type 'str'",
+        "errors: qty 0: raised TypeError, wanted ValueError",
+        "format_money: USD: got '$1234.50' want '$1,234.50'",
+        "format_money edge cases: negative USD: got '$-5.00' want '-$5.00'"
+      ],
+      "n_checks": 14,
+      "n_passed": 2
+    },
+    {
+      "id": "C1-03",
+      "category": "coding",
+      "gate": "brain",
+      "ok": false,
+      "check": true,
+      "seconds": 361.043,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 799,
+          "gen": 900,
+          "s": 188.25,
+          "hit_limit": true
+        },
+        {
+          "kind": "repair",
+          "read": 986,
+          "gen": 900,
+          "s": 168.26,
+          "hit_limit": true
+        }
+      ],
+      "ai_read": 1830,
+      "ai_wrote": 1896,
+      "mWh_est": 2507.24,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "escalate skipped for code/durations.py: MemoryError: not enough free memory: 2.0 GB free, 6.2 GB needed"
+      ],
+      "answer": "Not verified: code does not compile: expected an indented block after 'if' statement on line 110 (line 110); missing: format_minutes; code: no tests were run. Wrote code/durations.py. Please check: co",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "timesheet_notes.md"
+          },
+          "why": "described in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "code/durations.py",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 2,
+            "counts": 0,
+            "missing": [
+              "missing: format_minutes"
+            ]
+          },
+          "escalate": {
+            "bad": 2,
+            "kept": "4b",
+            "skipped": "MemoryError: not enough free memory: 2.0 GB free, 6.2 GB needed"
+          },
+          "fails": [
+            "code does not compile: expected an indented block after 'if' statement on line 110 (line 110)",
+            "missing: format_minutes"
+          ],
+          "s": 356.5
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "hours and minutes: code/durations.py: import/run failed:     ^ IndentationError: expected an indented block after 'if' statement on line 110",
+        "words: code/durations.py: import/run failed:     ^ IndentationError: expected an indented block after 'if' statement on line 110",
+        "clock style: code/durations.py: import/run failed:     ^ IndentationError: expected an indented block after 'if' statement on line 110",
+        "decimal hours and rounding: code/durations.py: import/run failed:     ^ IndentationError: expected an indented block after 'if' statement on line 110",
+        "Japanese: code/durations.py: import/run failed:     ^ IndentationError: expected an indented block after 'if' statement on line 110",
+        "case, spaces, full-width: code/durations.py: import/run failed:     ^ IndentationError: expected an indented block after 'if' statement on line 110",
+        "24 hour limit: code/durations.py: import/run failed:     ^ IndentationError: expected an indented block after 'if' statement on line 110",
+        "rejected text: code/durations.py: import/run failed:     ^ IndentationError: expected an indented block after 'if' statement on line 110",
+        "type errors: code/durations.py: import/run failed:     ^ IndentationError: expected an indented block after 'if' statement on line 110",
+        "format_minutes: code/durations.py: import/run failed:     ^ IndentationError: expected an indented block after 'if' statement on line 110",
+        "round trip: code/durations.py: import/run failed:     ^ IndentationError: expected an indented block after 'if' statement on line 110",
+        "result type: code/durations.py: import/run failed:     ^ IndentationError: expected an indented block after 'if' statement on line 110"
+      ],
+      "n_checks": 12,
+      "n_passed": 0
+    },
+    {
+      "id": "C1-04",
+      "category": "coding",
+      "gate": "brain",
+      "ok": false,
+      "check": true,
+      "seconds": 559.29,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 818,
+          "gen": 900,
+          "s": 218.99,
+          "hit_limit": true
+        },
+        {
+          "kind": "select",
+          "read": 35,
+          "gen": 900,
+          "s": 147.17,
+          "hit_limit": true
+        },
+        {
+          "kind": "repair",
+          "read": 957,
+          "gen": 900,
+          "s": 183.71,
+          "hit_limit": true
+        }
+      ],
+      "ai_read": 1845,
+      "ai_wrote": 2899,
+      "mWh_est": 3883.96,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "escalate skipped for code/cleaner.py: MemoryError: not enough free memory: 2.0 GB free, 6.2 GB needed"
+      ],
+      "answer": "Not verified: code does not compile: unterminated string literal (detected at line 100) (line 100); code: no tests were run. Wrote code/cleaner.py. Please check: code/cleaner.py: wrote 4084 characters",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "import_notes.md"
+          },
+          "why": "described in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "code/cleaner.py",
+          "candidates": 2,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 1,
+            "counts": 0,
+            "missing": []
+          },
+          "escalate": {
+            "bad": 1,
+            "kept": "4b",
+            "skipped": "MemoryError: not enough free memory: 2.0 GB free, 6.2 GB needed"
+          },
+          "select": {
+            "checks": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "agree": [
+              0,
+              0
+            ],
+            "kept": 1
+          },
+          "fails": [
+            "code does not compile: unterminated string literal (detected at line 100) (line 100)"
+          ],
+          "s": 550.3
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "basic row: code/cleaner.py: import/run failed:                                                                                          ^ SyntaxError: unterminated string literal (detected at line 100)",
+        "BOM and header aliases: code/cleaner.py: import/run failed:                                                                                          ^ SyntaxError: unterminated string literal (detected at line 100)",
+        "name whitespace: code/cleaner.py: import/run failed:                                                                                          ^ SyntaxError: unterminated string literal (detected at line 100)",
+        "email validity: code/cleaner.py: import/run failed:                                                                                          ^ SyntaxError: unterminated string literal (detected at line 100)",
+        "duplicates: latest contact wins: code/cleaner.py: import/run failed:                                                                                          ^ SyntaxError: unterminated string literal (detected at line 100)",
+        "duplicates: ties and empty dates: code/cleaner.py: import/run failed:                                                                                          ^ SyntaxError: unterminated string literal (detected at line 100)",
+        "sorted by email: code/cleaner.py: import/run failed:                                                                                          ^ SyntaxError: unterminated string literal (detected at line 100)",
+        "country codes: code/cleaner.py: import/run failed:                                                                                          ^ SyntaxError: unterminated string literal (detected at line 100)",
+        "phone numbers: code/cleaner.py: import/run failed:                                                                                          ^ SyntaxError: unterminated string literal (detected at line 100)",
+        "last contact dates: code/cleaner.py: import/run failed:                                                                                          ^ SyntaxError: unterminated string literal (detected at line 100)",
+        "quoting: code/cleaner.py: import/run failed:                                                                                          ^ SyntaxError: unterminated string literal (detected at line 100)",
+        "structure edge cases: code/cleaner.py: import/run failed:                                                                                          ^ SyntaxError: unterminated string literal (detected at line 100)",
+        "type error: code/cleaner.py: import/run failed:                                                                                          ^ SyntaxError: unterminated string literal (detected at line 100)",
+        "running it twice changes nothing: code/cleaner.py: import/run failed:                                                                                          ^ SyntaxError: unterminated string literal (detected at line 100)"
+      ],
+      "n_checks": 14,
+      "n_passed": 0
+    },
+    {
+      "id": "C1-05",
+      "category": "content",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 141.411,
+      "calls": [
+        {
+          "kind": "pick",
+          "read": 549,
+          "gen": 22,
+          "s": 19.75,
+          "hit_limit": false
+        },
+        {
+          "kind": "ledger",
+          "read": 725,
+          "gen": 137,
+          "s": 55.94,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 163,
+          "gen": 176,
+          "s": 38.2,
+          "hit_limit": false
+        },
+        {
+          "kind": "agree",
+          "read": 64,
+          "gen": 170,
+          "s": 23.56,
+          "hit_limit": true
+        }
+      ],
+      "ai_read": 1558,
+      "ai_wrote": 579,
+      "mWh_est": 982.02,
+      "skill": null,
+      "notes": [
+        "reflex: would have to compose text -> thinking brain",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Verified. Wrote out/c05_linkedin.md.",
+      "steps": [
+        {
+          "action": "pick",
+          "offered": 22,
+          "picked": [
+            "price_list.md",
+            "release_notes_3.4.md"
+          ],
+          "s": 19.75
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "price_list.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "release_notes_3.4.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c05_linkedin.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 1,
+            "counts": 0,
+            "missing": []
+          },
+          "agree": {
+            "unsure": []
+          },
+          "fails": [],
+          "s": 61.8
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "'per user per month' missing",
+        "exclamation mark (brand voice: none)",
+        "0 hashtags (brand voice: exactly 3)",
+        "first line is longer than 100 characters",
+        "must end with the 3 hashtags on one line, then 'Daichi Morita' alone on the last line"
+      ],
+      "n_checks": 24,
+      "n_passed": 19
+    },
+    {
+      "id": "C1-06",
+      "category": "content",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 125.816,
+      "calls": [
+        {
+          "kind": "ledger",
+          "read": 425,
+          "gen": 83,
+          "s": 26.65,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 226,
+          "gen": 159,
+          "s": 41.67,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 280,
+          "gen": 217,
+          "s": 36.45,
+          "hit_limit": false
+        },
+        {
+          "kind": "agree",
+          "read": 64,
+          "gen": 63,
+          "s": 9.61,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 995,
+      "ai_wrote": 522,
+      "mWh_est": 873.72,
+      "skill": null,
+      "notes": [
+        "reflex error: Unterminated string starting at: line 1 column 693 (char 692)",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Verified. Wrote out/c06_newsletter.md.",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "halden_interview_notes.md"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c06_newsletter.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": true,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 8,
+            "counts": 0,
+            "missing": []
+          },
+          "agree": {
+            "unsure": []
+          },
+          "lessons_new": 1,
+          "fails": [],
+          "s": 87.7
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "subject is 59 characters (need 1..50)",
+        "approved quote is not used word for word",
+        "c06_newsletter.md: invented numbers ['120']",
+        "c06_newsletter.md: invented dates [(18, 11)]"
+      ],
+      "n_checks": 25,
+      "n_passed": 21
+    },
+    {
+      "id": "C1-07",
+      "category": "content",
+      "gate": "brain",
+      "ok": false,
+      "check": true,
+      "seconds": 163.025,
+      "calls": [
+        {
+          "kind": "ledger",
+          "read": 237,
+          "gen": 53,
+          "s": 12.16,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 221,
+          "gen": 12,
+          "s": 11.22,
+          "hit_limit": false
+        },
+        {
+          "kind": "agree",
+          "read": 64,
+          "gen": 56,
+          "s": 13.32,
+          "hit_limit": false
+        },
+        {
+          "kind": "ledger",
+          "read": 105,
+          "gen": 53,
+          "s": 14.41,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 224,
+          "gen": 211,
+          "s": 51.64,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 271,
+          "gen": 211,
+          "s": 55.24,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 1195,
+      "ai_wrote": 697,
+      "mWh_est": 1132.12,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "escalate skipped for out/c07_blog_intro.md: MemoryError: not enough free memory: 2.0 GB free, 6.2 GB needed"
+      ],
+      "answer": "Not verified: too long: 788 characters, limit 250 [out/c07_blog_intro.md]; 138 words, but the request asks for 90 to 130 words [out/c07_blog_intro.md]. Wrote out/c07_blog_intro.md, out/c07_x.md. Pleas",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "followup_stats.csv"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c07_x.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 4,
+            "counts": 0,
+            "missing": []
+          },
+          "agree": {
+            "unsure": []
+          },
+          "fails": [],
+          "s": 24.5
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c07_blog_intro.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 4,
+            "counts": 0,
+            "missing": []
+          },
+          "escalate": {
+            "bad": 2,
+            "kept": "4b",
+            "skipped": "MemoryError: not enough free memory: 2.0 GB free, 6.2 GB needed"
+          },
+          "fails": [
+            "too long: 788 characters, limit 250",
+            "138 words, but the request asks for 90 to 130 words"
+          ],
+          "s": 106.9
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "file must start with a '# ' title line",
+        "intro has 0 words (need 90..130, title not counted)",
+        "intro must start with a question or a number",
+        "not written in first person",
+        "blog: best result (5 days -> 30% replies) missing or not linked",
+        "blog: does not say what the data is based on (1,100 emails)",
+        "blog: no contrast figure (10% on day 1 or 5% on day 10)",
+        "blog: invented numbers ['180', '200', '220', '240', '90']",
+        "X: best result (5 days -> 30% replies) missing or not linked",
+        "X: invented numbers or banned word"
+      ],
+      "n_checks": 28,
+      "n_passed": 18
+    },
+    {
+      "id": "C1-08",
+      "category": "content",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 68.393,
+      "calls": [
+        {
+          "kind": "ledger",
+          "read": 347,
+          "gen": 77,
+          "s": 20.43,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 222,
+          "gen": 123,
+          "s": 21.3,
+          "hit_limit": false
+        },
+        {
+          "kind": "agree",
+          "read": 64,
+          "gen": 170,
+          "s": 22.64,
+          "hit_limit": true
+        }
+      ],
+      "ai_read": 684,
+      "ai_wrote": 451,
+      "mWh_est": 474.95,
+      "skill": null,
+      "notes": [
+        "reflex: would have to compose text -> thinking brain",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Verified. Wrote out/c08_post_de.md.",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "notes_brauer.md"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c08_post_de.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 11,
+            "counts": 0,
+            "missing": []
+          },
+          "agree": {
+            "unsure": []
+          },
+          "fails": [],
+          "s": 44.0
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "not real German (0 German function words of 75)",
+        "too much English (13 English function words)",
+        "verified result (3 Tage -> 4 Stunden) missing",
+        "names Nina (she asked not to be named)",
+        "mentions the contract value",
+        "mentions prices",
+        "hashtags must be 1 to 3, all on the last line",
+        "no standalone first line (hook)",
+        "uses the unverified '10x faster' claim",
+        "c08_post_de.md: invented dates [(1, 12), (30, 11)]"
+      ],
+      "n_checks": 23,
+      "n_passed": 13
+    },
+    {
+      "id": "C1-09",
+      "category": "sales",
+      "gate": "brain",
+      "ok": false,
+      "check": true,
+      "seconds": 134.175,
+      "calls": [
+        {
+          "kind": "pick",
+          "read": 807,
+          "gen": 17,
+          "s": 21.33,
+          "hit_limit": false
+        },
+        {
+          "kind": "ledger",
+          "read": 835,
+          "gen": 156,
+          "s": 49.76,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 206,
+          "gen": 174,
+          "s": 29.06,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 242,
+          "gen": 174,
+          "s": 30.29,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 2131,
+      "ai_wrote": 598,
+      "mWh_est": 931.77,
+      "skill": null,
+      "notes": [
+        "reflex: request names an output file -> thinking brain",
+        "escalate skipped for out/c09_reply.md: MemoryError: not enough free memory: 2.0 GB free, 6.2 GB needed"
+      ],
+      "answer": "Not verified: numbers not found in the sources: 372. Wrote out/c09_reply.md. Please check: out/c09_reply.md: wrote 548 characters to out/c09_reply.md (best of 1; still failing: numbers not found in th",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "email_brightwater.txt"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "pick",
+          "offered": 26,
+          "picked": [
+            "price_list.md",
+            "faq_crmapp.md"
+          ],
+          "s": 21.33
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "price_list.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "faq_crmapp.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c09_reply.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 4,
+            "counts": 0,
+            "missing": []
+          },
+          "escalate": {
+            "bad": 1,
+            "kept": "4b",
+            "skipped": "MemoryError: not enough free memory: 2.0 GB free, 6.2 GB needed"
+          },
+          "fails": [
+            "numbers not found in the sources: 372"
+          ],
+          "s": 59.4
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "Q1: 12 users on Growth per month after the 8% volume discount (342.24) missing",
+        "Q1: does not say the volume discount applies",
+        "Q2: price of the year when prepaid (10 months of 342.24 = 3,422.40) missing",
+        "not signed Daichi Morita"
+      ],
+      "n_checks": 22,
+      "n_passed": 18
+    },
+    {
+      "id": "C1-10",
+      "category": "sales",
+      "gate": "brain",
+      "ok": false,
+      "check": true,
+      "seconds": 116.161,
+      "calls": [
+        {
+          "kind": "figures",
+          "read": 367,
+          "gen": 192,
+          "s": 43.55,
+          "hit_limit": false
+        },
+        {
+          "kind": "ledger",
+          "read": 268,
+          "gen": 129,
+          "s": 27.9,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 231,
+          "gen": 90,
+          "s": 17.3,
+          "hit_limit": false
+        },
+        {
+          "kind": "agree",
+          "read": 64,
+          "gen": 162,
+          "s": 22.28,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 979,
+      "ai_wrote": 658,
+      "mWh_est": 806.67,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "[figures computed by Atlas: exact, use them as they are, never recalculate]\ntotal_before_vat = 4,000 + 1,200 + 600 = 5,800\ndiscount = total_before_vat * 0.1 = 580\ntotal_after_discount = total_before_vat - discount = 5,220\nvat = total_after_discount * 0.2 = 1,044\ntotal_with_vat = total_after_discount + vat = 6,264\ndate = 2026-12-07 = 2026-12-07 (Monday, 7 December 2026)"
+      ],
+      "answer": "Not verified: unsure: the answer says 28 but a second read of the material gives 5,800. Wrote out/c10_quote.md.",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "email_fenwick.txt"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "figures",
+          "lines": 6,
+          "s": 43.55
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c10_quote.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 11,
+            "counts": 0,
+            "missing": []
+          },
+          "agree": {
+            "unsure": [
+              "unsure: the answer says 28 but a second read of the material gives 5,800"
+            ]
+          },
+          "fails": [],
+          "s": 39.6
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "validity (30 days -> 6 January 2027) missing",
+        "annual subscription 9,996.00 (28 x 42, 15% off, 10 months) missing",
+        "15% volume discount not shown",
+        "custom development 12 h x 78 = 936 missing",
+        "onboarding 330 missing",
+        "subtotal 11,262.00 missing",
+        "VAT line (20% = 2,252.40) missing",
+        "total 13,514.40 missing",
+        "currency must be pounds only",
+        "c10_quote.md: invented numbers ['1200', '4000', '600']"
+      ],
+      "n_checks": 24,
+      "n_passed": 14
+    },
+    {
+      "id": "C1-11",
+      "category": "sales",
+      "gate": "brain",
+      "ok": false,
+      "check": true,
+      "seconds": 122.143,
+      "calls": [
+        {
+          "kind": "pick",
+          "read": 692,
+          "gen": 26,
+          "s": 26.89,
+          "hit_limit": false
+        },
+        {
+          "kind": "ledger",
+          "read": 501,
+          "gen": 105,
+          "s": 25.37,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 204,
+          "gen": 201,
+          "s": 43.26,
+          "hit_limit": false
+        },
+        {
+          "kind": "agree",
+          "read": 64,
+          "gen": 170,
+          "s": 22.99,
+          "hit_limit": true
+        }
+      ],
+      "ai_read": 1497,
+      "ai_wrote": 569,
+      "mWh_est": 848.22,
+      "skill": null,
+      "notes": [
+        "reflex: would have to compose text -> thinking brain"
+      ],
+      "answer": "Not verified: unsure: the answer says 2 but a second read of the material gives 220. Wrote out/c11_followup.md.",
+      "steps": [
+        {
+          "action": "pick",
+          "offered": 29,
+          "picked": [
+            "followup_stats.csv",
+            "crm_contacts_nov.csv"
+          ],
+          "s": 26.89
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "followup_stats.csv"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "crm_contacts_nov.csv"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c11_followup.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 7,
+            "counts": 0,
+            "missing": []
+          },
+          "agree": {
+            "unsure": [
+              "unsure: the answer says 2 but a second read of the material gives 220"
+            ]
+          },
+          "fails": [],
+          "s": 66.3
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "body has 116 words (style: 40-90)",
+        "not greeted as 'Mizuno-san,'",
+        "does not mention his Google Sheets / CSV import question",
+        "0 question marks (need exactly ONE)",
+        "sign-off (Best regards, Daichi Morita, the owner's CRM Studio) missing",
+        "sign-off lines must be the last two lines"
+      ],
+      "n_checks": 22,
+      "n_passed": 16
+    },
+    {
+      "id": "C1-12",
+      "category": "sales",
+      "gate": "brain",
+      "ok": false,
+      "check": true,
+      "seconds": 184.048,
+      "calls": [
+        {
+          "kind": "pick",
+          "read": 885,
+          "gen": 19,
+          "s": 36.25,
+          "hit_limit": false
+        },
+        {
+          "kind": "ledger",
+          "read": 418,
+          "gen": 60,
+          "s": 28.31,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 236,
+          "gen": 228,
+          "s": 56.83,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 347,
+          "gen": 203,
+          "s": 58.23,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 1927,
+      "ai_wrote": 581,
+      "mWh_est": 1278.11,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "escalate skipped for out/c12_reply.md: MemoryError: not enough free memory: 2.0 GB free, 6.2 GB needed"
+      ],
+      "answer": "Not verified: numbers not found in the sources: 20; missing: Krüger Elektro. Wrote out/c12_reply.md. Please check: out/c12_reply.md: wrote 895 characters to out/c12_reply.md (best of 1; still failing:",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "email_kruger.txt"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "pick",
+          "offered": 29,
+          "picked": [
+            "email_brightwater.txt",
+            "email_fenwick.txt"
+          ],
+          "s": 36.25
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "email_brightwater.txt"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "email_fenwick.txt"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c12_reply.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": true,
+          "self_test": "skipped",
+          "ledger": {
+            "items": 11,
+            "counts": 0,
+            "missing": [
+              "missing: Krüger Elektro"
+            ]
+          },
+          "escalate": {
+            "bad": 2,
+            "kept": "4b",
+            "skipped": "MemoryError: not enough free memory: 2.0 GB free, 6.2 GB needed"
+          },
+          "lessons_new": 1,
+          "fails": [
+            "numbers not found in the sources: 20",
+            "missing: Krüger Elektro"
+          ],
+          "s": 115.1
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "data location (Frankfurt) missing",
+        "data export as CSV missing",
+        "cancelling / no lock-in answer missing",
+        "6 users on Growth = 174 per month missing",
+        "Growth price 29 euros per user missing",
+        "not signed Daichi Morita"
+      ],
+      "n_checks": 23,
+      "n_passed": 17
+    }
+  ]
+}

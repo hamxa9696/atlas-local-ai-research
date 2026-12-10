@@ -1,0 +1,17 @@
+From: Tomoe Hoshino <tomoe@hoshino-bakery.example>
+To: ren@crmapp.example
+Subject: Questions about the owner's CRM
+Date: 3 Dec 2026
+
+Hello Nakagawa-san,
+
+Thank you for the demo last week. My team of 4 keeps our wholesale customers (about 600 rows) in one shared Excel file. Before we decide I have a few questions:
+
+1. Can we move our Excel data into the owner's CRM, or do we have to retype everything?
+2. If we take the Standard plan for the 4 of us, what will it cost per month?
+3. Where is our customers' data stored? Some of our wholesale clients ask me about this.
+4. Is there a free trial, and how long is it?
+
+Best regards,
+Tomoe Hoshino
+Hoshino Bakery

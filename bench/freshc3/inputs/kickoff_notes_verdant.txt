@@ -1,0 +1,22 @@
+Verdant Energy kickoff - my notes (Dario)
+
+Call: Thu 10 Dec 2026, 16:00 London / 08:00 Pacific, Zoom https://zoom.example/j/90417722
+They only have 50 minutes in total.
+
+Attendees
+- Verdant: Imani Clarke (VP Operations), Rob Castellano (IT), Joss Whitfield (finance - joins ONLY for the budget item)
+- Us: Dario Vance, Sunita Rao (lead developer)
+
+Topics (my time guess, who leads)
+- Intro and goals of the project: 5 min (Dario)
+- Walk through the scope document v2: 15 min (Sunita) - they must confirm the scope here
+- Data migration from their old spreadsheets: 10 min (Rob and Sunita)
+- Budget and payment schedule: 8 min (Dario, Joss must be there)
+- Timeline and first milestone, a demo on 22 Jan 2027: 7 min (Dario)
+- Next steps and owners: 5 min (Dario)
+
+PARKED, do NOT put on this agenda: reporting dashboards (phase 2), invoice format, office visit
+
+Before the call
+- Scope document v2 was sent on 3 Dec.
+- Rob sends a sample of the spreadsheet data by Tue 8 Dec.

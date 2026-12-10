@@ -1,0 +1,5 @@
+invoice,client,contact,amount_yen,issued,due,status
+INV-2026-027,Ishikawa Ceramics,Hana Ishikawa,45000,2026-10-01,2026-10-31,paid
+INV-2026-029,Tanaka Foods,Mitsuru Tanaka,120000,2026-10-20,2026-11-20,paid
+INV-2026-031,Yamamoto Design,Rie Yamamoto,88000,2026-10-30,2026-11-30,unpaid
+INV-2026-033,Sato Bakery,Emi Sato,30000,2026-11-25,2026-12-25,sent

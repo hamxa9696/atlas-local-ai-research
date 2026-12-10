@@ -1,0 +1,13 @@
+From: Bram Dijkstra <bram@dijkstrabikes.example>
+To: Elena Marsh <elena@tidewater.example>
+Date: 3 Dec 2026
+Subject: Booking sync add-on - quote please
+
+Hi Elena,
+
+Thanks for the call. As discussed, we need the owner's CRM to pull the workshop bookings from our booking system into the customer records, so the receptionist can see upcoming repairs on the contact page.
+
+We need it working before the bike season starts on 8 February, so it has to be finished by Friday 5 February 2027 at the latest. Please send a quote in euros including VAT.
+
+Bram
+Dijkstra Bikes, Utrecht

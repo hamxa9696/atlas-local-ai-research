@@ -1,0 +1,9 @@
+id,company,contact,email,stage,demo_date,trial_ends,plan_interest,users,last_contact,note
+C-101,Hoshino Bakery,Tomoe Hoshino,tomoe@hoshino-bakery.example,negotiating,2026-11-30,2026-12-30,Standard,4,2026-12-03,Asked about Excel import and where data is stored. Likes short emails.
+C-102,Kimura Dental Clinic,Sachiko Kimura,info@kimura-dental.example,quoted,2026-11-27,2026-12-27,Standard,6,2026-12-04,Wants the old patient records imported and a training session.
+C-103,Aizawa Physio Clinic,Haruka Aizawa,haruka@aizawa-physio.example,trial,2026-11-20,2026-12-20,Team,5,2026-12-02,See meeting notes. Call booked for Monday.
+C-104,Sakura Florist,Mika Sakurai,mika@sakura-florist.example,trial,2026-11-26,2026-12-15,Standard,2,2026-11-26,"Asked if LINE reminders can tell customers their flowers are ready for pickup. Worried that setup will take too long. INTERNAL: tight budget, never mention price pressure."
+C-105,Sakura Stationery,Daiki Sakamoto,daiki@sakura-stationery.example,new lead,,,Light,1,2026-11-14,Met at the Osaka small-business fair. Wants a catalogue of features.
+C-106,Yamabe Printing,Ryota Yamabe,ryota@yamabe-printing.example,customer,2026-08-25,2026-09-24,Standard,5,2026-12-01,Happy customer. Approved the case study.
+C-107,Nishida Pottery,Aya Nishida,aya@nishida-pottery.example,customer,2026-09-30,2026-10-30,Standard,3,2026-11-18,Case study still in draft.
+C-108,Fujita Cycles,Kenji Fujita,kenji@fujita-cycles.example,customer,2026-10-10,2026-11-09,Standard,3,2026-11-21,Asked about the LINE reminders.

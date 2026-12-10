@@ -1,0 +1,194 @@
+[
+ {
+  "case": 1,
+  "B2": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 17.56,
+   "read_tok": 45,
+   "write_tok": 69
+  },
+  "B3": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 12.76,
+   "read_tok": 45,
+   "write_tok": 47
+  }
+ },
+ {
+  "case": 2,
+  "B2": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 16.26,
+   "read_tok": 55,
+   "write_tok": 64
+  },
+  "B3": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 12.1,
+   "read_tok": 55,
+   "write_tok": 42
+  }
+ },
+ {
+  "case": 3,
+  "B2": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 17.29,
+   "read_tok": 46,
+   "write_tok": 70
+  },
+  "B3": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 12.89,
+   "read_tok": 46,
+   "write_tok": 46
+  }
+ },
+ {
+  "case": 4,
+  "B2": {
+   "ok": false,
+   "wrong": [
+    "Source"
+   ],
+   "invented": [],
+   "seconds": 14.67,
+   "read_tok": 47,
+   "write_tok": 57
+  },
+  "B3": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 11.3,
+   "read_tok": 47,
+   "write_tok": 38
+  }
+ },
+ {
+  "case": 5,
+  "B2": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 18.3,
+   "read_tok": 43,
+   "write_tok": 76
+  },
+  "B3": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 13.9,
+   "read_tok": 43,
+   "write_tok": 52
+  }
+ },
+ {
+  "case": 6,
+  "B2": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 17.68,
+   "read_tok": 44,
+   "write_tok": 72
+  },
+  "B3": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 13.4,
+   "read_tok": 44,
+   "write_tok": 48
+  }
+ },
+ {
+  "case": 7,
+  "B2": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 15.3,
+   "read_tok": 55,
+   "write_tok": 59
+  },
+  "B3": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 11.39,
+   "read_tok": 55,
+   "write_tok": 38
+  }
+ },
+ {
+  "case": 8,
+  "B2": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 16.38,
+   "read_tok": 41,
+   "write_tok": 66
+  },
+  "B3": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 11.98,
+   "read_tok": 41,
+   "write_tok": 42
+  }
+ },
+ {
+  "case": 9,
+  "B2": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 15.68,
+   "read_tok": 48,
+   "write_tok": 62
+  },
+  "B3": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 1069.61,
+   "read_tok": 48,
+   "write_tok": 45
+  }
+ },
+ {
+  "case": 10,
+  "B2": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 11.27,
+   "read_tok": 44,
+   "write_tok": 70
+  },
+  "B3": {
+   "ok": true,
+   "wrong": [],
+   "invented": [],
+   "seconds": 7.77,
+   "read_tok": 44,
+   "write_tok": 46
+  }
+ }
+]

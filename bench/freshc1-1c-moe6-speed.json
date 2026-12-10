@@ -1,0 +1,938 @@
+{
+  "label": "1c-moe6-speed",
+  "date": "2026-12-09 13:53",
+  "warm_up": {
+    "seconds": 52.8,
+    "reflex": "restored saved reading in 0.09s",
+    "brain": "prefix read in 48.4s and saved to the cache"
+  },
+  "tasks_run": 12,
+  "checks_passed": 12,
+  "strict_passed": 0,
+  "n_checks": 243,
+  "n_passed": 144,
+  "tournament_k": 1,
+  "features": [
+    "cache",
+    "fast",
+    "merge"
+  ],
+  "stats": {
+    "tasks_ok": 12,
+    "no_ai_share": 0.0,
+    "by_gate": {
+      "brain": {
+        "count": 12,
+        "avg_s": 394.25,
+        "energy_wh": 32.8543,
+        "ai_words": 10265
+      }
+    }
+  },
+  "skills": 0,
+  "rows": [
+    {
+      "id": "C1-01",
+      "category": "coding",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 184.746,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 64,
+          "gen": 171,
+          "s": 73.58,
+          "hit_limit": false
+        },
+        {
+          "kind": "tester",
+          "read": 324,
+          "gen": 300,
+          "s": 99.13,
+          "hit_limit": true
+        }
+      ],
+      "ai_read": 437,
+      "ai_wrote": 577,
+      "mWh_est": 1282.96,
+      "skill": null,
+      "notes": [
+        "reflex: would have to compose text -> thinking brain",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote code/tz.py. Please check: code/tz.py: note for the owner: 1 of Atlas's own tests still disagree (they may be wrong tests): the code crashed when loaded: ModuleNotFoundError: No module named 'pyt",
+      "steps": [
+        {
+          "action": "write(tournament)",
+          "path": "code/tz.py",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "fail",
+          "fails": [],
+          "s": 173.3
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "fixed offsets: code/tz.py: import/run failed:     import pytz ModuleNotFoundError: No module named 'pytz'",
+        "EU summer and winter: code/tz.py: import/run failed:     import pytz ModuleNotFoundError: No module named 'pytz'",
+        "EU switch moments 2026: code/tz.py: import/run failed:     import pytz ModuleNotFoundError: No module named 'pytz'",
+        "EU switch moments other years: code/tz.py: import/run failed:     import pytz ModuleNotFoundError: No module named 'pytz'",
+        "US summer and winter: code/tz.py: import/run failed:     import pytz ModuleNotFoundError: No module named 'pytz'",
+        "US switch moments 2026: code/tz.py: import/run failed:     import pytz ModuleNotFoundError: No module named 'pytz'",
+        "US switch moments other years: code/tz.py: import/run failed:     import pytz ModuleNotFoundError: No module named 'pytz'",
+        "midnight, year end, leap day: code/tz.py: import/run failed:     import pytz ModuleNotFoundError: No module named 'pytz'",
+        "accepted input formats: code/tz.py: import/run failed:     import pytz ModuleNotFoundError: No module named 'pytz'",
+        "city names: code/tz.py: import/run failed:     import pytz ModuleNotFoundError: No module named 'pytz'",
+        "rejected input: code/tz.py: import/run failed:     import pytz ModuleNotFoundError: No module named 'pytz'",
+        "type errors: code/tz.py: import/run failed:     import pytz ModuleNotFoundError: No module named 'pytz'"
+      ],
+      "n_checks": 12,
+      "n_passed": 0
+    },
+    {
+      "id": "C1-02",
+      "category": "coding",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 1389.314,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 93,
+          "gen": 1176,
+          "s": 342.16999999999996,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 1567,
+          "gen": 1263,
+          "s": 712.46,
+          "hit_limit": false
+        },
+        {
+          "kind": "tester",
+          "read": 1419,
+          "gen": 300,
+          "s": 240.05,
+          "hit_limit": true
+        }
+      ],
+      "ai_read": 3124,
+      "ai_wrote": 2804,
+      "mWh_est": 9648.01,
+      "skill": null,
+      "notes": [
+        "reflex: would have to compose text -> thinking brain",
+        "prefix read in 85.43s and saved to the cache",
+        "invoice.py: cut off at the limit, continued (476 more tokens)",
+        "invoice.py: cut off at the limit, continued (563 more tokens)",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote invoice.py. Please check: invoice.py: imal('100'), 'discount': Decimal('0'), 'net': Decimal('100'), 'tax': Decimal('0'), 'total': Decimal('100')}  -> NameError: name 'invoice_total' is not defin",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "invoice.py"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "invoice.py",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": true,
+          "self_test": "fail",
+          "fails": [],
+          "s": 1295.7
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "half up on one line: 3 x 0.835: raised AttributeError module 'invoice' has no attribute 'invoice_total'",
+        "lines rounded before summing: two 0.125: raised AttributeError module 'invoice' has no attribute 'invoice_total'",
+        "JPY has no decimals: 3 x 1999.5: raised AttributeError module 'invoice' has no attribute 'invoice_total'",
+        "USD keeps two decimals: total text: raised AttributeError module 'invoice' has no attribute 'invoice_total'",
+        "discount: 12.5% of 100: raised AttributeError module 'invoice' has no attribute 'invoice_total'",
+        "tax on the discounted amount: tax: raised AttributeError module 'invoice' has no attribute 'invoice_total'",
+        "real scenarios: GBP Scale 28: raised AttributeError module 'invoice' has no attribute 'invoice_total'",
+        "result type and keys: keys and Decimal: raised AttributeError module 'invoice' has no attribute 'invoice_total'",
+        "empty invoice: USD: raised AttributeError module 'invoice' has no attribute 'invoice_total'",
+        "input types: int qty and price: raised AttributeError module 'invoice' has no attribute 'invoice_total'",
+        "errors: CHF: raised AttributeError, wanted ValueError",
+        "format_money: USD: raised AttributeError module 'invoice' has no attribute 'format_money'",
+        "format_money edge cases: negative USD: raised AttributeError module 'invoice' has no attribute 'format_money'"
+      ],
+      "n_checks": 14,
+      "n_passed": 1
+    },
+    {
+      "id": "C1-03",
+      "category": "coding",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 476.759,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 64,
+          "gen": 826,
+          "s": 254.38,
+          "hit_limit": false
+        },
+        {
+          "kind": "tester",
+          "read": 978,
+          "gen": 116,
+          "s": 134.84,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 1087,
+      "ai_wrote": 1016,
+      "mWh_est": 3310.83,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "prefix read in 77.95s and saved to the cache",
+        "code/durations.py: cut off at the limit, continued (126 more tokens)",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote code/durations.py. Please check: code/durations.py:  (they may be wrong tests): assert parse_duration(\"123\") == 123  (got 0); assert parse_duration(\"\")  # Expected to raise ValueError  -> ValueE",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "timesheet_notes.md"
+          },
+          "why": "described in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "code/durations.py",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "fail",
+          "fails": [],
+          "s": 389.8
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "words: '45 min': raised ValueError Contains invalid characters",
+        "decimal hours and rounding: '1,5h': got 300 want 90",
+        "Japanese: '1時間30分': raised ValueError Contains invalid characters",
+        "case, spaces, full-width: '\\t2 HRS\\n': raised ValueError Contains invalid characters",
+        "24 hour limit: '24.1h': no error (got 1446)",
+        "rejected text: '90': no error (got 0)",
+        "type errors: fm bool: no error (got '1m')"
+      ],
+      "n_checks": 12,
+      "n_passed": 5
+    },
+    {
+      "id": "C1-04",
+      "category": "coding",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 1258.557,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 55,
+          "gen": 1400,
+          "s": 462.02,
+          "hit_limit": true
+        },
+        {
+          "kind": "repair",
+          "read": 1450,
+          "gen": 1400,
+          "s": 701.06,
+          "hit_limit": true
+        }
+      ],
+      "ai_read": 1540,
+      "ai_wrote": 2932,
+      "mWh_est": 8739.98,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "prefix read in 82.64s and saved to the cache",
+        "code/cleaner.py: cut off at the limit, continued (700 more tokens)",
+        "code/cleaner.py: cut off at the limit, continued (700 more tokens)",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote code/cleaner.py. Please check: code/cleaner.py: wrote 6103 characters to code/cleaner.py (best of 1; still failing: code does not compile: unterminated string literal (detected at line 201) (lin",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "import_notes.md"
+          },
+          "why": "described in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "code/cleaner.py",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [
+            "code does not compile: unterminated string literal (detected at line 201) (line 201)"
+          ],
+          "s": 1163.9
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "basic row: code/cleaner.py: import/run failed:                 ^ SyntaxError: unterminated string literal (detected at line 201)",
+        "BOM and header aliases: code/cleaner.py: import/run failed:                 ^ SyntaxError: unterminated string literal (detected at line 201)",
+        "name whitespace: code/cleaner.py: import/run failed:                 ^ SyntaxError: unterminated string literal (detected at line 201)",
+        "email validity: code/cleaner.py: import/run failed:                 ^ SyntaxError: unterminated string literal (detected at line 201)",
+        "duplicates: latest contact wins: code/cleaner.py: import/run failed:                 ^ SyntaxError: unterminated string literal (detected at line 201)",
+        "duplicates: ties and empty dates: code/cleaner.py: import/run failed:                 ^ SyntaxError: unterminated string literal (detected at line 201)",
+        "sorted by email: code/cleaner.py: import/run failed:                 ^ SyntaxError: unterminated string literal (detected at line 201)",
+        "country codes: code/cleaner.py: import/run failed:                 ^ SyntaxError: unterminated string literal (detected at line 201)",
+        "phone numbers: code/cleaner.py: import/run failed:                 ^ SyntaxError: unterminated string literal (detected at line 201)",
+        "last contact dates: code/cleaner.py: import/run failed:                 ^ SyntaxError: unterminated string literal (detected at line 201)",
+        "quoting: code/cleaner.py: import/run failed:                 ^ SyntaxError: unterminated string literal (detected at line 201)",
+        "structure edge cases: code/cleaner.py: import/run failed:                 ^ SyntaxError: unterminated string literal (detected at line 201)",
+        "type error: code/cleaner.py: import/run failed:                 ^ SyntaxError: unterminated string literal (detected at line 201)",
+        "running it twice changes nothing: code/cleaner.py: import/run failed:                 ^ SyntaxError: unterminated string literal (detected at line 201)"
+      ],
+      "n_checks": 14,
+      "n_passed": 0
+    },
+    {
+      "id": "C1-05",
+      "category": "content",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 150.305,
+      "calls": [
+        {
+          "kind": "pick",
+          "read": 551,
+          "gen": 19,
+          "s": 53.94,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 99,
+          "gen": 127,
+          "s": 37.44,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 707,
+      "ai_wrote": 243,
+      "mWh_est": 1043.78,
+      "skill": null,
+      "notes": [
+        "reflex: would have to compose text -> thinking brain",
+        "prefix read in 48.58s and saved to the cache",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote out/c05_linkedin.md.",
+      "steps": [
+        {
+          "action": "pick",
+          "offered": 22,
+          "picked": [
+            "price_list.md",
+            "release_notes_3.4.md"
+          ],
+          "s": 53.94
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "price_list.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "release_notes_3.4.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c05_linkedin.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 37.5
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "length 421 not in 450..1100",
+        "'per user per month' missing",
+        "emoji (brand voice: none)",
+        "exclamation mark (brand voice: none)",
+        "7 hashtags (brand voice: exactly 3)",
+        "first line is longer than 100 characters",
+        "must end with the 3 hashtags on one line, then 'Daichi Morita' alone on the last line"
+      ],
+      "n_checks": 24,
+      "n_passed": 17
+    },
+    {
+      "id": "C1-06",
+      "category": "content",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 95.148,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 97,
+          "gen": 172,
+          "s": 58.44,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 97,
+      "ai_wrote": 172,
+      "mWh_est": 660.75,
+      "skill": null,
+      "notes": [
+        "reflex error: Expecting ',' delimiter: line 1 column 978 (char 977)",
+        "prefix read in 21.33s and saved to the cache",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote out/c06_newsletter.md.",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "halden_interview_notes.md"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c06_newsletter.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 58.5
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "subject is 62 characters (need 1..50)",
+        "body has 113 words (need 120..180)",
+        "approved quote is not used word for word",
+        "uses a rough unverified claim"
+      ],
+      "n_checks": 25,
+      "n_passed": 21
+    },
+    {
+      "id": "C1-07",
+      "category": "content",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 155.055,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 138,
+          "gen": 77,
+          "s": 34.1,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 83,
+          "gen": 148,
+          "s": 50.87,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 215,
+          "gen": 148,
+          "s": 50.82,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 509,
+      "ai_wrote": 496,
+      "mWh_est": 1076.77,
+      "skill": null,
+      "notes": [
+        "reflex: would have to compose text -> thinking brain",
+        "prefix read in 8.73s and saved to the cache",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote out/c07_blog_intro.md, out/c07_x.md. Please check: out/c07_blog_intro.md: wrote 584 characters to out/c07_blog_intro.md (best of 1; still failing: numbers not found in the sources: 72)",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "followup_stats.csv"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c07_x.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 34.1
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c07_blog_intro.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [
+            "numbers not found in the sources: 72"
+          ],
+          "s": 101.9
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "file must start with a '# ' title line",
+        "intro has 0 words (need 90..130, title not counted)",
+        "intro must start with a question or a number",
+        "not written in first person",
+        "blog: best result (5 days -> 30% replies) missing or not linked",
+        "blog: does not say what the data is based on (1,100 emails)",
+        "blog: no contrast figure (10% on day 1 or 5% on day 10)",
+        "blog: invented numbers ['200', '220', '240', '72']",
+        "X post length 311 not in 30..250",
+        "X: best result (5 days -> 30% replies) missing or not linked",
+        "X: more than 2 hashtags or an emoji",
+        "X: invented numbers or banned word"
+      ],
+      "n_checks": 28,
+      "n_passed": 16
+    },
+    {
+      "id": "C1-08",
+      "category": "content",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 138.968,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 92,
+          "gen": 145,
+          "s": 48.97,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 215,
+          "gen": 143,
+          "s": 59.84,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 358,
+      "ai_wrote": 360,
+      "mWh_est": 965.06,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "prefix read in 20.05s and saved to the cache",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote out/c08_post_de.md.",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "notes_brauer.md"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c08_post_de.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": true,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 109.0
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "the owner's CRM missing",
+        "hashtags must be 1 to 3, all on the last line",
+        "no standalone first line (hook)"
+      ],
+      "n_checks": 23,
+      "n_passed": 20
+    },
+    {
+      "id": "C1-09",
+      "category": "sales",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 316.064,
+      "calls": [
+        {
+          "kind": "pick",
+          "read": 682,
+          "gen": 25,
+          "s": 85.18,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 81,
+          "gen": 172,
+          "s": 61.88,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 247,
+          "gen": 172,
+          "s": 79.5,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 1051,
+      "ai_wrote": 446,
+      "mWh_est": 2194.89,
+      "skill": null,
+      "notes": [
+        "reflex: request names an output file -> thinking brain",
+        "prefix read in 78.48s and saved to the cache",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote out/c09_reply.md. Please check: out/c09_reply.md: wrote 582 characters to out/c09_reply.md (best of 1; still failing: numbers not found in the sources: 372, 4464)",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "email_brightwater.txt"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "pick",
+          "offered": 21,
+          "picked": [
+            "price_list.md",
+            "faq_crmapp.md"
+          ],
+          "s": 85.18
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "price_list.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "faq_crmapp.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c09_reply.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [
+            "numbers not found in the sources: 372, 4464"
+          ],
+          "s": 141.6
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "Q1: 12 users on Growth per month after the 8% volume discount (342.24) missing",
+        "Q2: price of the year when prepaid (10 months of 342.24 = 3,422.40) missing",
+        "Q5: invoice payment is possible for the annual prepay only (sentence missing)",
+        "not signed Daichi Morita",
+        "c09_reply.md: invented numbers ['4464']"
+      ],
+      "n_checks": 22,
+      "n_passed": 17
+    },
+    {
+      "id": "C1-10",
+      "category": "sales",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 197.899,
+      "calls": [
+        {
+          "kind": "write",
+          "read": 89,
+          "gen": 280,
+          "s": 74.97,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 366,
+          "gen": 273,
+          "s": 95.85,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 504,
+      "ai_wrote": 633,
+      "mWh_est": 1374.3,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "prefix read in 18.23s and saved to the cache",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote out/c10_quote.md. Please check: out/c10_quote.md: wrote 781 characters to out/c10_quote.md (best of 1; still failing: numbers not found in the sources: 17, 20, 30, 300, 3000)",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "email_fenwick.txt"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c10_quote.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [
+            "numbers not found in the sources: 17, 20, 30, 300, 3000"
+          ],
+          "s": 171.0
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "validity (30 days -> 6 January 2027) missing",
+        "annual subscription 9,996.00 (28 x 42, 15% off, 10 months) missing",
+        "15% volume discount not shown",
+        "custom development 12 h x 78 = 936 missing",
+        "onboarding 330 missing",
+        "subtotal 11,262.00 missing",
+        "VAT line (20% = 2,252.40) missing",
+        "total 13,514.40 missing",
+        "c10_quote.md: invented numbers ['17', '300', '3000', '3834', '426', '4260', '4600.8', '766.8', '960']",
+        "c10_quote.md: invented dates [(9, 12)]"
+      ],
+      "n_checks": 24,
+      "n_passed": 14
+    },
+    {
+      "id": "C1-11",
+      "category": "sales",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 137.791,
+      "calls": [
+        {
+          "kind": "pick",
+          "read": 529,
+          "gen": 19,
+          "s": 54.61,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 77,
+          "gen": 62,
+          "s": 29.47,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 642,
+      "ai_wrote": 147,
+      "mWh_est": 956.88,
+      "skill": null,
+      "notes": [
+        "reflex: not a simple task -> thinking brain",
+        "prefix read in 45.93s and saved to the cache",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote out/c11_followup.md.",
+      "steps": [
+        {
+          "action": "pick",
+          "offered": 22,
+          "picked": [
+            "crm_contacts_nov.csv",
+            "crm_dump_nov.csv"
+          ],
+          "s": 54.61
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "crm_contacts_nov.csv"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "crm_dump_nov.csv"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c11_followup.md",
+          "candidates": 1,
+          "passed": 1,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [],
+          "s": 29.5
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "not greeted as 'Mizuno-san,'",
+        "does not mention his Google Sheets / CSV import question",
+        "trial end date (15 December) missing",
+        "0 question marks (need exactly ONE)",
+        "sign-off (Best regards, Daichi Morita, the owner's CRM Studio) missing",
+        "sign-off lines must be the last two lines"
+      ],
+      "n_checks": 22,
+      "n_passed": 16
+    },
+    {
+      "id": "C1-12",
+      "category": "sales",
+      "gate": "brain",
+      "ok": true,
+      "check": true,
+      "seconds": 230.416,
+      "calls": [
+        {
+          "kind": "pick",
+          "read": 697,
+          "gen": 9,
+          "s": 68.45,
+          "hit_limit": false
+        },
+        {
+          "kind": "write",
+          "read": 115,
+          "gen": 177,
+          "s": 50.56,
+          "hit_limit": false
+        },
+        {
+          "kind": "repair",
+          "read": 252,
+          "gen": 177,
+          "s": 68.26,
+          "hit_limit": false
+        }
+      ],
+      "ai_read": 1105,
+      "ai_wrote": 439,
+      "mWh_est": 1600.11,
+      "skill": null,
+      "notes": [
+        "reflex: would have to compose text -> thinking brain",
+        "prefix read in 35.66s and saved to the cache",
+        "not saved as a skill: step value for 'content' contains text not from the request (the AI composed it: it can only be saved as a half-crystal, which needs the writer hook)"
+      ],
+      "answer": "Wrote out/c12_reply.md. Please check: out/c12_reply.md: wrote 726 characters to out/c12_reply.md (best of 1; still failing: numbers not found in the sources: 174, 2088)",
+      "steps": [
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "email_kruger.txt"
+          },
+          "why": "named in the request"
+        },
+        {
+          "action": "pick",
+          "offered": 21,
+          "picked": [
+            "price_list.md"
+          ],
+          "s": 68.45
+        },
+        {
+          "action": "read_file(plan)",
+          "args": {
+            "path": "price_list.md"
+          },
+          "why": "picked"
+        },
+        {
+          "action": "write(tournament)",
+          "path": "out/c12_reply.md",
+          "candidates": 1,
+          "passed": 0,
+          "repaired": false,
+          "self_test": "skipped",
+          "fails": [
+            "numbers not found in the sources: 174, 2088"
+          ],
+          "s": 119.0
+        }
+      ],
+      "strict": false,
+      "strict_why": [
+        "c12_reply.md: placeholder left",
+        "data location (Frankfurt) missing",
+        "data export as CSV missing",
+        "Growth price 29 euros per user missing",
+        "not signed Daichi Morita",
+        "c12_reply.md: invented numbers ['2088']"
+      ],
+      "n_checks": 23,
+      "n_passed": 17
+    }
+  ]
+}

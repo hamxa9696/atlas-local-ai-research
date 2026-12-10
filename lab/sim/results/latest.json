@@ -1,0 +1,725 @@
+{
+ "date": "2026-12-08 19:57",
+ "fit": {
+  "4b": {
+   "read_s_per_tok": 0.02423670624400476,
+   "gen_s_per_tok": 0.1387438350762543,
+   "fixed_s": 1.3857205758009972,
+   "calls": 68,
+   "read_tok_per_s": 41.25973182710675,
+   "gen_tok_per_s": 7.207527451222572,
+   "abs_err_share": 0.08648354042097775
+  },
+  "8b": {
+   "read_s_per_tok": 0.06713877211013232,
+   "gen_s_per_tok": 0.2830076092930951,
+   "fixed_s": 0.9061397704212907,
+   "calls": 57,
+   "read_tok_per_s": 14.89452321766671,
+   "gen_tok_per_s": 3.533473896683662,
+   "abs_err_share": 0.0953272013654148
+  }
+ },
+ "baseline": {
+  "brain": "4b",
+  "techs": [],
+  "fix_k": {
+   "missing": 0.0,
+   "invented": 0.0,
+   "form": 0.0,
+   "code": 0.0,
+   "data": 0.0
+  },
+  "right": 0.25,
+  "false_ok": 0.75,
+  "flagged": 0.0,
+  "useful": 0.25,
+  "ram_gb": 0.8,
+  "vram_gb": 3.2,
+  "fits": true,
+  "pairs": [],
+  "min_per_task": 2.023756944444445,
+  "week_min_per_task": 1.6797182638888892,
+  "noai": 0.17,
+  "build_days": 0
+ },
+ "evidence_used": [],
+ "shortlist": [
+  {
+   "brain": "4b",
+   "techs": [
+    "agree_check",
+    "certificate",
+    "code_select",
+    "drafting",
+    "escalate_8b",
+    "fact_ledger",
+    "lessons",
+    "owner_10s_fix",
+    "pgo_routing",
+    "records_by_code",
+    "skeleton",
+    "typed_steps"
+   ],
+   "right": [
+    0.5830146303552975,
+    0.6638781763169911,
+    0.74368794517896
+   ],
+   "false_ok": [
+    0.10198975970078207,
+    0.1490395429251112,
+    0.2057734715695112
+   ],
+   "min_per_task": [
+    2.8377667886789184,
+    3.4663108431633955,
+    4.198063886278755
+   ],
+   "useful": [
+    0.7407130178329436,
+    0.8047954777235384,
+    0.8614336742681732
+   ],
+   "win_share": 0.155,
+   "ram_gb": 6.0
+  },
+  {
+   "brain": "4b",
+   "techs": [
+    "agree_check",
+    "certificate",
+    "code_select",
+    "drafting",
+    "escalate_8b",
+    "fact_ledger",
+    "lessons",
+    "owner_10s_fix",
+    "prompt_compile",
+    "records_by_code",
+    "typed_steps"
+   ],
+   "right": [
+    0.5699955017139602,
+    0.6505152048265704,
+    0.7291352951317949
+   ],
+   "false_ok": [
+    0.09715701348305646,
+    0.14486135210370368,
+    0.20092220184292695
+   ],
+   "min_per_task": [
+    3.064541502979428,
+    3.6784133483902823,
+    4.381453906115888
+   ],
+   "useful": [
+    0.7412401516737225,
+    0.8042969069974678,
+    0.8616332656166903
+   ],
+   "win_share": 0.091,
+   "ram_gb": 6.0
+  },
+  {
+   "brain": "4b",
+   "techs": [
+    "agree_check",
+    "certificate",
+    "code_select",
+    "copy_decode",
+    "drafting",
+    "escalate_8b",
+    "fact_ledger",
+    "lessons",
+    "owner_10s_fix",
+    "pgo_routing",
+    "records_by_code",
+    "typed_steps"
+   ],
+   "right": [
+    0.5627786609229782,
+    0.6462142098241045,
+    0.7258074284825932
+   ],
+   "false_ok": [
+    0.09657194053429614,
+    0.14459715187310773,
+    0.2014517991937795
+   ],
+   "min_per_task": [
+    2.766934481496512,
+    3.3300890187801917,
+    3.98621350748978
+   ],
+   "useful": [
+    0.7391621982366768,
+    0.8033099134337709,
+    0.8618549488618014
+   ],
+   "win_share": 0.1395,
+   "ram_gb": 6.0
+  },
+  {
+   "brain": "4b",
+   "techs": [
+    "agree_check",
+    "certificate",
+    "code_select",
+    "drafting",
+    "escalate_8b",
+    "fact_ledger",
+    "lessons",
+    "owner_10s_fix",
+    "pgo_routing",
+    "records_by_code",
+    "typed_steps"
+   ],
+   "right": [
+    0.5627786609229782,
+    0.6462142098241045,
+    0.7258074284825932
+   ],
+   "false_ok": [
+    0.09657194053429614,
+    0.14459715187310773,
+    0.2014517991937795
+   ],
+   "min_per_task": [
+    3.0814130841870204,
+    3.6998132975615965,
+    4.408073821781823
+   ],
+   "useful": [
+    0.7391621982366768,
+    0.8033099134337709,
+    0.8618549488618014
+   ],
+   "win_share": 0.0,
+   "ram_gb": 6.0
+  },
+  {
+   "brain": "4b",
+   "techs": [
+    "agree_check",
+    "certificate",
+    "code_select",
+    "drafting",
+    "escalate_8b",
+    "fact_ledger",
+    "owner_10s_fix",
+    "pgo_routing",
+    "prompt_compile",
+    "records_by_code",
+    "typed_steps"
+   ],
+   "right": [
+    0.5585611543171042,
+    0.6410388550462117,
+    0.720858855326091
+   ],
+   "false_ok": [
+    0.09638836347881348,
+    0.1440409294599905,
+    0.2011879803744784
+   ],
+   "min_per_task": [
+    3.0912202501814914,
+    3.7145850208523945,
+    4.416426643849289
+   ],
+   "useful": [
+    0.7377817614514566,
+    0.8024442430939535,
+    0.8609514935783517
+   ],
+   "win_share": 0.016,
+   "ram_gb": 6.0
+  },
+  {
+   "brain": "4b",
+   "techs": [
+    "agree_check",
+    "certificate",
+    "code_select",
+    "drafting",
+    "escalate_8b",
+    "fact_ledger",
+    "lessons",
+    "overnight_study",
+    "owner_10s_fix",
+    "records_by_code",
+    "typed_steps"
+   ],
+   "right": [
+    0.5530220620523277,
+    0.6368037179678373,
+    0.7193558456721361
+   ],
+   "false_ok": [
+    0.09544047134304806,
+    0.14426885086981578,
+    0.20157545260729381
+   ],
+   "min_per_task": [
+    2.936157017289181,
+    3.5546930755448938,
+    4.233035824215221
+   ],
+   "useful": [
+    0.7366625967383613,
+    0.801637040592353,
+    0.8610386524882302
+   ],
+   "win_share": 0.003,
+   "ram_gb": 6.0
+  },
+  {
+   "brain": "4b",
+   "techs": [
+    "agree_check",
+    "certificate",
+    "code_select",
+    "copy_decode",
+    "drafting",
+    "escalate_8b",
+    "fact_ledger",
+    "lessons",
+    "owner_10s_fix",
+    "records_by_code",
+    "skeleton",
+    "typed_steps"
+   ],
+   "right": [
+    0.5688310854476694,
+    0.6504815599299734,
+    0.7334911432616376
+   ],
+   "false_ok": [
+    0.10059278306277132,
+    0.14915325163916784,
+    0.2070838316339474
+   ],
+   "min_per_task": [
+    2.5815576201745345,
+    3.1436930133319074,
+    3.78192816784163
+   ],
+   "useful": [
+    0.7368175667678912,
+    0.8016940757839577,
+    0.8600068378857525
+   ],
+   "win_share": 0.275,
+   "ram_gb": 6.0
+  },
+  {
+   "brain": "4b",
+   "techs": [
+    "agree_check",
+    "certificate",
+    "code_select",
+    "drafting",
+    "escalate_8b",
+    "fact_ledger",
+    "lessons",
+    "owner_10s_fix",
+    "records_by_code",
+    "skeleton",
+    "typed_steps"
+   ],
+   "right": [
+    0.5688310854476694,
+    0.6504815599299734,
+    0.7334911432616376
+   ],
+   "false_ok": [
+    0.10059278306277132,
+    0.14915325163916784,
+    0.2070838316339474
+   ],
+   "min_per_task": [
+    2.875403185525255,
+    3.505576086727964,
+    4.243177026676602
+   ],
+   "useful": [
+    0.7368175667678912,
+    0.8016940757839577,
+    0.8600068378857525
+   ],
+   "win_share": 0.0,
+   "ram_gb": 6.0
+  },
+  {
+   "brain": "4b",
+   "techs": [
+    "agree_check",
+    "certificate",
+    "code_select",
+    "copy_decode",
+    "drafting",
+    "escalate_8b",
+    "fact_ledger",
+    "lessons",
+    "owner_10s_fix",
+    "plan_cache",
+    "records_by_code",
+    "typed_steps"
+   ],
+   "right": [
+    0.546413668896403,
+    0.6315517313240578,
+    0.7145872952296634
+   ],
+   "false_ok": [
+    0.09459043816852834,
+    0.14350848656834714,
+    0.202067053644042
+   ],
+   "min_per_task": [
+    2.5606493138210014,
+    3.092935404300145,
+    3.664136821165431
+   ],
+   "useful": [
+    0.7351365665937796,
+    0.8005267954910603,
+    0.8608254349315637
+   ],
+   "win_share": 0.3205,
+   "ram_gb": 6.0
+  }
+ ],
+ "decisive": [
+  [
+   "overlap",
+   0.25397971699492927
+  ],
+  [
+   "fact_ledger: chance it catches 'missing' failures",
+   0.21662770665692666
+  ],
+  [
+   "8b brain: chance a caught 'missing' failure gets repaired",
+   0.141897855974464
+  ],
+  [
+   "lessons: chance it prevents 'code' failures",
+   0.10599602049900513
+  ],
+  [
+   "code_select: chance it prevents 'code' failures",
+   0.09837755459438866
+  ],
+  [
+   "8b brain: chance a caught 'code' failure gets repaired",
+   0.09561104090276022
+  ],
+  [
+   "records_by_code: chance it prevents 'data' failures",
+   0.09288528222132056
+  ],
+  [
+   "4b brain: chance a caught 'missing' failure gets repaired",
+   0.09113076628269157
+  ]
+ ],
+ "part2": {
+  "moe_quality": "MEASURED on 36 matched tasks of run 1b (cut in failing checks 3% to 17%, middle 10%)",
+  "serving_factor": 1.4463817238020256,
+  "validation": [
+   {
+    "check": "V1a hold-out C3 (calibrated on C1+C2), 4B: logged AI call time",
+    "measured_s": 912.61,
+    "predicted_s": 934.0965923395473,
+    "error_pct": 2.354411231473172
+   },
+   {
+    "check": "V1b hold-out C3, 4B: whole task time incl. unlogged self-test",
+    "measured_s": 1425.0910000000001,
+    "predicted_s": 1182.9885389937178,
+    "error_pct": -16.9885615028291
+   },
+   {
+    "check": "V2 run 1a speed arm, all 36 tasks, whole exam (measured 1.6 h)",
+    "measured_s": 5639.626,
+    "predicted_s": 5397.523538993717,
+    "error_pct": -4.292881496153879
+   },
+   {
+    "check": "V3a 30B MoE, 36 tasks: its own logged calls at modelled MoE speed (AI call time)",
+    "measured_s": 7422.59,
+    "predicted_s": 7366.824415642962,
+    "error_pct": -0.7512954960066268
+   },
+   {
+    "check": "V3b 30B MoE, 36 tasks: predicted from the 4B's token counts, whole task time",
+    "measured_s": 10013.24,
+    "predicted_s": 9431.751883130752,
+    "error_pct": -5.807192445894118
+   }
+  ],
+  "combinations_A": [
+   {
+    "name": "30B-MoE: layers on card, 8 experts/word, no pruning, no drafting",
+    "checks_10_50_90": [
+     0.5726919529860484,
+     0.6304813540307008,
+     0.6836439568749682
+    ],
+    "hours_10_50_90": [
+     2.263834969764541,
+     2.6356813062552735,
+     3.0571627093401132
+    ],
+    "p_beats_ref_both": 0.0,
+    "p_beats_ref_checks": 0.9675,
+    "decides": "how much better the 30B is than the 4B on checks [measured on the matched run-1b tasks] (+0.49)"
+   },
+   {
+    "name": "30B-MoE: layers on card, 8 experts/word, 25% experts pruned, 0.6B drafting",
+    "checks_10_50_90": [
+     0.5578659030777062,
+     0.61571867658299,
+     0.6695934632675655
+    ],
+    "hours_10_50_90": [
+     1.3130384531743933,
+     1.5487713010881135,
+     1.8250604658660246
+    ],
+    "p_beats_ref_both": 0.0,
+    "p_beats_ref_checks": 0.8695,
+    "decides": "how much better the 30B is than the 4B on checks [measured on the matched run-1b tasks] (+0.47)"
+   },
+   {
+    "name": "30B-MoE: layers on card, 6 experts/word, 25% experts pruned, 0.6B drafting",
+    "checks_10_50_90": [
+     0.5356629423279493,
+     0.5967733483544585,
+     0.6517576854716942
+    ],
+    "hours_10_50_90": [
+     1.0918564635548704,
+     1.2881511986775938,
+     1.5073982015319234
+    ],
+    "p_beats_ref_both": 0.0925,
+    "p_beats_ref_checks": 0.5995,
+    "decides": "how much better the 30B is than the 4B on checks [measured on the matched run-1b tasks] (+0.45)"
+   },
+   {
+    "name": "Qwen3-4B on the card",
+    "checks_10_50_90": [
+     0.5331807780320366,
+     0.588170865279299,
+     0.638771186440678
+    ],
+    "hours_10_50_90": [
+     1.0145521714154007,
+     1.157308546253118,
+     1.3257941833299178
+    ],
+    "p_beats_ref_both": 0.0,
+    "p_beats_ref_checks": 0.0855,
+    "decides": "real-server slow-down vs llama-bench (factor) (+0.51)"
+   },
+   {
+    "name": "30B-MoE: layers on card, 4 experts/word, 25% experts pruned, 0.6B drafting",
+    "checks_10_50_90": [
+     0.4740661410229906,
+     0.5420947260875184,
+     0.6021747646345343
+    ],
+    "hours_10_50_90": [
+     0.8474209577939167,
+     1.007678524020244,
+     1.180294205565873
+    ],
+    "p_beats_ref_both": 0.0795,
+    "p_beats_ref_checks": 0.0865,
+    "decides": "checks lost (points) when only 4 experts are called per word [guess] (-0.48)"
+   },
+   {
+    "name": "30B-MoE: layers on card, 4 experts/word, 50% experts pruned, 0.6B drafting",
+    "checks_10_50_90": [
+     0.40874225199059044,
+     0.48493589677151727,
+     0.5590382209522625
+    ],
+    "hours_10_50_90": [
+     0.7354016811211554,
+     0.873441035030174,
+     1.0370127868617416
+    ],
+    "p_beats_ref_both": 0.009,
+    "p_beats_ref_checks": 0.009,
+    "decides": "reading speed factor after 50% pruning [guess] (-0.57)"
+   }
+  ],
+  "combinations_B": [
+   {
+    "name": "30B-MoE: layers on card, 8 experts/word, no pruning, no drafting + checks+learn",
+    "checks_10_50_90": [
+     0.5976564099048527,
+     0.6867131748261216,
+     0.7700358756810712
+    ],
+    "hours_10_50_90": [
+     2.6178064746313763,
+     3.0551789853379003,
+     3.552851143628511
+    ],
+    "p_beats_ref_both": 0.0,
+    "p_beats_ref_checks": 0.955,
+    "decides": "share of a technique's failure fixes that really shows up as extra checks (can be below 0: the measured 'intel' arm scored 48% < plain 52%, partly a since-fixed bug) [guess] (+0.83)"
+   },
+   {
+    "name": "Qwen3-8B (20 layers on card) + checks+learn",
+    "checks_10_50_90": [
+     0.580107553584916,
+     0.6724315028722141,
+     0.7573828365672267
+    ],
+    "hours_10_50_90": [
+     2.275853982613693,
+     2.586766661518836,
+     2.9597114874654795
+    ],
+    "p_beats_ref_both": 0.0,
+    "p_beats_ref_checks": 0.921,
+    "decides": "share of a technique's failure fixes that really shows up as extra checks (can be below 0: the measured 'intel' arm scored 48% < plain 52%, partly a since-fixed bug) [guess] (+0.86)"
+   },
+   {
+    "name": "30B-MoE: layers on card, 8 experts/word, 25% experts pruned, 0.6B drafting + checks+learn",
+    "checks_10_50_90": [
+     0.5804132027016499,
+     0.6711496789523936,
+     0.7581360726460165
+    ],
+    "hours_10_50_90": [
+     1.5093320195859201,
+     1.7907692203257406,
+     2.1119339381884017
+    ],
+    "p_beats_ref_both": 0.0,
+    "p_beats_ref_checks": 0.912,
+    "decides": "share of a technique's failure fixes that really shows up as extra checks (can be below 0: the measured 'intel' arm scored 48% < plain 52%, partly a since-fixed bug) [guess] (+0.83)"
+   },
+   {
+    "name": "30B-MoE: layers on card, 6 experts/word, 25% experts pruned, 0.6B drafting + checks+learn",
+    "checks_10_50_90": [
+     0.5585557330050757,
+     0.6523356818517988,
+     0.7374229381122608
+    ],
+    "hours_10_50_90": [
+     1.2605047650353545,
+     1.4882865323391163,
+     1.7436615025775217
+    ],
+    "p_beats_ref_both": 0.002,
+    "p_beats_ref_checks": 0.827,
+    "decides": "share of a technique's failure fixes that really shows up as extra checks (can be below 0: the measured 'intel' arm scored 48% < plain 52%, partly a since-fixed bug) [guess] (+0.82)"
+   },
+   {
+    "name": "Qwen3-4B on the card + checks+learn",
+    "checks_10_50_90": [
+     0.554659895798725,
+     0.6511588258678315,
+     0.7414706963386425
+    ],
+    "hours_10_50_90": [
+     1.176963167638734,
+     1.3470955336544677,
+     1.551696047684847
+    ],
+    "p_beats_ref_both": 0.0,
+    "p_beats_ref_checks": 0.803,
+    "decides": "share of a technique's failure fixes that really shows up as extra checks (can be below 0: the measured 'intel' arm scored 48% < plain 52%, partly a since-fixed bug) [guess] (+0.87)"
+   },
+   {
+    "name": "30B-MoE: layers on card, 6 experts/word, 50% experts pruned, 0.6B drafting + checks+learn",
+    "checks_10_50_90": [
+     0.4977859016047581,
+     0.5988324352310233,
+     0.6912454186565044
+    ],
+    "hours_10_50_90": [
+     1.0820248790878115,
+     1.2794015050619931,
+     1.5158067686110854
+    ],
+    "p_beats_ref_both": 0.0955,
+    "p_beats_ref_checks": 0.5375,
+    "decides": "share of a technique's failure fixes that really shows up as extra checks (can be below 0: the measured 'intel' arm scored 48% < plain 52%, partly a since-fixed bug) [guess] (+0.75)"
+   },
+   {
+    "name": "30B-MoE: layers on card, 4 experts/word, 25% experts pruned, 0.6B drafting + checks+learn",
+    "checks_10_50_90": [
+     0.5005165523104812,
+     0.5975940592641603,
+     0.6865875660314876
+    ],
+    "hours_10_50_90": [
+     0.9805601122375632,
+     1.1613330603252683,
+     1.3678685592116342
+    ],
+    "p_beats_ref_both": 0.2705,
+    "p_beats_ref_checks": 0.542,
+    "decides": "share of a technique's failure fixes that really shows up as extra checks (can be below 0: the measured 'intel' arm scored 48% < plain 52%, partly a since-fixed bug) [guess] (+0.78)"
+   },
+   {
+    "name": "Qwen3-4B on the card",
+    "checks_10_50_90": [
+     0.5331807780320366,
+     0.588170865279299,
+     0.638771186440678
+    ],
+    "hours_10_50_90": [
+     1.0145521714154007,
+     1.157308546253118,
+     1.3257941833299178
+    ],
+    "p_beats_ref_both": 0.0,
+    "p_beats_ref_checks": 0.0855,
+    "decides": "real-server slow-down vs llama-bench (factor) (+0.51)"
+   },
+   {
+    "name": "30B-MoE: layers on card, 4 experts/word, 50% experts pruned, 0.6B drafting + checks+learn",
+    "checks_10_50_90": [
+     0.43634337725767935,
+     0.5436124725908053,
+     0.638847815799289
+    ],
+    "hours_10_50_90": [
+     0.8475517483590705,
+     1.0099955797905646,
+     1.19904515697424
+    ],
+    "p_beats_ref_both": 0.2365,
+    "p_beats_ref_checks": 0.259,
+    "decides": "share of a technique's failure fixes that really shows up as extra checks (can be below 0: the measured 'intel' arm scored 48% < plain 52%, partly a since-fixed bug) [guess] (+0.72)"
+   },
+   {
+    "name": "30B-MoE: layers on card, 4 experts/word, 25% experts pruned, 0.6B drafting",
+    "checks_10_50_90": [
+     0.4740661410229906,
+     0.5420947260875184,
+     0.6021747646345343
+    ],
+    "hours_10_50_90": [
+     0.8474209577939167,
+     1.007678524020244,
+     1.180294205565873
+    ],
+    "p_beats_ref_both": 0.0795,
+    "p_beats_ref_checks": 0.0865,
+    "decides": "checks lost (points) when only 4 experts are called per word [guess] (-0.48)"
+   }
+  ]
+ }
+}

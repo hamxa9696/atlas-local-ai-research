@@ -1,0 +1,28 @@
+invoice_id,client,currency,amount,status,issued,paid_date
+INV-2601,Harbourview Dental,AUD,176.00,paid,01/10/2026,2026-10-09
+INV-2602,Linden & Voss GmbH,EUR,"1,250.50",Paid,03/10/2026,2026-10-20
+INV-2603,Osei Retail Ltd,GBP,832.00,paid,05/10/2026,2026-10-28
+INV-2604,Tamura Logistics KK,JPY,216000,paid,06/10/2026,2026-10-31
+INV-2605,Kestrel Surveying,AUD,396.00,PAID,08/10/2026,2026-11-02
+INV-2606,Dijkstra Bikes,EUR,4275.00,unpaid,12/10/2026,
+INV-2607,Fjordline Travel,GBP,192.00,paid,14/10/2026,2026-11-05
+INV-2608,Bluegum Landscaping,AUD,72.00,void,15/10/2026,
+INV-2609,Harbourview Dental,AUD,176.00,paid,01/11/2026,2026-11-03
+INV-2610,Linden & Voss GmbH,EUR,1250.50,paid,03/11/2026,2026-11-18
+INV-2611,Osei Retail Ltd,GBP,832.00,paid,05/11/2026,2026-12-02
+INV-2612,Tamura Logistics KK,JPY,216000,paid,06/11/2026,2026-11-30
+INV-2613,Kestrel Surveying,AUD,396.00,refunded,08/11/2026,2026-11-12
+INV-2614,Larkspur Studio,USD,"2,310.00",paid,10/11/2026,2026-11-24
+INV-2615,Larkspur Studio,USD,780.00,paid,10/10/2026,2026-10-25
+INV-2616,Fjordline Travel,GBP,192.00,overdue,14/11/2026,
+INV-2617,Dijkstra Bikes,EUR,4275.00,paid,20/11/2026,2026-12-04
+INV-2618,Bluegum Landscaping,AUD,72.00,paid,22/11/2026,2026-12-05
+INV-2619,Larkspur Studio,USD,780.00,paid,01/12/2026,2026-12-06
+INV-2620,Tamura Logistics KK,JPY,216000,paid,01/12/2026,2026-12-05
+INV-2621,Osei Retail Ltd,GBP,832.00,partial,02/12/2026,2026-12-06
+INV-2622,Kestrel Surveying,AUD,396.00,paid,02/12/2026,2026-12-07
+INV-2623,Linden & Voss GmbH,EUR,1250.50,unpaid,03/12/2026,
+INV-2624,Larkspur Studio,USD,780.00,paid,01/09/2026,2026-09-28
+INV-2625,Osei Retail Ltd,GBP,832.00,paid,05/09/2026,2026-09-30
+INV-2626,Ando Print,JPY,"88,000",paid,20/10/2026,2026-10-31
+INV-2627,Ando Print,JPY,88000,paid,22/11/2026,2026-11-27

@@ -1,0 +1,8 @@
+company,contact,email,country,demo_date,plan,seats,price_per_seat_month,currency,note
+Fenwick & Lowe Solicitors,Charlotte Lowe,charlotte@fenwicklowe.example,GB,02 Dec 2026,Team,6,19,GBP,"worried about client confidentiality; asked where the data is hosted"
+Tanager Coffee Roasters,Eli Brandt,eli@tanagercoffee.example,US,01 Dec 2026,Team,4,24,USD,"wants Shopify orders to show up in the pipeline; asked if there is an API"
+Verhoeven Fietsen,Daan Verhoeven,daan@verhoevenfietsen.example,NL,25 Nov 2026,Team,3,22,EUR,"waiting on his accountant"
+Kitchener Climbing Gym,Amara Osei,amara@kitchenerclimbing.example,CA,04 Dec 2026,Scale,10,56,CAD,"front desk needs one shared inbox; wants to start on 1 February 2027"
+Asahina Ceramics,Yuki Asahina,yuki@asahina-ceramics.example,JP,27 Nov 2026,Solo,2,1800,JPY,"prefers LINE"
+Rowan Hill Landscaping,Jo Mackie,jo@rowanhill.example,IE,30 Nov 2026,Team,3,22,EUR,"needs invoices in euro with a VAT number on them; prefers a phone call to email"
+Zander Fitness,Kim Zander,kim@zanderfitness.example,US,09 Nov 2026,Solo,1,12,USD,"no answer since"
