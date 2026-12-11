@@ -449,6 +449,22 @@ MLX only runs on Apple chips, so we tested its ideas on this laptop's AMD WX3200
 fused shaders for the tiny jobs and a drafter that shares the main model's vocabulary (building llama.cpp ourselves).
 On the Mac, the owner's measurement decided it: **Yuna's Mac brain now runs on MLX** (`atlas/mlxserver.py` in the Yuna repo).
 
+### Nuance and Windows engine work after MLX (2026-12-11)
+**Contrastive writing (more specific wording, no training).** Each word is scored (1+b)*logP(4B) - b*logP(0.8B), among words the 4B finds plausible. On 4 LinkedIn-style tasks the cliche count did not reliably drop (7/9/10/7, then 10/9/9/10 on a rerun); b = 1.0 was more concrete on stories but once invented a name. Mixed result, not switched on. First version was ~30% slower because every word went through llama-server's prompt path (~160 ms instead of 119 ms).
+
+**Fix: llama.cpp's library inside Yuna's own process** (`atlas/llamalib.py`, ctypes over the official `llama.dll`). Every word now takes the engine's fast path and returns all 248k word scores; both models run side by side (big on the card, small on the CPU). Contrastive writing now costs no speed (8.55 vs 8.48 words/s). Yuna's Windows brain switched to it (`atlas/mlxserver.py --engine llamacpp`, same HTTP interface, llama-server as fallback); greedy answers identical to llama-server; grammar answers via llguidance.
+
+| Speed step | Result | Verdict |
+|---|---|---|
+| Several answers at once (one pass per word for all) | 1 = 8.4, **2 = 13.8**, 4 = 12.4 words/s total; 8 do not fit in 4 GB | Kept as a library feature |
+| Built-in MTP drafter, in-process | Needs a lower-precision model + half the memory to fit; its own share ~+8% | Skipped |
+| Merge side-by-side weight jobs (repacked GGUF, 56 merges, names llama.cpp already reads) | Same words, same speed (117.6 vs 116.9 ms) | No gain: independent jobs already run together |
+| Built-in Vulkan switches (MMVQ, graph optimize, nodes per submit) | All within noise | No gain |
+| Own llama.cpp build + tuning: 8 rows per weight job, one L2_NORM instead of RMS_NORM+SCALE | **119.5 -> 112.5 ms/word**; Yuna chat 122 -> 115 ms/word | Kept (patch in the Yuna machine's engine-patches) |
+
+**Lesson:** on this old AMD card (no fp16, no int-dot) the remaining cost is the weight-reading shader itself (31-40 of ~96 GB/s) and chains of dependent tiny jobs; and after ~1 minute of non-stop writing the card drops to ~5 words/s whatever the software (heat/power limit). A bigger gain would need new GCN-specific shaders.
+Writing-quality and correctness methods in one place: `design/NUANCE-AND-CORRECTNESS.md`.
+
 ### Dropped from the plan entirely
 - **Running on several devices** (distributed inference): the owner chose one laptop only.
 - **Pulse decoding and lattice codes:** stay dropped even in combination, according to the simulator.

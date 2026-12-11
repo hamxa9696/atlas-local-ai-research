@@ -1,0 +1,277 @@
+[
+ {
+  "text": "We are thrilled to announce that our small design studio has just completed its 100th client project! 🎉\n\nThis milestone wouldn't be possible without the trust and collaboration of our incredible clients. Thank you for believing in our vision, sharing your stories, and pushing us to innovate. Your partnership is the heartbeat of our work.\n\nA huge shoutout to our amazing team. Every day brings new challenges and fresh ideas, but it's your creativity, resilience, and passion that make every project special. Working together has been the greatest privilege of our careers.\n\nHere's to the next chapter of growth and creativity. Let's keep designing the future together! 🚀\n\n#DesignStudio #Milestone #Gratitude #Teamwork #CreativeJourney",
+  "tokens": 155,
+  "seconds": 18.5,
+  "tok_per_s": 8.36,
+  "task": 0,
+  "variant": "A. Yuna today (brain alone, normal settings)",
+  "words": 111,
+  "distinct_words": 0.75,
+  "distinct_pairs": 0.98,
+  "emoji": 2,
+  "hashtags": 5,
+  "cliches": [
+   "thrilled",
+   "journey",
+   "incredible",
+   "amazing",
+   "here's to"
+  ]
+ },
+ {
+  "text": "We just hit a major milestone: our 100th client project is complete! 🎉\n\nThis journey wouldn't be possible without the trust, creativity, and collaboration of our incredible clients. Thank you for believing in our vision and pushing us to grow. To our amazing team—thank you for your relentless hard work, passion, and the countless late nights that made these moments happen.\n\nEvery single project has been a unique learning experience that shapes who we are today. As we look ahead, we're even more excited to tackle our next challenge together. Here's to the next 100!\n\n#DesignStudio #Milestone #Gratitude #TeamWork #CreativeJourney",
+  "tokens": 141,
+  "seconds": 16.7,
+  "tok_per_s": 8.42,
+  "task": 0,
+  "variant": "B. Brain alone, always its top word",
+  "words": 99,
+  "distinct_words": 0.79,
+  "distinct_pairs": 0.98,
+  "emoji": 1,
+  "hashtags": 5,
+  "cliches": [
+   "journey",
+   "incredible",
+   "amazing",
+   "here's to"
+  ]
+ },
+ {
+  "text": "We just hit a major milestone: completing our 100th client project! 🚀\n\nWhat an incredible journey it has been. To our clients: thank you for trusting us with your visions. Your feedback and collaboration make every challenge exciting and every success sweeter. To my amazing team: you are the heart of this studio. Your creativity, resilience, and passion turn complex briefs into meaningful realities.\n\nThis number doesn't mark an end, but rather a fresh beginning. We can't wait to design our next 100 stories together. On to the future! 🎨✨\n\n#DesignStudio #Milestone #Gratitude #TeamWork #CreativeJourney",
+  "tokens": 140,
+  "seconds": 16.4,
+  "tok_per_s": 8.53,
+  "task": 0,
+  "variant": "C. Contrastive, beta 0.5",
+  "words": 92,
+  "distinct_words": 0.82,
+  "distinct_pairs": 1.0,
+  "emoji": 3,
+  "hashtags": 5,
+  "cliches": [
+   "journey",
+   "incredible",
+   "amazing"
+  ]
+ },
+ {
+  "text": "We just hit a major milestone: completing our 100th client project! 🚀\n\nWhat an incredible journey it has been for our small design studio. None of this would be possible without the trust, collaboration, and feedback from our valued clients. Thank you for challenging us to create meaningful work and believing in our vision from day one.\n\nEqually deserving of this celebration is our amazing team. Your creativity, resilience, and late-night energy are what make magic happen every single time. To my colleagues: you are the heart of this studio.\n\nHere's to the next century of projects and continued partnerships. Onward and upward! 🎨✨\n\n#DesignMilestone #Gratitude #TeamWork #CreativeJourney #100Projects",
+  "tokens": 155,
+  "seconds": 18.6,
+  "tok_per_s": 8.33,
+  "task": 0,
+  "variant": "D. Contrastive, beta 1.0 (stronger)",
+  "words": 108,
+  "distinct_words": 0.78,
+  "distinct_pairs": 0.98,
+  "emoji": 3,
+  "hashtags": 5,
+  "cliches": [
+   "journey",
+   "incredible",
+   "amazing",
+   "here's to"
+  ]
+ },
+ {
+  "text": "We recently launched a project that didn't go as planned. While the outcome was disappointing, the experience offered a powerful lesson: **ambition without clarity is just noise.**\n\nEarly on, we focused heavily on \"cool features\" rather than understanding the core problem our users were actually trying to solve. We assumed we knew the market needs, but we never validated them with real data. When the launch stalled, it wasn't a lack of effort; it was a misalignment of purpose.\n\nThis failure taught us that the most critical resource isn't budget or talent—it's honest feedback loops. Before writing code or building prototypes, we must ask: \"Are we solving the right problem?\"\n\nWe are now pivoting to build something grounded in genuine user needs. Sometimes, the best way to succeed is to learn exactly what to avoid.",
+  "tokens": 168,
+  "seconds": 33.5,
+  "tok_per_s": 5.02,
+  "task": 1,
+  "variant": "A. Yuna today (brain alone, normal settings)",
+  "words": 136,
+  "distinct_words": 0.77,
+  "distinct_pairs": 1.0,
+  "emoji": 0,
+  "hashtags": 0,
+  "cliches": []
+ },
+ {
+  "text": "We recently launched a project that didn't quite hit the mark. It was a humbling experience, but the most valuable lesson wasn't about the technology or the timeline—it was about our initial assumptions.\n\nWe assumed our users wanted exactly what we thought they needed based on our internal data. We ignored the subtle signals in early feedback, leading to a product that felt disconnected from the real market.\n\nThis failure taught us that \"we know best\" is often the fastest way to fail. True innovation comes from listening to the noise, not just the signal. We are now pivoting with fresh eyes, focusing on empathy over assumptions.\n\nTo my team: failures are just data points. Let's learn, adapt, and build something that truly matters.\n\n#ProductManagement #Failure #Learning #Innovation #StartupLife",
+  "tokens": 165,
+  "seconds": 19.6,
+  "tok_per_s": 8.41,
+  "task": 1,
+  "variant": "B. Brain alone, always its top word",
+  "words": 130,
+  "distinct_words": 0.74,
+  "distinct_pairs": 0.99,
+  "emoji": 0,
+  "hashtags": 5,
+  "cliches": []
+ },
+ {
+  "text": "We recently announced the shutdown of a major project we poured our hearts into. It felt like a personal failure, but stepping back revealed a crucial truth: **ambition without early validation is a recipe for disaster.**\n\nWe assumed our internal metrics predicted market fit, ignoring the subtle signals from early users. We optimized for speed to launch rather than depth to understand. The cost wasn't just financial; it was the energy wasted chasing a ghost.\n\nThis failure taught us that \"no\" from the market is actually the most valuable data point we can receive. It forced us to slow down, listen better, and build with genuine user needs in mind. Failure isn't the opposite of success; it's just data collection gone wrong. Here's to learning, not just launching.",
+  "tokens": 155,
+  "seconds": 18.2,
+  "tok_per_s": 8.53,
+  "task": 1,
+  "variant": "C. Contrastive, beta 0.5",
+  "words": 128,
+  "distinct_words": 0.75,
+  "distinct_pairs": 1.0,
+  "emoji": 0,
+  "hashtags": 0,
+  "cliches": [
+   "here's to"
+  ]
+ },
+ {
+  "text": "We thought we had the perfect plan until our latest project missed its launch date entirely. In the silence after the missed deadline, one truth became clear: optimism alone cannot build a product.\n\nOur biggest oversight was underestimating the complexity of our legacy integrations. We fell in love with the *what* we were building but ignored the *how*. We assumed technical hurdles would clear up as we went, rather than validating constraints upfront.\n\nThis failure taught us that speed matters less than realistic pacing. True innovation requires respecting reality, not just dreaming past it. Gratitude to the whole team for showing up honestly through the tough patch; their resilience turned this setback into our most valuable roadmap update so far. Onward. #ProjectManagement #Failure #Learning #GrowthMindset #TechLead",
+  "tokens": 160,
+  "seconds": 31.8,
+  "tok_per_s": 5.04,
+  "task": 1,
+  "variant": "D. Contrastive, beta 1.0 (stronger)",
+  "words": 126,
+  "distinct_words": 0.83,
+  "distinct_pairs": 1.0,
+  "emoji": 0,
+  "hashtags": 5,
+  "cliches": []
+ },
+ {
+  "text": "🚀 **Unlock Your Small Business Potential with AI!**\n\nAre you wondering how to leverage Artificial Intelligence to save time and boost productivity? Join me for a **free online workshop** designed specifically for small business owners.\n\nWe'll dive into practical strategies for integrating AI tools into your daily workflows, from automating repetitive tasks to generating creative content faster than ever before. No technical background needed—just your laptop and a curious mind!\n\n📅 **Date:** [Insert Date]\n⏰ **Time:** [Insert Time]\n🔗 **Register here:** [Insert Link]\n\nDon't miss this chance to future-proof your business. Let's build smarter together! 👇\n\n#SmallBusiness #AI #Productivity #Workshop #Innovation",
+  "tokens": 156,
+  "seconds": 31.0,
+  "tok_per_s": 5.04,
+  "task": 2,
+  "variant": "A. Yuna today (brain alone, normal settings)",
+  "words": 98,
+  "distinct_words": 0.77,
+  "distinct_pairs": 0.99,
+  "emoji": 4,
+  "hashtags": 5,
+  "cliches": [
+   "leverage",
+   "unlock",
+   "dive in"
+  ]
+ },
+ {
+  "text": "Are you a small business owner feeling overwhelmed by the rise of AI? 🤖✨\n\nYou don't need to be a tech expert to leverage these powerful tools. Join me for a **free online workshop** designed specifically for you! We'll explore practical ways to integrate AI into your daily workflow, from automating repetitive tasks to generating creative content faster than ever before.\n\nNo jargon, just actionable strategies to save time and boost productivity.\n\n📅 **Date:** [Insert Date]\n⏰ **Time:** [Insert Time]\n🔗 **Register here:** [Insert Link]\n\nLet's unlock your business's potential together. See you there! #SmallBusiness #AI #Productivity #Workshop",
+  "tokens": 149,
+  "seconds": 20.4,
+  "tok_per_s": 7.3,
+  "task": 2,
+  "variant": "B. Brain alone, always its top word",
+  "words": 94,
+  "distinct_words": 0.79,
+  "distinct_pairs": 1.0,
+  "emoji": 4,
+  "hashtags": 4,
+  "cliches": [
+   "leverage",
+   "unlock"
+  ]
+ },
+ {
+  "text": "Unlock the power of AI to supercharge your small business today! 🚀\n\nJoin me this Thursday for a free, exclusive online workshop designed specifically for entrepreneurs and small business owners. We'll move beyond buzzwords and dive straight into practical strategies for integrating AI tools into your daily workflow.\n\nYou'll learn how to:\n✨ Automate repetitive tasks to save hours each week.\n✨ Generate high-quality content faster than ever before.\n✨ Make data-driven decisions with ease.\n\nSpaces are limited, so register now at [Link] to secure your spot. Let's transform how you work together! #AISmallBusiness #Productivity #Entrepreneurship #Workshop",
+  "tokens": 136,
+  "seconds": 15.9,
+  "tok_per_s": 8.55,
+  "task": 2,
+  "variant": "C. Contrastive, beta 0.5",
+  "words": 95,
+  "distinct_words": 0.85,
+  "distinct_pairs": 0.99,
+  "emoji": 4,
+  "hashtags": 4,
+  "cliches": [
+   "unlock"
+  ]
+ },
+ {
+  "text": "Unlock new levels of productivity for your small business! 🚀\n\nAI is no longer just a buzzword—it's a game-changer waiting to integrate into your daily workflow. But where do you even start?\n\nJoin me soon for a **free online workshop** designed specifically for small business owners. We'll cut through the hype and show you practical ways to leverage AI tools to automate repetitive tasks, boost content creation, and enhance customer service—all without needing to be tech experts.\n\nSpaces are limited to ensure interactive Q&A. Click the link in my comments to reserve your spot now. Let's build smarter together! 🤖✨\n\n#AISmallBusiness #Productivity #Entrepreneurship #Workshop",
+  "tokens": 144,
+  "seconds": 21.8,
+  "tok_per_s": 6.6,
+  "task": 2,
+  "variant": "D. Contrastive, beta 1.0 (stronger)",
+  "words": 106,
+  "distinct_words": 0.81,
+  "distinct_pairs": 0.99,
+  "emoji": 3,
+  "hashtags": 4,
+  "cliches": [
+   "game-changer",
+   "leverage",
+   "unlock"
+  ]
+ },
+ {
+  "text": "Congratulations on your new role as Head of Product! It is such a joy to see your incredible vision take flight. Your passion for building meaningful user experiences has always been an inspiration to our team. Wishing you all the best on this exciting new chapter—here's to many more great things ahead!",
+  "tokens": 60,
+  "seconds": 11.9,
+  "tok_per_s": 5.03,
+  "task": 3,
+  "variant": "A. Yuna today (brain alone, normal settings)",
+  "words": 53,
+  "distinct_words": 0.89,
+  "distinct_pairs": 1.0,
+  "emoji": 0,
+  "hashtags": 0,
+  "cliches": [
+   "incredible",
+   "here's to"
+  ]
+ },
+ {
+  "text": "Congratulations on your new role as Head of Product! It is such a fitting next step for someone with your incredible vision and leadership. I am so excited to see the amazing impact you will make on the team and the company. Wishing you all the best on this exciting journey!",
+  "tokens": 56,
+  "seconds": 11.1,
+  "tok_per_s": 5.04,
+  "task": 3,
+  "variant": "B. Brain alone, always its top word",
+  "words": 51,
+  "distinct_words": 0.84,
+  "distinct_pairs": 1.0,
+  "emoji": 0,
+  "hashtags": 0,
+  "cliches": [
+   "journey",
+   "incredible",
+   "amazing"
+  ]
+ },
+ {
+  "text": "So thrilled to hear about your new role as Head of Product! Your strategic vision and dedication have always been inspiring to me. Wishing you incredible success as you lead this exciting journey; I know you're going to drive amazing results. Congratulations on this well-deserved promotion!",
+  "tokens": 55,
+  "seconds": 10.9,
+  "tok_per_s": 5.07,
+  "task": 3,
+  "variant": "C. Contrastive, beta 0.5",
+  "words": 47,
+  "distinct_words": 0.87,
+  "distinct_pairs": 1.0,
+  "emoji": 0,
+  "hashtags": 0,
+  "cliches": [
+   "thrilled",
+   "journey",
+   "incredible",
+   "amazing"
+  ]
+ },
+ {
+  "text": "So thrilled to hear about your new role as Head of Product! Your strategic vision and collaborative spirit have always been inspirations to me. Congratulations on this well-deserved next step—I know you're going to drive incredible impact at your new company. Here's to many more successes together! 🚀",
+  "tokens": 60,
+  "seconds": 11.9,
+  "tok_per_s": 5.04,
+  "task": 3,
+  "variant": "D. Contrastive, beta 1.0 (stronger)",
+  "words": 49,
+  "distinct_words": 0.88,
+  "distinct_pairs": 0.98,
+  "emoji": 1,
+  "hashtags": 0,
+  "cliches": [
+   "thrilled",
+   "incredible",
+   "here's to"
+  ]
+ }
+]
