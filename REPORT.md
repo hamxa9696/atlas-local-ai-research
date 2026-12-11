@@ -433,6 +433,22 @@ This section matters as much as the successes. Each item has the measured number
 | Laptop on battery | About 40% slower, and it went to sleep in the middle of long tests (one test case showed 16 h) | Keep it plugged in for long runs |
 | Long folder path | pip failed with WinError 206 and pytest could not be installed | Project moved to a short path. Tests use built-in `unittest`. |
 
+### Trying MLX-style speed on the Windows graphics card (2026-12-11)
+The owner found MLX (Apple's own engine) about **2x faster** than llama.cpp for the same Qwen jobs on an 8 GB M1.
+MLX only runs on Apple chips, so we tested its ideas on this laptop's AMD WX3200 (Qwen3.5-4B, llama.cpp b13098 Vulkan).
+
+| Idea | Result (words/s, today = 8.5) | Why |
+|---|---|---|
+| Simpler 4-bit format like MLX's (Q4_0) | 9.0 (+6%) | The card reads weights at only ~26 of ~96 GB/s: memory is not the limit |
+| Profile per GPU job | — | ~900 jobs per word; tiny jobs (norms, copies, scales) take about half the time. The chip lacks fp16 and int-dot (hardware, not driver) |
+| Check several words per pass | 1 → 8.8, 4 → 22, 8 → 31 tokens/s throughput | Extra words per pass are nearly free on this card |
+| Built-in MTP drafter (guess ahead) | 9.7 best (n=2), 6.7 at n=6 | Guesses are good (45–95% accepted) but each guess reads its own 248k-word vocabulary table, and it barely fits in 4 GB |
+| N-gram (copy) guessing | 5.7–8.4 | Fresh writing has nothing to copy |
+
+**Lesson:** on this card the cost is per-job overhead and shader efficiency, not bytes. A real 2x would need engine work:
+fused shaders for the tiny jobs and a drafter that shares the main model's vocabulary (building llama.cpp ourselves).
+On the Mac, the owner's measurement decided it: **Yuna's Mac brain now runs on MLX** (`atlas/mlxserver.py` in the Yuna repo).
+
 ### Dropped from the plan entirely
 - **Running on several devices** (distributed inference): the owner chose one laptop only.
 - **Pulse decoding and lattice codes:** stay dropped even in combination, according to the simulator.
@@ -507,6 +523,7 @@ Code map: `atlas/ui/` (server, window, buddy), `atlas/assistant.py` and `atlas/a
 - Layer pruning, Medusa heads, nightly personal learning.
 - An optional custom engine kernel combining water-filling bit planes and skip-neurons. The simulator says skip-neurons only pays off together with the bit-planes kernel. Kill line: <1.1× writing speed on the laptop.
 - Screen other open models in the same size class on the same tasks.
+- Windows GPU engine work (from the MLX test): fused shaders for the tiny per-word jobs, a drafter sharing the main vocabulary. Needs a self-built llama.cpp.
 
 ---
 
